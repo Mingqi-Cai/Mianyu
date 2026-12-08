@@ -16,4 +16,4 @@
 已追加本 PR、不合 main。PR：https://github.com/Mingqi-Cai/Mianyu/pull/5
 目标路径：`99_历史版本与归档/HTML全生命周期展示-20261208/slides_v2/phase1/`
 
-commit：COMMIT_SHA_PENDING
+commit：55864c004abcb531dbe352c703d89f08744965f9
