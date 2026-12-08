@@ -101,3 +101,9 @@ site/
 
 - 本地成果已完整落在 `phase1/site/`（可打开）。
 - Drive／GitHub：本轮按任务说明由父代理处理；执行者未自行上传。
+
+## 修订 2026-12-08 I-1／I-2
+- I-1：移除 `.site-header` 的 `backdrop-filter`，改为实色 `--night-900`。
+- I-2：`index.html` `#p1-a.hero-split` 宽屏（≥960px）左文右 VE-19；窄屏上下；全站仍仅一处 `mat-hero`／VE-19。
+- I-3 未改（等用户风格审）。
+- 打包版本：本轮升为 `site_20261208_v02.tar.gz`。

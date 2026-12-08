@@ -105,9 +105,9 @@ a:focus-visible { outline: 2px solid var(--lamp-400); outline-offset: 3px; }
   position: sticky;
   top: 0;
   z-index: 40;
-  background: rgba(16, 13, 10, 0.92);
+  /* I-1：实色夜底，无 backdrop-filter／毛玻璃 */
+  background: var(--night-900);
   border-bottom: var(--border-hair) solid var(--line-night);
-  backdrop-filter: blur(8px);
 }
 .site-header-inner {
   max-width: 1120px;
@@ -339,6 +339,24 @@ a:focus-visible { outline: 2px solid var(--lamp-400); outline-offset: 3px; }
   font-size: 13px;
 }
 .mat-hero { padding: var(--space-2); }
+
+/* I-2：宽屏 P1-A 文案｜VE-19 左右并排；窄屏上下 */
+.hero-split {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+.hero-split .hero-copy { min-width: 0; }
+.hero-split .mat-hero { margin: 0; }
+@media (min-width: 960px) {
+  .hero-split {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+    align-items: start;
+    gap: var(--space-5);
+  }
+}
+
 
 .cards {
   display: grid;
