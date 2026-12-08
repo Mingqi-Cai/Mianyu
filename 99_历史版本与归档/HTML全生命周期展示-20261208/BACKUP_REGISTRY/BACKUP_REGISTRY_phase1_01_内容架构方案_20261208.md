@@ -22,12 +22,12 @@
 ## GitHub
 用户 t38u（2026-12-08）已授权：独立开 PR、**不合 main**；路径 `99_历史版本与归档/HTML全生命周期展示-20261208/`。
 已开本 PR、不合 main。
-PR：PR_LINK_PENDING
+PR：https://github.com/Mingqi-Cai/Mianyu/pull/5
 
 ## 状态
 - 本地：COMPLETED
 - Drive：COMPLETED（size/mime/parent ✓；内容 sha256 下载比对 ✓ `76dfdb88…3053fd`）
-- GitHub：已开本 PR、不合 main。PR：PR_LINK_PENDING
+- GitHub：已开本 PR、不合 main。PR：https://github.com/Mingqi-Cai/Mianyu/pull/5
 
 ## 工作流备份复验 Drive 下载
 - 文件 `16QLlGyNkAoel8Ji3fffLWEjvh-8-u1pQ` 下载 size=15599，sha256 与本地完全一致 ✓（2026-12-08 21:14 Asia/Shanghai）
