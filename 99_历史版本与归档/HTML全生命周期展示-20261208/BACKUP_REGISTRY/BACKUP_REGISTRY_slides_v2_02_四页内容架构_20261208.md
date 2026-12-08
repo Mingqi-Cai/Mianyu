@@ -12,4 +12,4 @@
 
 ## GitHub
 已追加本 PR、不合 main。PR：https://github.com/Mingqi-Cai/Mianyu/pull/5
-commit：COMMIT_SHA_PENDING
+commit：f16422b40a3794970e76fb1ce6a1b6e57a625320
