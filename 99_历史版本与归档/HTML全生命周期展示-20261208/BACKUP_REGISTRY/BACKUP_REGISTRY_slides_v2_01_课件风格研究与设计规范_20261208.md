@@ -20,4 +20,4 @@ slides_v2=`1UAWWX-JcjANfbPTi1J6puWvoUIMQdZE8`；phase1=`1zagKL7RWfC_WVXEQaq-a30E
 已追加本 PR、不合 main。PR：https://github.com/Mingqi-Cai/Mianyu/pull/5
 目标路径：`99_历史版本与归档/HTML全生命周期展示-20261208/slides_v2/phase1/`
 
-commit：COMMIT_SHA_PENDING
+commit：33e8951899e88989c6eb53c9bba66e7f168ff2bd
