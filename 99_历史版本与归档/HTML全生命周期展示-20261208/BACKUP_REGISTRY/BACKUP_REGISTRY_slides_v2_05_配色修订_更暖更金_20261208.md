@@ -14,4 +14,4 @@ phase1=`1zagKL7RWfC_WVXEQaq-a30EyBFPzsrSY`；文件 id=`16i0fw3iHjUgDtcSJYJKWFDD
 ## GitHub
 已追加本 PR、不合 main。PR：https://github.com/Mingqi-Cai/Mianyu/pull/5
 
-commit：COMMIT_SHA_PENDING
+commit：0b27ea390e08360642fe1e4856dbd6d9824dd2cc
