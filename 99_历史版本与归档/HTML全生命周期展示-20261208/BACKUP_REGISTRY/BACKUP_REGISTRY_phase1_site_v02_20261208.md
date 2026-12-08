@@ -16,4 +16,4 @@
 ## GitHub
 已追加本 PR、不合 main。PR：https://github.com/Mingqi-Cai/Mianyu/pull/5
 仓内覆盖更新 `phase1/site/`，另增 v02 tar/md5；保留 v01。
-commit：COMMIT_SHA_PENDING
+commit：d79211f25f361a6661d7d97ea02d9d43e88aebeb
