@@ -12,7 +12,7 @@
 | Drive 报告 | `06_独立验收报告_20261208_v01.md` id `1KsCB-Eb8-Elw2z-34dtdNue7cU5JJ1Ug`（父 `1LC75-c1iu7rBzSyyqrlWneJQ0bK6JPuE`） | 已上传并 search 核对 size=8700 |
 | Drive 报告链接 | https://docs.google.com/document/d/1KsCB-Eb8-Elw2z-34dtdNue7cU5JJ1Ug/edit?usp=drivesdk | 可打开 |
 | Drive 本日志 | `BACKUP_LOG_phase1_06_独立验收报告_20261208.md` id `1bNHnWvXjA0qiLroI-by51Xd4Bcmc3LIs` | 已上传 |
-| GitHub | https://github.com/Mingqi-Cai/Mianyu/pull/5 | 已追加本 PR、不合 main；commit：COMMIT_SHA_PENDING |
+| GitHub | https://github.com/Mingqi-Cai/Mianyu/pull/5 | 已追加本 PR、不合 main；commit：7b8d9c9af1752f170fc182ce957e5e54e0c1ba26 |
 
 ## 验证
 - 本地：报告 md5／字节数已核
@@ -20,4 +20,4 @@
 
 ## 状态
 **本地 + Drive + GitHub 完成。** 已追加本 PR、不合 main：https://github.com/Mingqi-Cai/Mianyu/pull/5
-commit：COMMIT_SHA_PENDING
+commit：7b8d9c9af1752f170fc182ce957e5e54e0c1ba26
