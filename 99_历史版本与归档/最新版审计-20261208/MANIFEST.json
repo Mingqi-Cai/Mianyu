@@ -1,0 +1,237 @@
+[
+  {
+    "path": "最新版审计-20261208/00_用户提供最新成果/眠语项目商业计划书.pdf",
+    "bytes": 838522,
+    "sha256": "002a132441cd9f910762253d936c5d56e2028bee72948cac3fd3dab91df5763f"
+  },
+  {
+    "path": "最新版审计-20261208/00_用户提供最新成果/睡眠经济市场调研报告.pdf",
+    "bytes": 1746997,
+    "sha256": "08236601a7a1e10793fcc6552e670fc2e146f674d835de90577a2518f1e174f6"
+  },
+  {
+    "path": "最新版审计-20261208/10_LATEST_VERSION_AUDIT.md",
+    "bytes": 6527,
+    "sha256": "adf6efea2afec656d2df95f280ef27b1411e383029d71eadcc9f64d35f408df5"
+  },
+  {
+    "path": "最新版审计-20261208/11_OLD_VS_NEW_DIFFERENCE_REPORT.md",
+    "bytes": 12899,
+    "sha256": "1c74c0a68ead331a42b2b59798df7b22ca7b91f9ee5f7e095baf745099ef5630"
+  },
+  {
+    "path": "最新版审计-20261208/12_BACKUP_CONSISTENCY_AUDIT.md",
+    "bytes": 7214,
+    "sha256": "1bf91b09bbbc4adaa72f6adb450a2ffbd17ae4a7c627722296031f5910c261c0"
+  },
+  {
+    "path": "最新版审计-20261208/13_HTML_READINESS_REPORT.md",
+    "bytes": 7265,
+    "sha256": "ebcb4812de94d48b70aa12eca47769a02853695373a204a9ec4d0b38c928fa54"
+  },
+  {
+    "path": "最新版审计-20261208/A_最新BP核验.md",
+    "bytes": 7534,
+    "sha256": "750919edc4aa98110b56bd1e6eb138b32ea10e6b7acd54049d580a10907dfe21"
+  },
+  {
+    "path": "最新版审计-20261208/BACKUP_LOG_20261208.md",
+    "bytes": 2145,
+    "sha256": "062c29349b18dec8d1e6285557137a2a76f7630775a635e1b99cdaac50e7530a"
+  },
+  {
+    "path": "最新版审计-20261208/BACKUP_REGISTRY/BACKUP_REGISTRY_ABC_verification_20261208.md",
+    "bytes": 3086,
+    "sha256": "d1d757887e8feb3fb2dc4c7a7c8953a59600c4e27304890976851206181d212d"
+  },
+  {
+    "path": "最新版审计-20261208/BACKUP_REGISTRY/BACKUP_REGISTRY_github_audit_20261208.md",
+    "bytes": 1511,
+    "sha256": "077f611c73f201d24f22b5c18a7300b61f64a32f5e03014c9a699e8b8cb3464f"
+  },
+  {
+    "path": "最新版审计-20261208/BACKUP_REGISTRY/BACKUP_REGISTRY_originals_drive_20261208.md",
+    "bytes": 2076,
+    "sha256": "80dc9dd58404ebc81a3214b8730bfea98c74b9393a95f2c7dae2ca1ecd8eb5f9"
+  },
+  {
+    "path": "最新版审计-20261208/BACKUP_REGISTRY/BACKUP_REGISTRY_process_recovery_timeline_20261208.md",
+    "bytes": 3053,
+    "sha256": "8ec9fc32d060c12c115dca6d7ec066f784051103219ac35dc16b60d0853ce261"
+  },
+  {
+    "path": "最新版审计-20261208/B_最新市场调研核验.md",
+    "bytes": 6277,
+    "sha256": "3d1c5f6b60d96c45474b7c3befc154df42a6fa3ab8125c9ce8b605a736fb3198"
+  },
+  {
+    "path": "最新版审计-20261208/C_最新Demo核验.md",
+    "bytes": 23591,
+    "sha256": "60654c29efeac4f63ac484640cfad9c25cf2652c176594ebf758a40304348b19"
+  },
+  {
+    "path": "最新版审计-20261208/_scratch/BACKUP_LOG_github_audit_20261208.md",
+    "bytes": 1652,
+    "sha256": "6c3ba942b40e6d339e327e80dad8002839fc5c924356212aa0375fa868350b85"
+  },
+  {
+    "path": "最新版审计-20261208/_scratch/BACKUP_LOG_process_recovery_timeline_20261208.md",
+    "bytes": 1015,
+    "sha256": "812de32d3706e8b892fdfa84a3c0dd7f186b4f607b110fbfd921cbc756d3cc6d"
+  },
+  {
+    "path": "最新版审计-20261208/_scratch/demo_vs_github_hashes.md",
+    "bytes": 5075,
+    "sha256": "b138f353b820324191fc612afe6a6135637bc99f1c1854e62c4067408e28b428"
+  },
+  {
+    "path": "最新版审计-20261208/_scratch/drive_audit_20261208.md",
+    "bytes": 10764,
+    "sha256": "33d5c1589762d41b63e4bb5a81e05ef0e6431d0947ed0bb85ad95dc221cc5743"
+  },
+  {
+    "path": "最新版审计-20261208/_scratch/github_audit_20261208.md",
+    "bytes": 13018,
+    "sha256": "def527f8f78da292cfe350a9bdbdc05c99729d3cf57931a7484c409f4416f5bd"
+  },
+  {
+    "path": "最新版审计-20261208/_scratch/notion_audit_20261208.md",
+    "bytes": 15428,
+    "sha256": "d38066428ab223b0706972e402f36e5cfff57351783a7245a6e6574001e77c5c"
+  },
+  {
+    "path": "最新版审计-20261208/_scratch/process_recovery_ip_visual_20261208.md",
+    "bytes": 13078,
+    "sha256": "15ced3c7f5121d27aaf947f42b438cfcf1b012669607d0d42aa80912715a7b08"
+  },
+  {
+    "path": "最新版审计-20261208/_scratch/process_recovery_timeline_20261208.md",
+    "bytes": 16869,
+    "sha256": "43f5df0144b5f2446586d30efa5e3d93668e0a6c2cbaf37dd0b90a37a65f9ed5"
+  },
+  {
+    "path": "最新版审计-20261208/_scratch/眠语项目demo_20261122全面检修_20261208_v01.zip",
+    "bytes": 1836440,
+    "sha256": "e140da3054656c80c3f1a2207456a92a4a679be27c6a52f6d69d35cc08ada0de"
+  },
+  {
+    "path": "最新版审计-20261208/updated_archives/01_PROJECT_OVERVIEW.md",
+    "bytes": 5504,
+    "sha256": "9e8f8ac50e4502c527c0bbba9923fab4eb04a6469eb7b89c4c27da58ac9f5474"
+  },
+  {
+    "path": "最新版审计-20261208/updated_archives/02_PROJECT_TIMELINE.md",
+    "bytes": 6395,
+    "sha256": "3310b4269e0fe6b9b0960d5815abea2e511e2e3433d6c61b2ab2fa0ffb773df0"
+  },
+  {
+    "path": "最新版审计-20261208/updated_archives/03_DECISION_HISTORY.md",
+    "bytes": 5343,
+    "sha256": "3e8516bd53f48ca17791a21d949e1104a8756914ceb6d4a064f2bd1b1f5f1f0a"
+  },
+  {
+    "path": "最新版审计-20261208/updated_archives/04_TEAM_ROLES.md",
+    "bytes": 4528,
+    "sha256": "03216cdaaa59b364f74da6b0df009d72aa0e30dd0246687653acedfd91161743"
+  },
+  {
+    "path": "最新版审计-20261208/updated_archives/05_PRODUCT_DEVELOPMENT.md",
+    "bytes": 5450,
+    "sha256": "dd2193691b9229653c8819ecbfaaff1f3c386ad19466ce45ca80d18e3471d17a"
+  },
+  {
+    "path": "最新版审计-20261208/updated_archives/06_VISUAL_EVIDENCE_CATALOG.md",
+    "bytes": 3833,
+    "sha256": "065062704ef9ca513df2853ae45792a771de3ca00120ff550598e4ad20ab0494"
+  },
+  {
+    "path": "最新版审计-20261208/updated_archives/07_SOURCE_REGISTER.md",
+    "bytes": 4343,
+    "sha256": "98c87260b54873f206c60b6b965e88e76d2ce433403716237ad877c57a5b9825"
+  },
+  {
+    "path": "最新版审计-20261208/updated_archives/08_GAPS_AND_CONFLICTS.md",
+    "bytes": 4926,
+    "sha256": "35dfe0a21e74a9385ea53a8d1c3a1308a74bdb814df906f0bd98da340531c4f6"
+  },
+  {
+    "path": "最新版审计-20261208/updated_archives/09_HTML_CONTENT_BLUEPRINT.md",
+    "bytes": 6413,
+    "sha256": "1cf1038a44ceb35280329aadde8eea69b6f48490df10ea54d77f2d0ba843e4e9"
+  },
+  {
+    "path": "资料考古更新-20261208/01_PROJECT_OVERVIEW.md",
+    "bytes": 5504,
+    "sha256": "9e8f8ac50e4502c527c0bbba9923fab4eb04a6469eb7b89c4c27da58ac9f5474"
+  },
+  {
+    "path": "资料考古更新-20261208/02_PROJECT_TIMELINE.md",
+    "bytes": 6395,
+    "sha256": "3310b4269e0fe6b9b0960d5815abea2e511e2e3433d6c61b2ab2fa0ffb773df0"
+  },
+  {
+    "path": "资料考古更新-20261208/03_DECISION_HISTORY.md",
+    "bytes": 5343,
+    "sha256": "3e8516bd53f48ca17791a21d949e1104a8756914ceb6d4a064f2bd1b1f5f1f0a"
+  },
+  {
+    "path": "资料考古更新-20261208/04_TEAM_ROLES.md",
+    "bytes": 4528,
+    "sha256": "03216cdaaa59b364f74da6b0df009d72aa0e30dd0246687653acedfd91161743"
+  },
+  {
+    "path": "资料考古更新-20261208/05_PRODUCT_DEVELOPMENT.md",
+    "bytes": 5450,
+    "sha256": "dd2193691b9229653c8819ecbfaaff1f3c386ad19466ce45ca80d18e3471d17a"
+  },
+  {
+    "path": "资料考古更新-20261208/06_VISUAL_EVIDENCE_CATALOG.md",
+    "bytes": 3833,
+    "sha256": "065062704ef9ca513df2853ae45792a771de3ca00120ff550598e4ad20ab0494"
+  },
+  {
+    "path": "资料考古更新-20261208/07_SOURCE_REGISTER.md",
+    "bytes": 4343,
+    "sha256": "98c87260b54873f206c60b6b965e88e76d2ce433403716237ad877c57a5b9825"
+  },
+  {
+    "path": "资料考古更新-20261208/08_GAPS_AND_CONFLICTS.md",
+    "bytes": 4926,
+    "sha256": "35dfe0a21e74a9385ea53a8d1c3a1308a74bdb814df906f0bd98da340531c4f6"
+  },
+  {
+    "path": "资料考古更新-20261208/09_HTML_CONTENT_BLUEPRINT.md",
+    "bytes": 6413,
+    "sha256": "1cf1038a44ceb35280329aadde8eea69b6f48490df10ea54d77f2d0ba843e4e9"
+  },
+  {
+    "path": "资料考古更新-20261208/10_ACCEPTANCE_CHECKLIST.md",
+    "bytes": 3459,
+    "sha256": "b6ec6319c373ca94b93c781973e1c274508f1e27442c4f43aa340ff3e10bf31b"
+  },
+  {
+    "path": "资料考古更新-20261208/10_LATEST_VERSION_AUDIT.md",
+    "bytes": 6527,
+    "sha256": "adf6efea2afec656d2df95f280ef27b1411e383029d71eadcc9f64d35f408df5"
+  },
+  {
+    "path": "资料考古更新-20261208/11_OLD_VS_NEW_DIFFERENCE_REPORT.md",
+    "bytes": 12899,
+    "sha256": "1c74c0a68ead331a42b2b59798df7b22ca7b91f9ee5f7e095baf745099ef5630"
+  },
+  {
+    "path": "资料考古更新-20261208/12_BACKUP_CONSISTENCY_AUDIT.md",
+    "bytes": 7214,
+    "sha256": "1bf91b09bbbc4adaa72f6adb450a2ffbd17ae4a7c627722296031f5910c261c0"
+  },
+  {
+    "path": "资料考古更新-20261208/13_HTML_READINESS_REPORT.md",
+    "bytes": 7265,
+    "sha256": "ebcb4812de94d48b70aa12eca47769a02853695373a204a9ec4d0b38c928fa54"
+  },
+  {
+    "path": "资料考古更新-20261208/BACKUP_LOG_20261208.md",
+    "bytes": 1574,
+    "sha256": "f09a80a89d42a11a2034057ad25a7160cfa6532bb3d9a2dde94d51f5bb2837fe"
+  }
+]
