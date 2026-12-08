@@ -389,7 +389,12 @@ body.fonts-ready .slide-canvas { opacity: 1; transition: opacity 180ms var(--eas
   color: var(--taupe-400);
   line-height: 1.45;
 }
+.nowrap { white-space: nowrap; }
+
+/* v02：右侧定位框不再向下拉满，给上移后的四站轴留出空间 */
 .origin-side {
+  align-self: start;
+  min-height: 470px;
   border: 1px solid var(--line-night);
   border-radius: 6px;
   padding: 24px 22px;
@@ -414,12 +419,13 @@ body.fonts-ready .slide-canvas { opacity: 1; transition: opacity 180ms var(--eas
   height: 1px;
   background: var(--line-night);
 }
+/* v02：整体上移 44px，使站点说明与下方脚注分离；加高以容纳内容 */
 .origin-axis {
   position: absolute;
   left: var(--pad-x);
   right: var(--pad-x);
-  bottom: 108px;
-  height: 92px;
+  bottom: 152px;
+  height: 128px;
 }
 .origin-axis .axis-line {
   position: absolute;
@@ -433,6 +439,7 @@ body.fonts-ready .slide-canvas { opacity: 1; transition: opacity 180ms var(--eas
   grid-template-columns: repeat(4, 1fr);
   gap: 16px;
   position: relative;
+  padding-right: 56px; /* v02：④ 与右侧框竖边／右 pad 拉开呼吸 */
 }
 .station {
   padding-top: 0;
@@ -461,7 +468,7 @@ body.fonts-ready .slide-canvas { opacity: 1; transition: opacity 180ms var(--eas
 .station .meta {
   font-size: 15px;
   color: var(--taupe-400);
-  margin-bottom: 4px;
+  margin-bottom: 0;
   display: flex;
   gap: 8px;
   align-items: center;
@@ -469,12 +476,16 @@ body.fonts-ready .slide-canvas { opacity: 1; transition: opacity 180ms var(--eas
 .station .brief {
   font-size: 15px;
   color: var(--ivory-300);
-  line-height: 1.4;
+  line-height: 1.35;
+  margin-top: 6px;
+  max-width: 100%;
 }
+/* v02：脚注下移，落在站点说明与底栏分隔线之间 */
 .origin-footnote {
   position: absolute;
   left: var(--pad-x);
-  bottom: 86px;
+  bottom: 66px;
+  margin: 0;
   font-size: 14px;
   color: var(--taupe-600);
 }
@@ -485,18 +496,20 @@ body.fonts-ready .slide-canvas { opacity: 1; transition: opacity 180ms var(--eas
   margin-top: 20px;
   height: 520px;
 }
+/* v02：实线止于 12-08 节点圆点之后、合影芯片之前 */
 .tl-rail {
   position: absolute;
-  left: 0; right: 80px;
+  left: 0; right: 164px;
   top: 260px;
   height: 2px;
   background: var(--lamp-400);
 }
+/* v02：右侧虚线尾段只连到空心圆，不再横穿「团队合影待补充」 */
 .tl-rail .tail {
   position: absolute;
-  right: -80px;
+  right: -70px;
   top: 0;
-  width: 80px;
+  width: 70px;
   height: 2px;
   border-top: 2px dashed var(--pending);
 }
@@ -559,6 +572,15 @@ body.fonts-ready .slide-canvas { opacity: 1; transition: opacity 180ms var(--eas
   height: 42px;
   padding: 2px;
 }
+/* v02：Demo 图注移到缩略图上方 */
+.tl-node .thumb-cap {
+  margin-top: 6px;
+  font-size: 12px;
+  line-height: 1.4;
+  color: var(--taupe-600);
+  white-space: nowrap;
+}
+.tl-node .thumb-cap + .thumbs { margin-top: 6px; }
 .tl-plan {
   position: absolute;
   left: 18%;
@@ -576,20 +598,35 @@ body.fonts-ready .slide-canvas { opacity: 1; transition: opacity 180ms var(--eas
   transform: rotate(45deg);
   flex-shrink: 0;
 }
+/* v02：合影待补充芯片移到轴线下方右侧空区，左移并内收，完整落在画布内 */
 .tl-pending {
   position: absolute;
-  right: 0;
-  top: 210px;
-  width: 160px;
+  right: 48px;
+  top: 430px;
+  width: 168px;
   text-align: center;
 }
+/* 空心圆固定在轴线上（wrap y 260 为轴心），与下移的芯片分离 */
 .tl-pending .hollow {
+  position: absolute;
+  left: 50%;
+  top: -168px;
+  margin-left: -8px;
   width: 16px;
   height: 16px;
   border: 1.5px dashed var(--pending);
   border-radius: 50%;
-  margin: 0 auto 12px;
-  background: transparent;
+  background: var(--night-900);
+  z-index: 1;
+}
+/* 空心圆 → 芯片 的竖直虚线连接 */
+.tl-pending::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: -152px;
+  height: 152px;
+  border-left: 1.5px dashed var(--pending);
 }
 .tl-pending .box {
   border: 1.5px dashed var(--pending);
