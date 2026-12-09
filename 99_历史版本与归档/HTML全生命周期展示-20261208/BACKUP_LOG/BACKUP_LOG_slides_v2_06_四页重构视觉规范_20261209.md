@@ -30,5 +30,5 @@
 - 本地 v02：md5 `1251d7614fc14ed10b880ec7aed1887d`；38421 B。主件与 v02 副本一致。
 - 本地 v01：md5 `d1465487c2c648ac9f85bdd9eae9e270`；33688 B；未改。
 - Drive v02：`06_四页重构视觉规范_20261209_v02.md` id `1YpEvT3m5Lp6Vs6ttUwPwb_PgHinULUgx`（父 phase1 `1zagKL7RWfC_WVXEQaq-a30EyBFPzsrSY`）。下载回读 md5 一致 ✓。未覆盖 Drive 上的 v01（id `1fJw2h3A4y1tVRM6mBeRz0Ss57ayKKIGo`）。
-- GitHub：已追加本 PR、不合 main。PR：https://github.com/Mingqi-Cai/Mianyu/pull/5。commit：COMMIT_SHA_PENDING
+- GitHub：已追加本 PR、不合 main。PR：https://github.com/Mingqi-Cai/Mianyu/pull/5。commit：38b3bd73eabc60103c1fc16c943919a320546521
 - 未改 HTML：`deck/index.html` md5 `aa8635ba5c408896871e092b03a0e7a5`；`deck/assets/css/deck.css` md5 `4812be03dcfeb1dbfe9a7ad7a82c1233`；`deck_20261208_v03.tar.gz` md5 `2ae98271d8000805c4b3843c401b1b78`。
