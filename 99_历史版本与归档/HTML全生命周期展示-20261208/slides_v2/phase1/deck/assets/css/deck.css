@@ -28,22 +28,25 @@
   font-display: swap;
 }
 
+/* 配色 v03｜B 象牙纸灯（2026-12-08 用户锁定）：由深暖夜底翻转为象牙纸浅底 parchment；
+   token 名保留不改名，--ivory-100／--ivory-300 语义翻转（原夜底浅字 → 深墨主字／次级字）；
+   灯金仅用于线／点／描边／进度／节点，不作浅底文字。见 05_配色修订_更暖更金_20261208.md */
 :root {
-  --night-900: #100d0a;
-  --night-800: #1b1611;
-  --ivory-100: #f3e6d4;
-  --ivory-300: #d7c4a8;
-  --taupe-400: #9a8a76;
-  --taupe-600: #6f6356;
-  --paper-100: #f4efe6;
-  --lamp-400: #e8b86d;
-  --lamp-600: #c4843a;
-  --lamp-800: #8a5a28;
-  --ink-900: #2a2118;
-  --ink-600: #6b5d4c;
-  --line-night: rgba(232, 184, 109, 0.22);
-  --plan-night: #7fa39a;
-  --pending: #b9a894;
+  --night-900: #E8D9C4;  /* 语义：幻灯／视口底 parchment（名含 night，实为浅底） */
+  --night-800: #F4EBD9;  /* 语义：面板／抬升 cream */
+  --ivory-100: #2A2118;  /* 语义翻转：原夜底浅字 → 主文字 ink */
+  --ivory-300: #6B5D4C;  /* 语义翻转：原夜底浅次字 → 次级字 */
+  --taupe-400: #8A7A66;  /* 眉题／次要灰褐 */
+  --taupe-600: #6B5D4C;  /* 更次／灰态 */
+  --paper-100: #FFF8EE;  /* 卡片浅 */
+  --lamp-400:  #E8B86D;  /* 灯金亮：高光／进度／节点／焦点（不作浅底文字） */
+  --lamp-600:  #C4843A;  /* 灯金：主强调（不作浅底文字） */
+  --lamp-800:  #A86B2C;  /* 强调线 */
+  --ink-900:   #2A2118;  /* 主字 */
+  --ink-600:   #6B5D4C;  /* 次级字 */
+  --line-night: rgba(168, 107, 44, 0.28); /* 浅底分隔线 */
+  --plan-night: #5F8F82; /* 计划青绿 */
+  --pending:    #8A7A66; /* 待核实（虚线语义） */
 
   --slide-w: 1920px;
   --slide-h: 1080px;
@@ -75,7 +78,7 @@ html, body {
   width: 100%;
   height: 100%;
   overflow: hidden;
-  background: #0b0907;
+  background: #E8D9C4;
   color: var(--ivory-100);
   font-family: var(--font-body);
   -webkit-font-smoothing: antialiased;
@@ -91,7 +94,7 @@ body.fonts-ready .slide-canvas { opacity: 1; transition: opacity 180ms var(--eas
   align-items: center;
   justify-content: center;
   overflow: hidden;
-  background: #0b0907;
+  background: #E8D9C4;
 }
 
 .slide-canvas {
@@ -193,7 +196,7 @@ body.fonts-ready .slide-canvas { opacity: 1; transition: opacity 180ms var(--eas
 }
 .btn.is-active {
   border-color: var(--lamp-400);
-  color: var(--lamp-400);
+  color: var(--ink-900); /* v03：灯金不作浅底文字 */
 }
 
 .progress {
@@ -267,15 +270,15 @@ body.fonts-ready .slide-canvas { opacity: 1; transition: opacity 180ms var(--eas
   color: var(--ivory-300);
   white-space: nowrap;
 }
-.tag.tag-e { border-color: var(--lamp-400); color: var(--lamp-400); }
+.tag.tag-e { border-color: var(--lamp-400); color: var(--ink-900); } /* v03：文字改主字，灯金留描边 */
 .tag.tag-p {
   border-style: dashed;
   border-color: var(--plan-night);
-  color: var(--plan-night);
+  color: var(--ink-600); /* v03：计划小字改次级字，青绿留虚线 */
 }
 .tag.tag-lamp {
   border-color: var(--lamp-400);
-  color: var(--lamp-400);
+  color: var(--ink-900); /* v03 */
 }
 .tag.tag-ink {
   border-color: var(--ink-600);
@@ -398,7 +401,7 @@ body.fonts-ready .slide-canvas { opacity: 1; transition: opacity 180ms var(--eas
   border: 1px solid var(--line-night);
   border-radius: 6px;
   padding: 24px 22px;
-  background: rgba(27, 22, 17, 0.55);
+  background: var(--night-800); /* v03：深色半透明底 → 面板 cream */
   display: flex;
   flex-direction: column;
   gap: 22px;
@@ -407,7 +410,7 @@ body.fonts-ready .slide-canvas { opacity: 1; transition: opacity 180ms var(--eas
   margin: 0 0 8px;
   font-size: 20px;
   font-weight: 700;
-  color: var(--lamp-400);
+  color: var(--ink-900); /* v03：灯金不作浅底文字 */
 }
 .origin-side p {
   margin: 0;
@@ -589,7 +592,7 @@ body.fonts-ready .slide-canvas { opacity: 1; transition: opacity 180ms var(--eas
   align-items: center;
   gap: 10px;
   font-size: 15px;
-  color: var(--plan-night);
+  color: var(--ink-600); /* v03：计划小字改次级字，菱形虚线仍为计划青绿 */
 }
 .tl-plan .diamond {
   width: 10px;
@@ -633,7 +636,7 @@ body.fonts-ready .slide-canvas { opacity: 1; transition: opacity 180ms var(--eas
   border-radius: 4px;
   padding: 10px 8px;
   font-size: 15px;
-  color: var(--pending);
+  color: var(--ink-600); /* v03：待补充小字改次级字，虚线框仍为 --pending */
   line-height: 1.4;
 }
 .tl-status {
@@ -709,7 +712,7 @@ body.fonts-ready .slide-canvas { opacity: 1; transition: opacity 180ms var(--eas
   border: 1px solid var(--line-night);
   border-radius: 6px;
   padding: 14px;
-  background: rgba(27,22,17,0.55);
+  background: var(--night-800); /* v03：深色半透明底 → 面板 cream */
 }
 .yexian-box p {
   margin: 0 0 10px;
@@ -745,7 +748,7 @@ body.fonts-ready .slide-canvas { opacity: 1; transition: opacity 180ms var(--eas
 }
 .ip-track .step strong {
   display: block;
-  color: var(--lamp-400);
+  color: var(--ink-900); /* v03：灯金不作浅底文字 */
   font-size: 13px;
   margin-bottom: 4px;
   font-weight: 500;
@@ -754,9 +757,9 @@ body.fonts-ready .slide-canvas { opacity: 1; transition: opacity 180ms var(--eas
 .ip-track .step.is-open {
   border-style: dashed;
   border-color: var(--pending);
-  color: var(--pending);
+  color: var(--ink-600); /* v03：待核实小字改次级字，虚线框仍为 --pending */
 }
-.ip-track .step.is-open strong { color: var(--pending); }
+.ip-track .step.is-open strong { color: var(--ink-600); } /* v03 */
 .ip-foot {
   margin-top: 14px;
   display: flex;
@@ -778,7 +781,7 @@ body.fonts-ready .slide-canvas { opacity: 1; transition: opacity 180ms var(--eas
   display: flex;
   align-items: center;
   justify-content: center;
-  background: rgba(11, 9, 7, 0.55);
+  background: rgba(42, 33, 24, 0.30); /* v03：近黑遮罩 → 墨色暖遮罩 */
   opacity: 0;
   visibility: hidden;
   pointer-events: none;
@@ -795,7 +798,7 @@ body.fonts-ready .slide-canvas { opacity: 1; transition: opacity 180ms var(--eas
   border: 1px solid var(--line-night);
   border-radius: 8px;
   padding: 36px 40px 28px;
-  box-shadow: 0 24px 80px rgba(0,0,0,0.45);
+  box-shadow: 0 24px 80px rgba(42, 33, 24, 0.22); /* v03：纯黑阴影 → 墨色阴影 */
 }
 .toc-panel h2 {
   margin: 0 0 24px;
@@ -842,7 +845,7 @@ body.fonts-ready .slide-canvas { opacity: 1; transition: opacity 180ms var(--eas
   box-shadow: inset 3px 0 0 var(--lamp-400);
 }
 .toc-list .num {
-  color: var(--lamp-400);
+  color: var(--ink-900); /* v03：灯金不作浅底文字 */
   font-variant-numeric: tabular-nums;
   min-width: 2.2em;
   letter-spacing: 0.06em;
