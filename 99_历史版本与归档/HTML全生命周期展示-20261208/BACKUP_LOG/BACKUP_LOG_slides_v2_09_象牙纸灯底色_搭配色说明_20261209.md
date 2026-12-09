@@ -10,7 +10,7 @@
 | 本地主件 | `/workspace/眠语HTML全生命周期展示-20261208/slides_v2/phase1/09_象牙纸灯底色_搭配色说明_20261209.md` | md5 `1f0c2ad3b91a117c868cbc8c807f8342`；6381 B |
 | 本地版本化副本 | `…/phase1/09_象牙纸灯底色_搭配色说明_20261209_v01.md` | md5 同上 |
 | Drive | `09_象牙纸灯底色_搭配色说明_20261209_v01.md` id `1eD4g_uDdbRRNwgaOdDSd8MI277-cfCQ7`（父 phase1 `1zagKL7RWfC_WVXEQaq-a30EyBFPzsrSY`） | 下载回读 md5／size 一致 ✓ |
-| GitHub | https://github.com/Mingqi-Cai/Mianyu/pull/5 | 已追加本 PR、不合 main。commit：COMMIT_SHA_PENDING |
+| GitHub | https://github.com/Mingqi-Cai/Mianyu/pull/5 | 已追加本 PR、不合 main。commit：186943d8ff1da8e9a13c0a05889ff9961989fa30 |
 
 ## 未改动核对
 - `deck/index.html` md5 `aa8635ba5c408896871e092b03a0e7a5`
