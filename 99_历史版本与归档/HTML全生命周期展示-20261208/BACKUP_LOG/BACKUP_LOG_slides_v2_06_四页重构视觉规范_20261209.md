@@ -11,7 +11,7 @@
 | 本地（版本化副本） | `…/phase1/06_四页重构视觉规范_20261209_v01.md` | md5 同上；33688 B；新建，未覆盖旧文件 |
 | Drive | `06_四页重构视觉规范_20261209_v01.md` id `1fJw2h3A4y1tVRM6mBeRz0Ss57ayKKIGo`（父 phase1 `1zagKL7RWfC_WVXEQaq-a30EyBFPzsrSY`） | 已上传 text/markdown；上传前列表无同名文件，未覆盖；下载回读 md5／size 一致 ✓ |
 | Drive 链接 | https://drive.google.com/file/d/1fJw2h3A4y1tVRM6mBeRz0Ss57ayKKIGo/view | 可打开 |
-| GitHub | https://github.com/Mingqi-Cai/Mianyu/pull/5 ；仓内目标 `99_历史版本与归档/HTML全生命周期展示-20261208/slides_v2/phase1/` | 已追加本 PR、不合 main。commit：COMMIT_SHA_PENDING |
+| GitHub | https://github.com/Mingqi-Cai/Mianyu/pull/5 ；仓内目标 `99_历史版本与归档/HTML全生命周期展示-20261208/slides_v2/phase1/` | 已追加本 PR、不合 main。commit：ea0514526781a435377d01ebaa7c8a42fe9776fd |
 
 ## 未改动核对
 - `deck/`（v03）目录及全部文件：mtime／size／md5 与开工前快照一致 ✓
