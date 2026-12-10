@@ -1,0 +1,204 @@
+{
+ "box": {
+  "l": 1224,
+  "t": 673.34375,
+  "r": 1864,
+  "b": 1032,
+  "w": 640,
+  "h": 358.65625
+ },
+ "groupRel": {
+  "l": 22,
+  "t": 18,
+  "r": 511.67,
+  "b": 275.53
+ },
+ "gw": 489.671875,
+ "gh": 257.53125,
+ "wRatio": 0.7651,
+ "hRatio": 0.718,
+ "areaRatio": 0.5494,
+ "margins": {
+  "top": 18,
+  "bottom": 83.13,
+  "left": 22,
+  "right": 128.33
+ },
+ "elems": {
+  "h3": {
+   "l": 22,
+   "t": 18,
+   "r": 287.05,
+   "b": 74
+  },
+  "h3box": {
+   "l": 22,
+   "t": 18,
+   "r": 618,
+   "b": 74
+  },
+  "badge": {
+   "l": 22,
+   "t": 90.69,
+   "r": 324.86,
+   "b": 146.88
+  },
+  "lis": [
+   {
+    "l": 22,
+    "t": 167.47,
+    "r": 293,
+    "b": 210.53
+   },
+   {
+    "l": 347,
+    "t": 167.47,
+    "r": 618,
+    "b": 210.53
+   },
+   {
+    "l": 22,
+    "t": 231.53,
+    "r": 293,
+    "b": 274.59
+   },
+   {
+    "l": 347,
+    "t": 231.53,
+    "r": 618,
+    "b": 274.59
+   }
+  ],
+  "liText": [
+   {
+    "l": 54,
+    "t": 165.47,
+    "r": 173.59,
+    "b": 211.47
+   },
+   {
+    "l": 379,
+    "t": 165.47,
+    "r": 511.67,
+    "b": 211.47
+   },
+   {
+    "l": 54,
+    "t": 229.53,
+    "r": 286.17,
+    "b": 275.53
+   },
+   {
+    "l": 379,
+    "t": 229.53,
+    "r": 511.67,
+    "b": 275.53
+   }
+  ]
+ },
+ "styles": {
+  "box": {
+   "fontSize": "16px",
+   "lineHeight": "normal",
+   "marginTop": "0px",
+   "marginBottom": "0px",
+   "paddingTop": "18px",
+   "paddingBottom": "16px",
+   "paddingLeft": "22px",
+   "paddingRight": "22px",
+   "letterSpacing": "normal",
+   "fontFamily": "\"Mianyu Sans SC Subset\", \"Noto Sans SC\", \"PingFang SC\", \"Microsoft YaHei\", sans-serif",
+   "fontWeight": "400",
+   "rowGap": "normal",
+   "columnGap": "normal",
+   "display": "flex"
+  },
+  "h3": {
+   "fontSize": "38.92px",
+   "lineHeight": "normal",
+   "marginTop": "0px",
+   "marginBottom": "16.7px",
+   "paddingTop": "0px",
+   "paddingBottom": "0px",
+   "paddingLeft": "0px",
+   "paddingRight": "0px",
+   "letterSpacing": "2.3352px",
+   "fontFamily": "\"Mianyu Serif SC Subset\", \"Noto Serif SC\", \"Songti SC\", serif",
+   "fontWeight": "700",
+   "rowGap": "normal",
+   "columnGap": "normal",
+   "display": "block"
+  },
+  "num": {
+   "fontSize": "38.92px",
+   "lineHeight": "normal",
+   "marginTop": "0px",
+   "marginBottom": "0px",
+   "paddingTop": "0px",
+   "paddingBottom": "0px",
+   "paddingLeft": "0px",
+   "paddingRight": "0px",
+   "letterSpacing": "2.3352px",
+   "fontFamily": "\"Mianyu Serif SC Subset\", \"Noto Serif SC\", \"Songti SC\", serif",
+   "fontWeight": "700",
+   "rowGap": "normal",
+   "columnGap": "normal",
+   "display": "inline"
+  },
+  "badge": {
+   "fontSize": "25px",
+   "lineHeight": "normal",
+   "marginTop": "0px",
+   "marginBottom": "20.6px",
+   "paddingTop": "10.1px",
+   "paddingBottom": "10.1px",
+   "paddingLeft": "25px",
+   "paddingRight": "25px",
+   "letterSpacing": "1.5px",
+   "fontFamily": "\"Mianyu Sans SC Subset\", \"Noto Sans SC\", \"PingFang SC\", \"Microsoft YaHei\", sans-serif",
+   "fontWeight": "600",
+   "rowGap": "normal",
+   "columnGap": "normal",
+   "display": "block"
+  },
+  "ul": {
+   "fontSize": "16px",
+   "lineHeight": "normal",
+   "marginTop": "0px",
+   "marginBottom": "0px",
+   "paddingTop": "0px",
+   "paddingBottom": "0px",
+   "paddingLeft": "0px",
+   "paddingRight": "0px",
+   "letterSpacing": "normal",
+   "fontFamily": "\"Mianyu Sans SC Subset\", \"Noto Sans SC\", \"PingFang SC\", \"Microsoft YaHei\", sans-serif",
+   "fontWeight": "400",
+   "rowGap": "21px",
+   "columnGap": "54px",
+   "display": "grid"
+  },
+  "li": {
+   "fontSize": "31.9px",
+   "lineHeight": "43.065px",
+   "marginTop": "0px",
+   "marginBottom": "0px",
+   "paddingTop": "0px",
+   "paddingBottom": "0px",
+   "paddingLeft": "32px",
+   "paddingRight": "0px",
+   "letterSpacing": "1.276px",
+   "fontFamily": "\"Mianyu Sans SC Subset\", \"Noto Sans SC\", \"PingFang SC\", \"Microsoft YaHei\", sans-serif",
+   "fontWeight": "600",
+   "rowGap": "normal",
+   "columnGap": "normal",
+   "display": "list-item"
+  },
+  "dot": {
+   "w": "14px",
+   "h": "14px",
+   "top": "17.545px"
+  }
+ },
+ "gridCols": "271px 271px",
+ "active": "8"
+}
