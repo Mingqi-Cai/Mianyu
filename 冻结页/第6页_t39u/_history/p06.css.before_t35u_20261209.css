@@ -1,0 +1,161 @@
+/* 第 6 页「守绒迭代」：独立样式，不改共享 css */
+
+.slide-shou {
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.slide-shou > .slide-bg {
+  background-image: url("../img/bg_p05_rail.png");
+}
+
+/* 左上标题：对齐冻结第 4 页「现行 Demo」 */
+.slide-shou .p6-head {
+  position: absolute;
+  left: 64px;
+  right: 64px;
+  top: 64px;
+  z-index: 5;
+}
+
+.slide-shou .p6-eyebrow {
+  margin: 0 0 6px;
+  font-size: 14px;
+  letter-spacing: 0.12em;
+  color: #D18B6B;
+  font-weight: 600;
+}
+
+.slide-shou .p6-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 40px;
+  font-weight: 700;
+  color: #51443C;
+  line-height: 1.15;
+}
+
+.slide-shou .p6-title-rule {
+  width: 88px;
+  height: 4px;
+  margin-top: 10px;
+  background: #D18B6B;
+  border-radius: 1px;
+}
+
+.slide-shou .p6-ai-note {
+  margin: 14px 0 0;
+  font-size: 15px;
+  letter-spacing: 0.04em;
+  color: var(--ink-2);
+  line-height: 1.15;
+}
+
+/* 主区：两版并排对照 + 中间箭头 */
+.slide-shou .p6-compare {
+  position: absolute;
+  left: 96px;
+  right: 96px;
+  top: 210px;
+  bottom: 168px;
+  z-index: 4;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 28px;
+}
+
+.slide-shou .p6-ver {
+  margin: 0;
+  flex: 0 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 620px;
+  max-width: 36vw;
+}
+
+.slide-shou .p6-frame {
+  position: relative;
+  width: 100%;
+  height: auto;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  overflow: hidden;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  border: none;
+}
+
+.slide-shou .p6-frame img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  object-position: center bottom;
+  background: transparent;
+}
+
+.slide-shou .p6-ver figcaption {
+  margin-top: 14px;
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--title-brown);
+  letter-spacing: 0.08em;
+  text-align: center;
+}
+
+.slide-shou .p6-ver figcaption span {
+  display: block;
+  margin-top: 4px;
+  font-family: var(--font-ui, var(--font-sans, sans-serif));
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  color: var(--ink-2);
+}
+
+.slide-shou .p6-arrow {
+  flex: 0 0 auto;
+  align-self: center;
+  margin-bottom: 72px;
+  font-family: var(--font-display);
+  font-size: 42px;
+  font-weight: 700;
+  color: var(--accent-terra);
+  line-height: 1;
+  user-select: none;
+}
+
+/* 底部文字承接：夜弦只文字 */
+.slide-shou .p6-foot {
+  position: absolute;
+  left: 96px;
+  right: 96px;
+  bottom: 56px;
+  z-index: 5;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  align-items: flex-start;
+}
+
+.slide-shou .p6-night {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--title-brown);
+  line-height: 1.35;
+}
+
+.slide-shou .p6-night-note {
+  margin: 0;
+  font-size: 14px;
+  color: var(--ink-2);
+  line-height: 1.4;
+  max-width: 920px;
+}
