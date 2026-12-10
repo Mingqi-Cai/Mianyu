@@ -1,0 +1,23 @@
+<!DOCTYPE html><html><body>
+<script>
+(async () => {
+  const u = new URLSearchParams(location.search);
+  const page = u.get('p') || '1';
+  const target = `index.html#${page}`;
+  // open in iframe
+  const f = document.createElement('iframe');
+  f.style.cssText='position:fixed;inset:0;width:1920px;height:1080px;border:0';
+  f.src = target;
+  document.body.appendChild(f);
+  await new Promise(r => f.onload = r);
+  const doc = f.contentDocument;
+  // wait fonts
+  if (doc.fonts) await doc.fonts.ready;
+  // wait images
+  const imgs = [...doc.images];
+  await Promise.all(imgs.map(img => img.complete ? 0 : new Promise(res => { img.onload=img.onerror=res; })));
+  // extra paint
+  await new Promise(r => setTimeout(r, 500));
+  document.title = 'READY';
+})();
+</script></body></html>
