@@ -1,0 +1,29 @@
+# deck_20261208_v01 checksums
+# generated 2026-12-08 22:10:37 Asia/Shanghai
+4b2edb857677d602b6087e735eee85d0  deck_20261208_v01.tar.gz
+
+## files inside deck/
+5721eaa087e5a4d031ec2dc91b66e175  deck/README.md
+10fd5e91a084746c6e9be9a02b6e8f9f  deck/assets/css/deck.css
+4538a5afdd18ccebd224405ffe3dee4b  deck/assets/fonts/LICENSE-NotoSansSC.txt
+4538a5afdd18ccebd224405ffe3dee4b  deck/assets/fonts/LICENSE-NotoSerifSC.txt
+67b175bd94c2162dcf976cef34fc74bb  deck/assets/fonts/NotoSansSC-Bold.subset.woff2
+72dbe39e70189020d56f4632b7785467  deck/assets/fonts/NotoSansSC-Regular.subset.woff2
+ba336d844dff098530aca4c83eeb0583  deck/assets/fonts/NotoSerifSC-Bold.subset.woff2
+b893746787b31935b9ea20fa7e0d52c8  deck/assets/fonts/NotoSerifSC-Regular.subset.woff2
+6b07d81e355e37f8ad95d215bde180f3  deck/assets/img/ve-02-选题简报.png
+7f407a11d51657c152c2f78afc6cd8f9  deck/assets/img/ve-03-创新想法_cropped.png
+38cf38c47ed0b3d07d9617bab9a2cf85  deck/assets/img/ve-04-导师包.png
+8f7500a10440520806c143dd5341aba1  deck/assets/img/ve-08-research-cover.png
+b7b282b62e28590d29e16c34a10e83c8  deck/assets/img/ve-14-jiji-hero.jpg
+124d47935b411c6b54e9607f5d2af65b  deck/assets/img/ve-15-shou-hero.jpg
+28e6053db2a8cb2a8f3bbb329a180e91  deck/assets/img/ve-16-ying-hero.jpg
+e249c50869c20c74a5a8f822e9453921  deck/assets/img/ve-17-bobo-hero.jpg
+7898679413078b4423bc278b483c03e2  deck/assets/img/ve-18-lanlan-hero.jpg
+f0d7aad3f0993759464a34090aac6543  deck/assets/img/ve-19-merch-lineup.jpg
+537c44390d1417626911abca38267cc2  deck/assets/img/ve-33-shou-v3v4-front.png
+ab484aa47ad66e6b875da25cd241b459  deck/assets/img/ve-51-demo-room.png
+e276f2cf9ae0b0f0056b089cefeea77b  deck/assets/img/ve-52-ying-home.png
+7be6764c6a2070852ee114f3841a9842  deck/assets/img/ve-55-bobo-seated.png
+2d08f167b7ec901821397d06a15ae779  deck/assets/js/deck.js
+928a394a49050915a78c31c944b66fbb  deck/index.html
