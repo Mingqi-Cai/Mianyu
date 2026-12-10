@@ -1,0 +1,146 @@
+/* 第 11 页「最终成果陈列｜Demo」：独立样式，不改共享 css / 不改第 1–8 页 */
+
+.slide-results11 {
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.slide-results11 > .slide-bg {
+  background-image: url("../img/bg_p05_rail.png");
+}
+
+/* 标题：对齐上一版第 9 页 */
+.slide-results11 .p11-head {
+  position: absolute;
+  left: 72px;
+  right: 72px;
+  top: 78px;
+  z-index: 5;
+}
+
+.slide-results11 .p11-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 50px;
+  font-weight: 700;
+  color: #51443C;
+  line-height: 1.15;
+  letter-spacing: 0.02em;
+}
+
+.slide-results11 .p11-title-rule {
+  width: 96px;
+  height: 4px;
+  margin-top: 12px;
+  background: #D18B6B;
+  border-radius: 1px;
+}
+
+.slide-results11 .p11-sub {
+  margin: 14px 0 0;
+  font-size: 22px;
+  font-weight: 500;
+  color: #51443C;
+  letter-spacing: 0.04em;
+  line-height: 1.35;
+}
+
+/* 主体：Demo 多状态全局缩略总览 */
+.slide-results11 .p11-body {
+  position: absolute;
+  left: 56px;
+  right: 56px;
+  top: 190px;
+  bottom: 36px;
+  z-index: 4;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 0;
+}
+
+.slide-results11 .p11-overview {
+  flex: 1 1 auto;
+  min-height: 0;
+  width: fit-content;
+  max-width: 100%;
+  max-height: 100%;
+  background: rgba(244, 235, 217, 0.62);
+  border-radius: 22px;
+  box-shadow: inset 0 0 0 1px rgba(81, 68, 60, 0.06);
+  padding: 14px 16px 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.slide-results11 .p11-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 182px);
+  grid-template-rows: repeat(2, 394px);
+  gap: 14px;
+  width: max-content;
+  height: max-content;
+  max-width: 100%;
+}
+
+.slide-results11 .p11-thumb {
+  position: relative;
+  width: 182px;
+  height: 394px;
+  min-width: 0;
+  min-height: 0;
+  background: rgba(255, 250, 240, 0.78);
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(81, 68, 60, 0.10);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.slide-results11 .p11-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center top;
+  display: block;
+}
+
+.slide-results11 .p11-thumb .cap {
+  position: absolute;
+  left: 8px;
+  right: 8px;
+  bottom: 8px;
+  z-index: 1;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: rgba(255, 250, 240, 0.92);
+  background: rgba(81, 68, 60, 0.55);
+  border-radius: 999px;
+  padding: 4px 10px;
+  line-height: 1.35;
+  text-align: center;
+  pointer-events: none;
+}
+
+.slide-results11 .p11-meta {
+  flex: 0 0 auto;
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: #6B5B4C;
+  letter-spacing: 0.06em;
+  line-height: 1.35;
+}
+
+/* 第 11 页激活时隐藏右下浮层分母；不改其他页显示 */
+#slide-canvas:has(.slide-results11.is-active) .float-pager .sep,
+#slide-canvas:has(.slide-results11.is-active) .float-pager .total {
+  display: none;
+}
