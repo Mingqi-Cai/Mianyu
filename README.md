@@ -8,5 +8,7 @@
 
 - final-01 = 前五页冻结最终版。可打开目录 [final-01/](final-01/)，原样压缩包 [final-01.zip](final-01.zip)。
 - final-02 = 第 6 页冻结版（整套含第 1–6 页）。可打开目录 [final-02/](final-02/)，原样压缩包 [final-02.zip](final-02.zip)。
+- final-03 = 第 7 页冻结版。可打开目录 [final-03/](final-03/)，原样压缩包 [final-03.zip](final-03.zip)。
+- final-04 = 第 8 页冻结版（左边试验两列）。可打开目录 [final-04/](final-04/)，原样压缩包 [final-04.zip](final-04.zip)。
 
-后续 final-03、final-04 将另行追加。命名对照见 [说明_final命名.txt](说明_final命名.txt)。
+命名对照见 [说明_final命名.txt](说明_final命名.txt)。
