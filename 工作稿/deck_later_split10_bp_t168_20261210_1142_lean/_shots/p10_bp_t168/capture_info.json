@@ -1,0 +1,17 @@
+{
+  "title": "最终成果陈列",
+  "sub": "商业计划书",
+  "chromeRight": "10",
+  "cur": "10",
+  "sepDisp": "none",
+  "totalDisp": "none",
+  "totalText": "",
+  "thumbs": 32,
+  "btnNextDisabled": true,
+  "overflow": {
+    "scrollW": 1824,
+    "clientW": 1824,
+    "scrollH": 826,
+    "clientH": 826
+  }
+}

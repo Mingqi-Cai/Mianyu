@@ -1,0 +1,166 @@
+/* 眠语封面分页 · p01_cover · 2026-12-09
+ * 只作用于 .slide-cover；不改共享 deck.css。
+ * 依据 13 号匹配：学 W06 第 01 页标题纵列 + 第 04 页大图主体。
+ */
+
+/* 保险：若旧 class 残留，封面内强制隐藏 */
+.slide-cover .p1-accent,
+.slide-cover .p1-divider {
+  display: none !important;
+}
+
+.slide-cover {
+  background: var(--paper);
+}
+
+/* 细腻纸纹（极淡，不抢主视觉） */
+.slide-cover .p1-paper {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  opacity: 0.045;
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='0.55'/%3E%3C/svg%3E");
+  background-size: 160px 160px;
+  mix-blend-mode: multiply;
+}
+
+/* 克制月亮与星星：浅、少、不铺深色星空 */
+.slide-cover .p1-sky {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.slide-cover .p1-moon {
+  position: absolute;
+  top: 88px;
+  right: 96px;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 32% 32%, #F6EADB 0%, #E6C9A0 62%, rgba(200, 157, 96, 0.35) 100%);
+  opacity: 0.38;
+  box-shadow: 0 0 18px rgba(232, 201, 150, 0.18);
+}
+
+.slide-cover .p1-star {
+  position: absolute;
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background: rgba(81, 68, 60, 0.28);
+  opacity: 0.55;
+}
+
+.slide-cover .p1-star-a { top: 118px; right: 210px; width: 2px; height: 2px; }
+.slide-cover .p1-star-b { top: 168px; right: 150px; width: 3px; height: 3px; opacity: 0.4; }
+.slide-cover .p1-star-c { top: 210px; right: 280px; width: 2px; height: 2px; opacity: 0.35; }
+.slide-cover .p1-star-d { top: 142px; right: 340px; width: 2px; height: 2px; opacity: 0.3; }
+
+/* 左侧标题纵列：小眉题 → 大标题 → 短强调线 → 副题 → 年份 */
+.slide-cover .p1-copy {
+  position: absolute;
+  left: 72px;
+  top: 268px;
+  width: 480px;
+  z-index: 3;
+}
+
+.slide-cover .p1-eyebrow {
+  margin: 0 0 22px;
+  font-family: var(--font-body);
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.4;
+  letter-spacing: 0.28em;
+  color: var(--ink-2);
+}
+
+.slide-cover .p1-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 108px;
+  font-weight: 700;
+  line-height: 1.02;
+  color: var(--title-brown);
+  letter-spacing: 0.14em;
+}
+
+.slide-cover .p1-rule {
+  width: 88px;
+  height: 4px;
+  margin: 26px 0 28px;
+  background: var(--accent-terra);
+  border-radius: 1px;
+}
+
+.slide-cover .p1-tagline {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 28px;
+  line-height: 1.45;
+  color: var(--ink);
+  max-width: 440px;
+  font-weight: 400;
+}
+
+.slide-cover .p1-year {
+  margin: 36px 0 0;
+  font-family: var(--font-body);
+  font-size: 20px;
+  color: var(--ink-2);
+  letter-spacing: 0.16em;
+}
+
+/* 旧 meta 若残留也不显示 */
+.slide-cover .p1-meta { display: none !important; }
+
+/* 合集主视觉：未裁 jpg，原比例，靠近标题，不做窄横幅 */
+.slide-cover .p1-visual {
+  position: absolute;
+  left: 580px;
+  top: 188px;
+  width: 1180px;
+  height: auto;
+  margin-top: 0;
+  overflow: visible;
+  z-index: 2;
+}
+
+.slide-cover .p1-visual img {
+  width: 1180px;
+  height: auto;
+  max-width: none;
+  object-fit: contain;
+  object-position: center center;
+  display: block;
+}
+
+/* VE-19：合集图下方偏左，明显高于右下控件 */
+.slide-cover .p1-evid {
+  position: absolute;
+  left: 580px;
+  top: 878px;
+  right: auto;
+  bottom: auto;
+  font-size: 14px;
+  color: var(--ink);
+  letter-spacing: 0.1em;
+  z-index: 3;
+}
+
+/* 封面内页脚细线：右侧收短，避开 chrome-float */
+.slide-cover .p1-chrome-bot {
+  position: absolute;
+  left: 72px;
+  right: 320px;
+  bottom: 36px;
+  height: 0;
+  border-top: 1px solid var(--title-brown);
+  opacity: 0.22;
+  z-index: 2;
+  pointer-events: none;
+}
