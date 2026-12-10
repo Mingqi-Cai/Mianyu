@@ -1,0 +1,120 @@
+/* ==========================================================
+   第 2 页专用样式｜v08 p02_origin｜2026-12-09
+   依据：13_W06逐页版式研究与眠语四页匹配_20261209.md（第 2 页 → 参考第 14 页：
+   上方多个来源，曲线箭头向下汇入下方居中的一个结论）
+   所有选择器以 .slide-origin 开头，不改共享 deck.css。颜色只用 deck.css :root 锁定色板。
+   ========================================================== */
+
+/* 三个阶段：左 → 右先后排列；阶段标题与说明在各自证据图正上方；轻微向下错落（不做成等高卡片） */
+.slide-origin .p2-stages {
+  position: absolute; left: 40px; right: 40px; top: 164px;
+  display: grid; grid-template-columns: repeat(3, 1fr);
+  column-gap: 20px;
+}
+.slide-origin .p2-stage {
+  position: relative;
+  display: flex; flex-direction: column; align-items: flex-start;
+  min-width: 0;
+}
+.slide-origin .p2-s1 { margin-top: 0;  --fig-top: 100px; }
+.slide-origin .p2-s2 { margin-top: 10px; --fig-top: 100px; }
+.slide-origin .p2-s3 { margin-top: 20px; --fig-top: 100px; }
+
+.slide-origin .p2-stage-head {
+  display: flex; align-items: baseline; gap: 14px;
+}
+.slide-origin .p2-stage-head .p2-num {
+  font-family: var(--font-display);
+  font-size: 52px; font-weight: 700; line-height: 1;
+  color: var(--title-brown);
+}
+.slide-origin .p2-stage-head h3 {
+  margin: 0; font-family: var(--font-display);
+  font-size: 30px; font-weight: 700; color: var(--ink);
+}
+.slide-origin .p2-stage .p2-copy {
+  width: 100%; margin: 8px 0 0;
+  font-size: 17px; line-height: 1.45; color: var(--ink);
+  white-space: nowrap;
+  min-height: 0;
+}
+
+/* 证据图：竖向图框，显示文档上半部；CSS 只裁掉文档下半部，原图文件不改 */
+.slide-origin .p2-stage .p2-fig {
+  position: absolute;
+  top: var(--fig-top); left: 50%;
+  transform: translateX(-50%);
+  width: 520px; height: 500px; max-width: none;
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid rgba(81, 68, 60, 0.16);
+  background: transparent;
+}
+.slide-origin .p2-stage .p2-fig img {
+  position: absolute; left: 0; top: 0;
+  width: 100%; height: auto; max-width: none;
+  object-fit: fill;
+  background: transparent;
+}
+.slide-origin .p2-stage .p2-cap {
+  position: absolute;
+  top: calc(var(--fig-top) + 508px); left: 0; right: 0;
+  margin: 0; text-align: center;
+  font-size: 16px; letter-spacing: 0.08em; color: var(--ink);
+}
+
+/* 曲线箭头：三条向下汇入底部结论（陶土橘） */
+.slide-origin .p2-flows {
+  position: absolute; left: 0; top: 0; width: 1920px; height: 1080px;
+  pointer-events: none; z-index: 3;
+  color: var(--accent-terra);
+  overflow: visible;
+}
+.slide-origin .p2-flow {
+  fill: none; stroke: currentColor; stroke-width: 3;
+  stroke-linecap: round;
+}
+
+/* 底部一个定位结论 */
+.slide-origin .p2-conclusion {
+  position: absolute; left: 50%; top: 922px;
+  transform: translateX(-50%);
+  width: 900px; height: 112px;
+  display: flex; align-items: center; justify-content: center; gap: 48px;
+  background: var(--paper-panel);
+  border: 1.5px solid rgba(209, 139, 107, 0.8);
+  border-radius: 16px;
+  z-index: 4;
+}
+.slide-origin .p2-concl-end {
+  display: flex; flex-direction: column; align-items: center;
+  min-width: 320px;
+}
+.slide-origin .p2-concl-label {
+  font-size: 17px; letter-spacing: 0.14em; color: var(--ink-2);
+  margin-bottom: 6px;
+}
+.slide-origin .p2-concl-end strong {
+  font-family: var(--font-display);
+  font-size: 34px; font-weight: 700; line-height: 1.25; color: var(--ink);
+  white-space: nowrap;
+}
+.slide-origin .p2-concl-arrow {
+  font-size: 44px; font-weight: 700; line-height: 1;
+  color: var(--accent-terra);
+}
+
+/* 合规说明：结论右侧辅助小字 */
+.slide-origin .p2-compliance {
+  position: absolute; left: 1446px; right: auto; top: 922px; bottom: auto;
+  width: 300px; height: 112px;
+  margin: 0;
+  display: flex; align-items: center;
+  font-size: 15px; line-height: 1.6; color: var(--ink-2);
+}
+
+/* 下缘修正（2026-12-09 16:21 主 bot 转达）：让每张证据图的下缘落在两行文字之间的空白。
+   只加高图框（向下延伸），不改宽度、不缩小图、不改原文。图注位置不变。 */
+.slide-origin .p2-s1 .p2-fig { height: 506px; } /* 内容底边 762 → 768 */
+.slide-origin .p2-s2 .p2-fig { height: 505px; } /* 内容底边 772 → 777 */
+.slide-origin .p2-s3 .p2-fig { height: 506px; } /* 内容底边 782 → 788 */

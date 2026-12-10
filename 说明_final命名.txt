@@ -1,0 +1,31 @@
+眠语 HTML 幻灯片｜冻结命名对照
+更新日期：2026-12-10 11:12（Asia/Shanghai）
+依据：用户 t162u「已经确定冻结的名字就改为final-01或final-02这样」
+
+编号按用户确认冻结的先后：
+
+1. final-01 = 前五页冻结最终版
+   来源目录：deck_v08_final5_frozen_t149
+   用户依据：t149u「这五页冻结成最终版」
+   index.html md5：f6f81170cefc29c076abf77671df2c44
+
+2. final-02 = 第 6 页冻结版（整套含第 1–6 页）
+   来源目录：deck_later_p06_frozen_t39u
+   用户依据：t39u「标题改为“IP设计-守绒迭代”，然后冻结此页」
+   index.html md5：2492f9c9366d9ba7b8db43cbdbadf1d9
+
+3. final-03 = 第 7 页冻结版
+   来源目录：deck_later_p07_frozen_t152
+   用户依据：t152u「第7页可以冻结」、t153u「你去冻结第7页」
+   这个整套文件里还有第 8 页，但其中的第 8 页不是冻结版。
+   index.html md5：a316fc699e71feb8c929ed7f5c98b832
+   p08.css md5：37d49ad0116bb7ca3e7b080157c00747
+
+4. final-04 = 第 8 页冻结版（左边试验两列）
+   来源目录：deck_later_p08_frozen_t161
+   用户依据：t161u「按左边来就行，冻结左边这版」
+   index.html md5：a316fc699e71feb8c929ed7f5c98b832
+   p08.css md5：b4048a152c8c1fe45af8ac080c4ec6c7
+
+桌面「幻灯片」文件夹已同步为 final-04 这一版（第 8 页右下按左边试验放大的两列）。
+本地原冻结目录没有改名、没有删除。
