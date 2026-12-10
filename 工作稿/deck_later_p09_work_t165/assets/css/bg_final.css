@@ -1,0 +1,43 @@
+
+/* 底图终稿层
+ * 视觉：使用底图终稿 PNG（由 .bg > .ly 渲染得到，md5 与终稿一致）作为最底层。
+ * DOM：保留各页 .ly 层结构（与终稿 HTML 一致，id 已加页面前缀）；因 soft-light
+ * 在合成时会渗色到上层内容，故 .ly 不直接绘制，改以 PNG 呈现等价结果。
+ */
+.slide-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+  background-color: #E8D9C4;
+  background-repeat: no-repeat;
+  background-position: 0 0;
+  background-size: 1920px 1080px;
+}
+.slide-cover > .slide-bg { background-image: url("../img/bg_p01_crescent.png"); }
+.slide-origin > .slide-bg { background-image: url("../img/bg_p02_rail.png"); }
+.slide-process > .slide-bg { background-image: url("../img/bg_p03_rail.png"); }
+.slide-demo > .slide-bg { background-image: url("../img/bg_p04_rail.png"); }
+.slide-ip > .slide-bg { background-image: url("../img/bg_p05_rail.png"); }
+
+.slide-bg .ly { display: none !important; }
+
+.slide > :not(.slide-bg) { z-index: 1; }
+
+.slide-cover .p1-paper,
+.slide-cover .p1-sky,
+.slide-process .p3-deco,
+.slide-demo .p4d-deco { display: none !important; }
+
+.slide-process,
+.slide-demo {
+  background-color: #E8D9C4 !important;
+  background-image: none !important;
+}
+.slide-cover,
+.slide-origin,
+.slide-ip {
+  background-color: #E8D9C4;
+  background-image: none;
+}

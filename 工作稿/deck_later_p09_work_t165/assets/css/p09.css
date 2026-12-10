@@ -1,0 +1,225 @@
+/* 第 9 页「最终成果陈列」：独立样式，不改共享 css / 不改第 1–8 页 */
+
+.slide-results9 {
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.slide-results9 > .slide-bg {
+  background-image: url("../img/bg_p05_rail.png");
+}
+
+/* 标题：对齐冻结第 7、8 页 */
+.slide-results9 .p9-head {
+  position: absolute;
+  left: 72px;
+  right: 72px;
+  top: 78px;
+  z-index: 5;
+}
+
+.slide-results9 .p9-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 50px;
+  font-weight: 700;
+  color: #51443C;
+  line-height: 1.15;
+  letter-spacing: 0.02em;
+}
+
+.slide-results9 .p9-title-rule {
+  width: 96px;
+  height: 4px;
+  margin-top: 12px;
+  background: #D18B6B;
+  border-radius: 1px;
+}
+
+.slide-results9 .p9-sub {
+  margin: 14px 0 0;
+  font-size: 22px;
+  font-weight: 500;
+  color: #51443C;
+  letter-spacing: 0.04em;
+  line-height: 1.35;
+}
+
+/* 主体：上三份成果陈列（主），下视频占位（辅，明确 16:9） */
+.slide-results9 .p9-body {
+  position: absolute;
+  left: 56px;
+  right: 56px;
+  top: 220px;
+  bottom: 48px;
+  z-index: 4;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-height: 0;
+}
+
+/* 三份成果横排陈列（非四列卡片网格） */
+.slide-results9 .p9-exhibits {
+  flex: 1 1 0;
+  min-height: 0;
+  display: flex;
+  flex-direction: row;
+  align-items: stretch;
+  gap: 20px;
+}
+
+.slide-results9 .p9-item {
+  flex: 1 1 0;
+  min-width: 0;
+  min-height: 0;
+  background: rgba(244, 235, 217, 0.72);
+  border-radius: 24px;
+  padding: 16px 16px 14px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: inset 0 0 0 1px rgba(81, 68, 60, 0.06);
+}
+
+.slide-results9 .p9-item-h {
+  flex: 0 0 auto;
+  margin: 0 0 8px;
+  font-family: var(--font-display);
+  font-size: 24px;
+  font-weight: 700;
+  color: #51443C;
+  letter-spacing: 0.04em;
+  line-height: 1.25;
+}
+
+.slide-results9 .p9-item-h .kind {
+  display: block;
+  margin-top: 3px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #D18B6B;
+  letter-spacing: 0.06em;
+}
+
+.slide-results9 .p9-frame {
+  flex: 1 1 0;
+  min-height: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 250, 240, 0.55);
+  border-radius: 16px;
+  overflow: hidden;
+  padding: 8px;
+}
+
+.slide-results9 .p9-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  display: block;
+}
+
+.slide-results9 .p9-nature {
+  flex: 0 0 auto;
+  margin: 10px 2px 0;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #5A4C3D;
+  letter-spacing: 0.02em;
+}
+
+.slide-results9 .p9-nature strong {
+  font-weight: 700;
+  color: #51443C;
+}
+
+/* 视频占位：明确 16:9，高度受控，不挤压上方陈列 */
+.slide-results9 .p9-video {
+  flex: 0 0 auto;
+  background: rgba(244, 235, 217, 0.72);
+  border-radius: 22px;
+  padding: 12px 18px 14px;
+  box-shadow: inset 0 0 0 1px rgba(81, 68, 60, 0.06);
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 8px;
+}
+
+.slide-results9 .p9-video-h {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 700;
+  color: #51443C;
+  letter-spacing: 0.04em;
+  line-height: 1.2;
+}
+
+.slide-results9 .p9-video-stage {
+  width: 100%;
+  max-width: 560px;
+  margin: 0 auto;
+  aspect-ratio: 16 / 9;
+  border-radius: 12px;
+  background:
+    linear-gradient(180deg, rgba(255, 250, 240, 0.92) 0%, rgba(232, 217, 196, 0.88) 100%);
+  box-shadow: inset 0 0 0 1px rgba(81, 68, 60, 0.08);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  position: relative;
+  overflow: hidden;
+}
+
+.slide-results9 .p9-video-stage::before {
+  content: "";
+  position: absolute;
+  inset: 10px;
+  border-radius: 8px;
+  border: 1.5px dashed rgba(209, 139, 107, 0.55);
+  pointer-events: none;
+}
+
+.slide-results9 .p9-video-badge {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 18px;
+  border-radius: 999px;
+  background: rgba(209, 139, 107, 0.16);
+  color: #8A4F38;
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+
+.slide-results9 .p9-video-badge .play {
+  width: 0;
+  height: 0;
+  border-style: solid;
+  border-width: 7px 0 7px 12px;
+  border-color: transparent transparent transparent #D18B6B;
+  margin-left: 2px;
+}
+
+.slide-results9 .p9-video-note {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  font-size: 14px;
+  color: #6B5B4C;
+  letter-spacing: 0.04em;
+}
+
+/* 第 9 页激活时隐藏右下浮层分母，与第 6–8 页一致；不改其他页显示 */
+#slide-canvas:has(.slide-results9.is-active) .float-pager .sep,
+#slide-canvas:has(.slide-results9.is-active) .float-pager .total {
+  display: none;
+}
