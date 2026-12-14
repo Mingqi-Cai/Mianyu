@@ -1,0 +1,143 @@
+/* 第 9 页「最终成果陈列｜市场调研报告」：独立样式，不改共享 css / 不改第 1–8 页 */
+
+.slide-results9 {
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.slide-results9 > .slide-bg {
+  background-image: url("../img/bg_p05_rail.png");
+}
+
+/* 标题：对齐冻结第 7、8 页与上一版第 9 页 */
+.slide-results9 .p9-head {
+  position: absolute;
+  left: 72px;
+  right: 72px;
+  top: 78px;
+  z-index: 5;
+}
+
+.slide-results9 .p9-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 50px;
+  font-weight: 700;
+  color: #51443C;
+  line-height: 1.15;
+  letter-spacing: 0.02em;
+}
+
+.slide-results9 .p9-title-rule {
+  width: 96px;
+  height: 4px;
+  margin-top: 12px;
+  background: #D18B6B;
+  border-radius: 1px;
+}
+
+.slide-results9 .p9-sub {
+  margin: 14px 0 0;
+  font-size: 22px;
+  font-weight: 500;
+  color: #51443C;
+  letter-spacing: 0.04em;
+  line-height: 1.35;
+}
+
+/* 主体：一份报告的 25 页全局缩略总览（3 行：9 + 8 + 8，横向铺满标题下方主体区） */
+.slide-results9 .p9-body {
+  position: absolute;
+  left: 72px;
+  right: 72px;
+  top: 208px;
+  bottom: 22px;
+  z-index: 4;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: flex-start;
+  gap: 8px;
+  min-height: 0;
+}
+
+.slide-results9 .p9-overview {
+  flex: 1 1 auto;
+  min-height: 0;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 8px;
+}
+
+.slide-results9 .p9-rows {
+  flex: 0 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+}
+
+.slide-results9 .p9-row {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.slide-results9 .p9-thumb {
+  position: relative;
+  flex: 0 0 auto;
+  margin: 0;            /* 清掉 figure 默认 1em 40px 外边距（上一版缩略图被压成 32px 宽的原因） */
+  width: 186px;
+  height: 263px;        /* A4 竖版 596:842 */
+  background: #FFFDF8;
+  border-radius: 3px;
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(81, 68, 60, 0.16), 0 0 0 1px rgba(81, 68, 60, 0.10);
+}
+
+.slide-results9 .p9-thumb img {
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: contain;
+  object-position: center;
+  display: block;
+}
+
+.slide-results9 .p9-thumb .num {
+  position: absolute;
+  left: 5px;
+  bottom: 4px;
+  z-index: 1;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: rgba(81, 68, 60, 0.78);
+  background: rgba(255, 250, 240, 0.86);
+  border-radius: 3px;
+  padding: 0 5px;
+  line-height: 1.4;
+  pointer-events: none;
+}
+
+.slide-results9 .p9-meta {
+  flex: 0 0 auto;
+  margin: 0;
+  font-size: 15px;
+  font-weight: 600;
+  color: #6B5B4C;
+  letter-spacing: 0.06em;
+  line-height: 1.3;
+}
+
+/* 第 9 页激活时隐藏右下浮层分母，与第 6–8 页一致 */
+#slide-canvas:has(.slide-results9.is-active) .float-pager .sep,
+#slide-canvas:has(.slide-results9.is-active) .float-pager .total {
+  display: none;
+}
