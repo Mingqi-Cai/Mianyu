@@ -1,0 +1,169 @@
+/* 第 10 页「最终成果陈列 · 商业计划书」t172/t173 排版：独立样式，不改共享 css / 不改第 1–8 页 */
+/* 构图对齐 _user_ref_t172：大标题 + 细线副标题框 + 大圆角浅色框内「放大封面压前 + 右侧横向叠放」 */
+
+.slide-bp10 {
+  background: #E8D9C4;
+  color: var(--ink);
+}
+
+.slide-bp10 > .slide-bg {
+  background-image: url("../img/bg_p05_rail.png");
+}
+
+/* 标题区：对齐参考图与第 12 页 t172 标题节奏 */
+.slide-bp10 .p10-head {
+  position: absolute;
+  left: 70px;
+  right: 72px;
+  top: 86px;
+  z-index: 5;
+}
+
+.slide-bp10 .p10-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 56px;
+  font-weight: 700;
+  color: #51443C;
+  line-height: 1.12;
+  letter-spacing: 0.02em;
+}
+
+.slide-bp10 .p10-title-rule {
+  width: 108px;
+  height: 4px;
+  margin-top: 14px;
+  background: #D18B6B;
+  border-radius: 1px;
+}
+
+.slide-bp10 .p10-sub {
+  margin: 16px 0 0;
+  line-height: 1;
+}
+
+.slide-bp10 .p10-sub-box {
+  display: inline-block;
+  padding: 8px 16px 9px;
+  border: 1px solid rgba(81, 68, 60, 0.42);
+  border-radius: 4px;
+  font-family: var(--font-display);
+  font-size: 30px;
+  font-weight: 500;
+  color: #51443C;
+  letter-spacing: 0.04em;
+  line-height: 1.2;
+  background: transparent;
+}
+
+/* 大圆角浅色框：占页面主体 */
+.slide-bp10 .p10-body {
+  position: absolute;
+  left: 28px;
+  top: 264px;
+  width: 1867px;
+  height: 637px;
+  z-index: 4;
+  border-radius: 34px;
+  background: #FBF6ED;
+  box-shadow: none;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  overflow: hidden;
+  padding: 36px 40px 36px 44px;
+  box-sizing: border-box;
+}
+
+.slide-bp10 .p10-spread {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  min-width: 0;
+}
+
+/* 左侧放大封面：压在前面，轻微投影 */
+.slide-bp10 .p10-cover {
+  position: relative;
+  z-index: 20;
+  flex: 0 0 auto;
+  margin: 0;
+  width: 390px;
+  height: 552px; /* A4 */
+  background: #FFFDF8;
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow:
+    0 10px 28px rgba(81, 68, 60, 0.22),
+    0 2px 6px rgba(81, 68, 60, 0.12),
+    0 0 0 1px rgba(81, 68, 60, 0.08);
+}
+
+.slide-bp10 .p10-cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center top;
+  display: block;
+}
+
+/* 右侧：后续页横向一条，左右叠一点，顶底对齐 */
+.slide-bp10 .p10-fan {
+  position: relative;
+  z-index: 5;
+  flex: 1 1 auto;
+  min-width: 0;
+  height: 450px;
+  margin-left: -42px; /* 让第一条被封面压住一点 */
+  display: flex;
+  align-items: stretch;
+  justify-content: flex-start;
+}
+
+.slide-bp10 .p10-fan-page {
+  position: relative;
+  flex: 0 0 auto;
+  margin: 0;
+  width: 318px;
+  height: 450px; /* A4 ≈ 0.707 */
+  margin-left: -174px; /* 左右叠放：露出约 144px */
+  background: #FFFDF8;
+  border-radius: 4px;
+  overflow: hidden;
+  box-shadow:
+    0 4px 14px rgba(81, 68, 60, 0.14),
+    0 0 0 1px rgba(81, 68, 60, 0.10);
+}
+
+.slide-bp10 .p10-fan-page:first-child {
+  margin-left: 0;
+}
+
+.slide-bp10 .p10-fan-page img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center top;
+  display: block;
+}
+
+/* 叠放层级：越靠右越低，封面最高 */
+.slide-bp10 .p10-fan-page:nth-child(1) { z-index: 19; }
+.slide-bp10 .p10-fan-page:nth-child(2) { z-index: 18; }
+.slide-bp10 .p10-fan-page:nth-child(3) { z-index: 17; }
+.slide-bp10 .p10-fan-page:nth-child(4) { z-index: 16; }
+.slide-bp10 .p10-fan-page:nth-child(5) { z-index: 15; }
+.slide-bp10 .p10-fan-page:nth-child(6) { z-index: 14; }
+.slide-bp10 .p10-fan-page:nth-child(7) { z-index: 13; }
+.slide-bp10 .p10-fan-page:nth-child(8) { z-index: 12; }
+.slide-bp10 .p10-fan-page:nth-child(9) { z-index: 11; }
+.slide-bp10 .p10-fan-page:nth-child(10) { z-index: 10; }
+
+/* 第 10 页激活时隐藏右下浮层分母；不改第 1–8 页底栏 */
+#slide-canvas:has(.slide-bp10.is-active) .float-pager .sep,
+#slide-canvas:has(.slide-bp10.is-active) .float-pager .total {
+  display: none;
+}

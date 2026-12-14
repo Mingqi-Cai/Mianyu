@@ -22,3 +22,4 @@
 - 拆分第 9 页「最终成果陈列｜市场调研报告」横向铺开修订 t168b：[工作稿/](工作稿/) 下的压缩包和解压目录。
 - 第 12 页「最终成果陈列｜Demo 正式演示视频」t173 排版：[工作稿/](工作稿/) 下的 `deck_later_split12_video_t168_slim_20261214_1556_p12_t173.tar.gz`、解压目录 `deck_later_split12_video_t168/`、截图 `p12_t173_1920.png`、修改说明和备份日志。未冻结。
 - 拆分第 9 页「最终成果陈列｜市场调研报告」t173 重排：[工作稿/](工作稿/) 下的 `deck_later_split09_research_t168_t173_reflayout_slim_20261214_1559.tar.gz`、解压目录 `deck_later_split09_research_t168_t173_reflayout_slim_20261214_1559/`。未冻结。
+- 第 10 页「最终成果陈列｜商业计划书」t173 重排：[工作稿/](工作稿/) 下的 `deck_later_split10_bp_t173_20261214_1600_lean.zip`、解压目录 `deck_later_split10_bp_t173_20261214_1600/`。未冻结。
