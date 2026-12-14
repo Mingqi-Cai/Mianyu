@@ -1,0 +1,3 @@
+精简备份包（t173，第 11 页）：因完整包超过 Drive 上传 100MB 上限而制作。
+包含：index.html、assets/（全部 CSS/JS/字体/图片）、README、t173 匹配说明与修改说明、上一版截图 _shots/p11_t168、新截图 _shots/p11_t173、改前副本 _history/*before_t173、排版参考图。
+不含：旧版历史截图 _shots 其他目录、_work/_work_p11/_delivery 临时目录、_backup_local 旧备份。完整包保留在本地 _backup_local/。
