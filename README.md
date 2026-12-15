@@ -43,3 +43,4 @@
 - 第 14 页「未来展望」t220：[工作稿/](工作稿/) 下的 `deck_later_p14_outlook_t220_20261215_145718_slim_complete.tar.gz`、解压目录 `deck_later_p14_outlook_t220_20261215_145718_slim/`。未冻结。
 - 第 14 页「未来展望」t222：[工作稿/](工作稿/) 下的 `deck_later_p14_outlook_t222_20261215_152157_slim_complete.tar.gz`、解压目录 `deck_later_p14_outlook_t222_20261215_152157_slim/`。未冻结。
 - 第 14 页「未来展望」t224：[工作稿/](工作稿/) 下的 `deck_later_p14_outlook_t224_20261215_153849_slim_complete.tar.gz`、解压目录 `deck_later_p14_outlook_t224_20261215_153849_slim/`。未冻结。
+- 第 14 页「未来展望」t227：[工作稿/](工作稿/) 下的 `deck_later_p14_outlook_t227_from_t222_20261215_160720_slim_complete.tar.gz`、解压目录 `deck_later_p14_outlook_t227_from_t222_20261215_160720_slim/`。未冻结。
