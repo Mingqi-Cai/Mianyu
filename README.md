@@ -29,3 +29,4 @@
 - 第 12 页「Demo 正式演示视频」t178 去框版：[工作稿/](工作稿/) 下的 `deck_later_split12_video_t168_slim_20261214_1623_p12_t178.tar.gz`、解压目录 `deck_later_split12_video_t168_slim_20261214_1623_p12_t178/`。未冻结。
 - 第 12 页「Demo 正式演示视频」t178 标题对齐版：[工作稿/](工作稿/) 下的 `deck_later_split12_video_t168_slim_20261214_1627_p12_t178_titlealign.tar.gz`、解压目录 `deck_later_split12_video_t168_slim_20261214_1627_p12_t178_titlealign/`。未冻结。
 - 第 13 页「项目价值」t188：[工作稿/](工作稿/) 下的 `deck_later_p13_value_t188_slim_20261214_2155_p13_t188.tar.gz`、解压目录 `deck_later_p13_value_t188/`。未冻结。
+- 第 13 页「项目价值」t196：[工作稿/](工作稿/) 下的 `deck_later_p13_value_t188_slim_20261214_2209_p13_t196.tar.gz`、解压目录 `deck_later_p13_value_t188_slim_20261214_2209_p13_t196/`。未冻结。
