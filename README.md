@@ -27,3 +27,4 @@
 - 第 10 页「最终成果陈列｜商业计划书」t178：[工作稿/](工作稿/) 下的 `deck_later_split10_bp_t178_20261214_lean.zip`、解压目录 `deck_later_split10_bp_t178_20261214/`。未冻结。
 - 第 11 页「最终成果陈列｜Demo」t178：[工作稿/](工作稿/) 下的 `deck_later_split11_demo_t168_p11_t178_slim_20261214_161658.tar.gz`、解压目录 `deck_later_split11_demo_t168_p11_t178_slim_20261214_161658/`。未冻结。
 - 第 12 页「Demo 正式演示视频」t178 去框版：[工作稿/](工作稿/) 下的 `deck_later_split12_video_t168_slim_20261214_1623_p12_t178.tar.gz`、解压目录 `deck_later_split12_video_t168_slim_20261214_1623_p12_t178/`。未冻结。
+- 第 12 页「Demo 正式演示视频」t178 标题对齐版：[工作稿/](工作稿/) 下的 `deck_later_split12_video_t168_slim_20261214_1627_p12_t178_titlealign.tar.gz`、解压目录 `deck_later_split12_video_t168_slim_20261214_1627_p12_t178_titlealign/`。未冻结。
