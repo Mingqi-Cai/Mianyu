@@ -36,3 +36,4 @@
 - 第 14 页「未来展望」t191_bobo：[工作稿/](工作稿/) 下的 `deck_later_p14_outlook_t191_bobo_20261214_224029_complete.tar.gz`、解压目录 `deck_later_p14_outlook_t191_bobo_20261214_224029/`。未冻结。
 - 第 13 页「项目价值」t203：[工作稿/](工作稿/) 下的 `deck_later_p13_value_t188_slim_20261214_2235_p13_t203.tar.gz`、解压目录 `deck_later_p13_value_t188_slim_20261214_2235_p13_t203/`。未冻结。
 - 第 14 页「未来展望」t208：[工作稿/](工作稿/) 下的 `deck_later_p14_outlook_t208_20261214_224352_complete.tar.gz`、解压目录 `deck_later_p14_outlook_t208_20261214_224352/`。未冻结。
+- 第 14 页「未来展望」t210 加色：[工作稿/](工作稿/) 下的 `deck_later_p14_outlook_t210_color_20261214_225337_complete.tar.gz`、解压目录 `deck_later_p14_outlook_t210_color_20261214_225337/`。未冻结。
