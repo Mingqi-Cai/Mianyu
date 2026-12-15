@@ -1,0 +1,212 @@
+/* 第 14 页「未来展望」t191 fill：独立样式。不改共享 css / 不改第 1–12 页 */
+
+.slide-outlook14 {
+  background: #E8D9C4;
+  color: var(--ink);
+}
+
+.slide-outlook14 > .slide-bg {
+  background-image: url("../img/bg_p05_rail.png");
+}
+
+.slide-outlook14 .p14-head {
+  position: absolute;
+  left: 72px;
+  right: 72px;
+  top: 78px;
+  z-index: 5;
+}
+
+.slide-outlook14 .p14-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 50px;
+  font-weight: 700;
+  color: #51443C;
+  line-height: 1.15;
+  letter-spacing: 0.02em;
+}
+
+.slide-outlook14 .p14-title-rule {
+  width: 96px;
+  height: 4px;
+  margin-top: 12px;
+  background: #D18B6B;
+  border-radius: 1px;
+}
+
+/* 主体从标题下铺到收束语上方，卡片高度仍跟内容，不在卡内留空 */
+.slide-outlook14 .p14-body {
+  position: absolute;
+  left: 48px;
+  right: 48px;
+  top: 196px;
+  z-index: 4;
+}
+
+.slide-outlook14 .p14-stations {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  column-gap: 56px;
+  align-items: start;
+}
+
+.slide-outlook14 .p14-station {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  height: auto;
+  background: rgba(251, 246, 237, 0.92);
+  border-radius: 26px;
+  padding: 18px 26px 22px;
+  box-shadow: inset 0 0 0 1px rgba(81, 68, 60, 0.06);
+}
+
+.slide-outlook14 .p14-illu {
+  position: relative;
+  height: 268px;
+  border-radius: 18px;
+  background: linear-gradient(180deg, rgba(244, 235, 217, 0.22) 0%, rgba(232, 217, 196, 0.48) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  margin-bottom: 28px;
+}
+
+.slide-outlook14 .p14-illu img {
+  max-height: 246px;
+  max-width: 78%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 8px 12px rgba(81, 68, 60, 0.14));
+}
+
+.slide-outlook14 .p14-illu .deco {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.slide-outlook14 .p14-step {
+  position: absolute;
+  top: 250px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 5;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: #D98268;
+  color: #FBF6ED;
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 0 rgba(81, 68, 60, 0.14), 0 0 0 5px rgba(251, 246, 237, 0.96);
+  pointer-events: none;
+}
+
+.slide-outlook14 .p14-h {
+  margin: 10px 0 12px;
+  font-family: var(--font-display);
+  font-size: 30px;
+  font-weight: 700;
+  color: #51443C;
+  letter-spacing: 0.04em;
+  line-height: 1.25;
+}
+
+.slide-outlook14 .p14-h .num {
+  color: #D18B6B;
+  margin-right: 4px;
+  font-variant-numeric: tabular-nums;
+}
+
+.slide-outlook14 .p14-text {
+  margin: 0;
+  flex: 0 0 auto;
+  font-size: 22px;
+  font-weight: 500;
+  line-height: 1.55;
+  color: #51443C;
+  letter-spacing: 0.02em;
+}
+
+/* 站间大箭头，落在插画高度中部 */
+.slide-outlook14 .p14-arrow {
+  position: absolute;
+  top: 118px;
+  width: 64px;
+  height: 64px;
+  z-index: 6;
+  pointer-events: none;
+  filter: drop-shadow(0 2px 3px rgba(81, 68, 60, 0.16));
+}
+
+.slide-outlook14 .p14-arrow svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.slide-outlook14 .p14-arrow-1 { left: calc(33.333% - 32px); }
+.slide-outlook14 .p14-arrow-2 { left: calc(66.666% - 32px); }
+
+/* 三站下方：向右递进路径，串起 01→02→03，并接到收束语 */
+.slide-outlook14 .p14-journey {
+  position: relative;
+  margin-top: 28px;
+  height: 118px;
+}
+
+.slide-outlook14 .p14-journey svg {
+  width: 100%;
+  height: 118px;
+  display: block;
+}
+
+/* 收束语紧跟内容，不再贴页底 */
+.slide-outlook14 .p14-close {
+  position: relative;
+  left: auto;
+  right: auto;
+  bottom: auto;
+  margin: 18px 24px 0;
+  z-index: 5;
+  text-align: center;
+  font-family: var(--font-display);
+  font-size: 26px;
+  font-weight: 600;
+  color: #51443C;
+  letter-spacing: 0.08em;
+  line-height: 1.4;
+}
+
+.slide-outlook14 .p14-close::before {
+  content: "";
+  display: block;
+  width: 120px;
+  height: 3px;
+  margin: 0 auto 14px;
+  background: linear-gradient(90deg, transparent, #D18B6B 15%, #C89D60 85%, transparent);
+  border-radius: 2px;
+}
+
+#slide-canvas:has(.slide-outlook14.is-active) .float-pager .sep,
+#slide-canvas:has(.slide-outlook14.is-active) .float-pager .total {
+  display: none;
+}
+
+.slide-outlook14 .p14-illu .p14-scene {
+  width: 92%;
+  height: 92%;
+  max-height: 246px;
+  display: block;
+}
