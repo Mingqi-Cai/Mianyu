@@ -38,3 +38,4 @@
 - 第 14 页「未来展望」t208：[工作稿/](工作稿/) 下的 `deck_later_p14_outlook_t208_20261214_224352_complete.tar.gz`、解压目录 `deck_later_p14_outlook_t208_20261214_224352/`。未冻结。
 - 第 14 页「未来展望」t210 加色：[工作稿/](工作稿/) 下的 `deck_later_p14_outlook_t210_color_20261214_225337_complete.tar.gz`、解压目录 `deck_later_p14_outlook_t210_color_20261214_225337/`。未冻结。
 - 第 14 页「未来展望」t213：[工作稿/](工作稿/) 下的 `deck_later_p14_outlook_t213_20261214_230052_complete.tar.gz`、解压目录 `deck_later_p14_outlook_t213_20261214_230052/`。未冻结。
+- 第 14 页「未来展望」t215：[工作稿/](工作稿/) 下的 `deck_later_p14_outlook_t215_20261214_230821_slim_complete.tar.gz`、解压目录 `deck_later_p14_outlook_t215_20261214_230821_slim/`。未冻结。
