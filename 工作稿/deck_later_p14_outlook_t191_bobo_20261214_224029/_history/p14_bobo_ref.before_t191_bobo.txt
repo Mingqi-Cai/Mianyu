@@ -1,0 +1,1 @@
+1016:                  <img src="assets/img/p14/station-bobo.png" alt="" />
