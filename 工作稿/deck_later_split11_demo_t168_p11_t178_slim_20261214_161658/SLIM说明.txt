@@ -1,0 +1,3 @@
+精简备份包（t178，第 11 页副标题去框）：因完整包可能超过 Drive 上传 100MB 上限而制作。
+包含：index.html、assets/、README、t178 修改说明、截图 _shots/p11_t168、_shots/p11_t173、_shots/p11_t178、改前副本 _history/*before_t178 与 *before_t173、t172 排版参考图、第 9 页 t173 截图。
+不含：旧版历史截图其他目录、_work/_work_p11/_delivery、_backup_local。完整包保留在本地 _backup_local/。
