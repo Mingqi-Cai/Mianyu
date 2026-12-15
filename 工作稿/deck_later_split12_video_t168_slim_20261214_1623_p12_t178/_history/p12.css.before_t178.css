@@ -1,0 +1,123 @@
+/* 第 12 页「最终成果陈列｜Demo 正式演示视频」t172 排版：独立样式，不改共享 css / 不改第 1–8 页 */
+
+.slide-results12 {
+  background: #E8D9C4;
+  color: var(--ink);
+}
+
+.slide-results12 > .slide-bg {
+  background-image: url("../img/bg_p05_rail.png");
+}
+
+/* 标题区：对齐参考图 _user_ref_t172（1672×941 等比放到 1920×1080） */
+.slide-results12 .p12-head {
+  position: absolute;
+  left: 70px;
+  right: 72px;
+  top: 86px;
+  z-index: 5;
+}
+
+.slide-results12 .p12-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 56px;
+  font-weight: 700;
+  color: #51443C;
+  line-height: 1.12;
+  letter-spacing: 0.02em;
+}
+
+.slide-results12 .p12-title-rule {
+  width: 108px;
+  height: 4px;
+  margin-top: 14px;
+  background: #D18B6B;
+  border-radius: 1px;
+}
+
+.slide-results12 .p12-sub {
+  margin: 16px 0 0;
+  line-height: 1;
+}
+
+.slide-results12 .p12-sub-box {
+  display: inline-block;
+  padding: 8px 16px 9px;
+  border: 1px solid rgba(81, 68, 60, 0.42);
+  border-radius: 4px;
+  font-family: var(--font-display);
+  font-size: 30px;
+  font-weight: 500;
+  color: #51443C;
+  letter-spacing: 0.04em;
+  line-height: 1.2;
+  background: transparent;
+}
+
+/* 标题下方：大圆角浅色框，位置/大小/圆角对齐参考图。框内只放「待补充」 */
+.slide-results12 .p12-body {
+  position: absolute;
+  left: 28px;
+  top: 264px;
+  width: 1867px;
+  height: 637px;
+  z-index: 4;
+  border-radius: 34px;
+  background: #FBF6ED;
+  box-shadow: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.slide-results12 .p12-video-stage {
+  width: auto;
+  height: auto;
+  max-width: none;
+  max-height: none;
+  aspect-ratio: auto;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: visible;
+}
+
+.slide-results12 .p12-video-stage::before {
+  content: none;
+}
+
+.slide-results12 .p12-video-badge {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+  color: #6B5346;
+  font-size: 32px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+}
+
+.slide-results12 .p12-video-badge .play {
+  width: 0;
+  height: 0;
+  border-style: solid;
+  border-width: 11px 0 11px 18px;
+  border-color: transparent transparent transparent #D18B6B;
+  margin-left: 2px;
+}
+
+/* 第 12 页激活时隐藏右下浮层分母，底栏只留 12 */
+#slide-canvas:has(.slide-results12.is-active) .float-pager .sep,
+#slide-canvas:has(.slide-results12.is-active) .float-pager .total {
+  display: none;
+}
