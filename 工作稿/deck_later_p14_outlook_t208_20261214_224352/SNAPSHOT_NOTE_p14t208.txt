@@ -1,0 +1,2 @@
+第14页未来展望 t208 本地快照。index、p14.css、deck.js 与截图取自 _backup_local/deck_later_p14_outlook_t208_20261214_224352。
+原快照未包含页面引用的共用 CSS、字体和图片，从已核对的 t191_rev 完整包补入。未冻结。
