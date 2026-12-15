@@ -1,0 +1,4 @@
+49d63cfe8d0f76d0b070f9a2cc366bde  /workspace/眠语HTML全生命周期展示-20261208/slides_v2/phase1/deck_later_p14_outlook_t188/index.html
+bcde4debc02deca4174c54e722346344  /workspace/眠语HTML全生命周期展示-20261208/slides_v2/phase1/deck_later_p14_outlook_t188/assets/css/p14.css
+285377bc11642a3902a76f6294ddd7e1  /workspace/眠语HTML全生命周期展示-20261208/slides_v2/phase1/deck_later_p14_outlook_t188/assets/js/deck.js
+96074190241bbd4749f3d6e1fc3b9494  /workspace/眠语HTML全生命周期展示-20261208/slides_v2/phase1/deck_later_p14_outlook_t188/_shots/p14_outlook_t188/p14_outlook_t191_fill_1920.png
