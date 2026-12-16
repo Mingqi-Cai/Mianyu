@@ -1,0 +1,274 @@
+/* 眠语 p03_process · 拆页：第3页三阶段放大 + 第4页现行 Demo 单页
+   底色象牙纸灯 #E8D9C4；无四列卡片/箭头/甘特/看板 */
+
+/* —— 共用：废止旧四栏 —— */
+.slide-dev .p3-steps,
+.slide-dev .p3-vdiv,
+.slide-dev .p3-baseline,
+.slide-dev .p3-step,
+.slide-dev .p3-fig-pair,
+.slide-dev .p3-process-band,
+.slide-dev .p3-hero { display: none !important; }
+
+.slide-process,
+.slide-demo {
+  background-color: #E8D9C4;
+  background-image:
+    radial-gradient(ellipse 900px 520px at 78% 72%, rgba(182, 166, 201, 0.10), transparent 70%),
+    radial-gradient(ellipse 640px 420px at 18% 28%, rgba(141, 169, 190, 0.08), transparent 68%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.32 0 0 0 0 0.27 0 0 0 0 0.22 0 0 0 0.035 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  color: var(--ink);
+}
+
+/* ========== 第 3 页：三个阶段放大 ========== */
+.slide-process .p3-deco { position: absolute; inset: 0; z-index: 1; pointer-events: none; }
+.slide-process .p3-moon {
+  position: absolute; right: 96px; top: 88px;
+  width: 42px; height: 42px; border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, rgba(244, 235, 217, 0.95), rgba(200, 157, 96, 0.35));
+  opacity: 0.5;
+}
+.slide-process .p3-star {
+  position: absolute; width: 3px; height: 3px; border-radius: 50%;
+  background: rgba(81, 68, 60, 0.28);
+}
+.slide-process .p3-star.s1 { right: 168px; top: 118px; }
+.slide-process .p3-star.s2 { right: 128px; top: 156px; width: 2px; height: 2px; }
+.slide-process .p3-star.s3 { right: 210px; top: 98px; width: 2px; height: 2px; }
+
+.slide-process .p3-head {
+  position: absolute; left: 64px; right: 64px; top: 64px; z-index: 5;
+}
+.slide-process .p3-eyebrow {
+  margin: 0 0 6px;
+  font-size: 14px; letter-spacing: 0.12em;
+  color: #D18B6B; font-weight: 600;
+}
+.slide-process .p3-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 40px; font-weight: 700;
+  color: #51443C; line-height: 1.15;
+}
+.slide-process .p3-title-rule {
+  width: 88px; height: 4px; margin-top: 10px;
+  background: #D18B6B; border-radius: 1px;
+}
+.slide-process .p3-sub {
+  margin: 12px 0 0;
+  font-size: 18px; color: var(--ink);
+}
+
+/* 一条连续过程带：同底、无独立圆角卡片框 */
+.slide-process .p3-stages {
+  position: absolute;
+  left: 48px; right: 48px;
+  top: 200px; bottom: 56px;
+  z-index: 4;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  column-gap: 0;
+  align-items: stretch;
+  min-height: 0;
+  padding: 22px 12px 18px;
+  background: rgba(244, 235, 217, 0.48);
+  border: 1px solid rgba(81, 68, 60, 0.10);
+  border-radius: 10px;
+  overflow: hidden;
+}
+.slide-process .p3-stage {
+  min-width: 0; min-height: 0;
+  display: flex;
+  flex-direction: column;
+  padding: 0 22px;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  overflow: hidden;
+}
+.slide-process .p3-stage + .p3-stage {
+  box-shadow: inset 1px 0 0 rgba(81, 68, 60, 0.14);
+}
+.slide-process .p3-stage-mark {
+  display: block;
+  width: 64px; height: 5px;
+  border-radius: 2px;
+  margin-bottom: 14px;
+}
+.slide-process .p3-s1 .p3-stage-mark { background: #D9A5A2; }
+.slide-process .p3-s2 .p3-stage-mark { background: #8DA9BE; }
+.slide-process .p3-s3 .p3-stage-mark { background: #B6A6C9; }
+
+.slide-process .p3-stage-top {
+  display: flex; align-items: baseline; gap: 12px;
+  margin-bottom: 6px;
+}
+.slide-process .p3-num {
+  font-family: var(--font-display);
+  font-size: 42px; font-weight: 700; line-height: 1;
+  color: #51443C;
+}
+.slide-process .p3-stage h3 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 28px; font-weight: 700;
+  color: var(--ink); line-height: 1.2;
+}
+.slide-process .p3-stage time {
+  display: block;
+  font-size: 15px; color: var(--ink-2);
+  margin: 0 0 8px;
+}
+.slide-process .p3-outcome {
+  margin: 0 0 14px;
+  font-size: 17px; line-height: 1.4; color: var(--ink);
+  min-height: 48px;
+}
+.slide-process .p3-fig {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow: hidden;
+  border-radius: 6px;
+  background: rgba(232, 217, 196, 0.55);
+  border: 1px solid rgba(81, 68, 60, 0.14);
+}
+.slide-process .p3-fig img {
+  width: 100%; height: 100%;
+  object-fit: contain;
+  object-position: top center;
+  display: block;
+}
+.slide-process .p3-cap {
+  flex: 0 0 auto;
+  margin: 10px 0 0;
+  font-size: 13px;
+  letter-spacing: 0.04em;
+  color: var(--ink-2);
+}
+
+/* ========== 第 4 页：现行 Demo 单页 ========== */
+.slide-demo .p4d-deco { position: absolute; inset: 0; z-index: 1; pointer-events: none; }
+.slide-demo .p4d-moon {
+  position: absolute; right: 90px; top: 86px;
+  width: 40px; height: 40px; border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, rgba(244, 235, 217, 0.95), rgba(200, 157, 96, 0.35));
+  opacity: 0.5;
+}
+.slide-demo .p4d-star {
+  position: absolute; width: 3px; height: 3px; border-radius: 50%;
+  background: rgba(81, 68, 60, 0.28);
+}
+.slide-demo .p4d-star.s1 { right: 160px; top: 112px; }
+.slide-demo .p4d-star.s2 { right: 120px; top: 148px; width: 2px; height: 2px; }
+
+.slide-demo .p4d-head {
+  position: absolute; left: 64px; right: 64px; top: 64px; z-index: 5;
+}
+.slide-demo .p4d-eyebrow {
+  margin: 0 0 6px;
+  font-size: 14px; letter-spacing: 0.12em;
+  color: #D18B6B; font-weight: 600;
+}
+.slide-demo .p4d-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 40px; font-weight: 700;
+  color: #51443C; line-height: 1.15;
+}
+.slide-demo .p4d-title-rule {
+  width: 88px; height: 4px; margin-top: 10px;
+  background: #D18B6B; border-radius: 1px;
+}
+.slide-demo .p4d-meta-row {
+  margin-top: 14px;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 18px;
+  align-items: baseline;
+}
+.slide-demo .p4d-meta-row time {
+  font-size: 15px; color: var(--ink-2);
+}
+.slide-demo .p4d-outcome {
+  margin: 0;
+  font-size: 18px; color: var(--ink);
+}
+.slide-demo .p4d-evid {
+  font-size: 13px; letter-spacing: 0.08em; color: var(--ink-2);
+}
+
+.slide-demo .p4d-pair {
+  position: absolute;
+  left: 48px; right: 48px;
+  top: 230px; bottom: 88px;
+  z-index: 4;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 40px;
+  min-height: 0;
+  overflow: hidden;
+  padding: 16px 18px;
+  background: rgba(244, 235, 217, 0.40);
+  border: 1px solid rgba(81, 68, 60, 0.10);
+  border-radius: 10px;
+}
+.slide-demo .p4d-pair::before {
+  content: "";
+  position: absolute; left: 18px; top: 0;
+  width: 72px; height: 4px; border-radius: 2px;
+  background: #A5B49A;
+}
+
+.slide-demo .p4d-main,
+.slide-demo .p4d-side {
+  margin: 0;
+  height: auto;
+  width: max-content;
+  flex: 0 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 0;
+  max-width: none; /* 宽度随比例，不靠百分比压矮 */
+}
+.slide-demo .p4d-main img,
+.slide-demo .p4d-side img {
+  /* 共用同一显示高度；width:auto 保原图比例，不裁切、不拉伸 */
+  height: 700px;
+  width: auto;
+  max-height: 700px;
+  max-width: none;
+  object-fit: contain;
+  display: block;
+  border-radius: 6px;
+  border: 1px solid rgba(81, 68, 60, 0.18);
+  background: #1a120c;
+}
+.slide-demo .p4d-main figcaption,
+.slide-demo .p4d-side figcaption {
+  margin: 0;
+  padding: 6px 2px 0;
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  color: var(--ink-2);
+  text-align: center;
+  background: transparent;
+}
+
+.slide-demo .p4d-accept {
+  position: absolute;
+  left: 64px; right: 64px;
+  bottom: 36px;
+  z-index: 5;
+  margin: 0;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: #51443C;
+  padding: 6px 12px;
+  border-left: 4px solid #C89D60;
+  background: rgba(200, 157, 96, 0.12);
+  border-radius: 0 6px 6px 0;
+}
