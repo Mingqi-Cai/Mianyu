@@ -1,0 +1,1120 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>眠语 · 1/5 · 封面</title>
+  <meta name="description" content="眠语｜项目全生命周期展示 · 最终5版 + 底图终稿 deck_v08_final5_bg" />
+  <link rel="preload" href="assets/fonts/NotoSerifSC-Regular.subset.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/NotoSansSC-Regular.subset.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="assets/css/deck.css" />
+  <link rel="stylesheet" href="assets/css/p01.css" />
+  <link rel="stylesheet" href="assets/css/p02.css" />
+  <link rel="stylesheet" href="assets/css/p03.css" />
+  <link rel="stylesheet" href="assets/css/p04.css" />
+  <link rel="stylesheet" href="assets/css/p06.css" />
+  <link rel="stylesheet" href="assets/css/p07.css" />
+  <link rel="stylesheet" href="assets/css/p08.css" />
+  <link rel="stylesheet" href="assets/css/p09.css" />
+  <link rel="stylesheet" href="assets/css/pm_mentor_t232.css" />
+  <link rel="stylesheet" href="assets/css/bg_final.css" />
+</head>
+<body>
+  <div class="stage" id="stage">
+    <div class="slide-canvas" id="slide-canvas" role="application" aria-label="眠语五页幻灯片" data-theme="light">
+      <div class="slides">
+
+<section class="slide slide-cover" data-page="1" aria-label="封面">
+          <div class="slide-bg" aria-hidden="true" style="--lamp:0.62;--lattice:0.85;--rail:0;--moon:0;--fiber:0.45;--grain:0.18">
+<div class="ly lamp"></div>
+  <div class="ly rail"></div>
+  <svg class="ly lattice" width="1920" height="1080" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <filter id="p01_softL" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="6"/></filter>
+      <linearGradient id="p01_fall" x1="1" y1="0" x2="0.25" y2="1">
+        <stop offset="0" stop-color="#fff" stop-opacity="1"/>
+        <stop offset="0.45" stop-color="#fff" stop-opacity=".55"/>
+        <stop offset="0.9" stop-color="#fff" stop-opacity="0"/>
+      </linearGradient>
+      <mask id="p01_fadeM"><rect width="1920" height="1080" fill="url(#p01_fall)"/></mask>
+    </defs>
+    <g mask="url(#p01_fadeM)">
+      <g transform="translate(1290 -120) skewX(-8)" filter="url(#p01_softL)" fill="#FFF3DC">
+        <!-- 一扇 3 列 × 2 行的几何窗棂：透光窗格；格与格之间露出的底色就是棂条（负形） -->
+        <rect x="0"   y="0"   width="210" height="330" fill-opacity=".78"/>
+        <!-- 月牙窗：中间上格为一弯月牙形窗洞（整体下移，两只角都在画面内） -->
+        <g transform="translate(0 70)"><path d="M378 134 A92 92 0 1 0 394 306 A78 78 0 1 1 378 134 Z" fill-opacity="1"/></g>
+        <rect x="492" y="0"   width="210" height="330" fill-opacity=".78"/>
+        <rect x="0"   y="366" width="210" height="330" fill-opacity=".78"/>
+        <rect x="246" y="366" width="210" height="330" fill-opacity=".78"/>
+        <rect x="492" y="366" width="210" height="330" fill-opacity=".78"/>
+      </g>
+    </g>
+  </svg>
+  <svg class="ly moon" width="1920" height="1080" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <defs><filter id="p01_mb"><feGaussianBlur stdDeviation="1.4"/></filter></defs>
+    <path filter="url(#p01_mb)" transform="translate(150 120)" fill="#C89D60" fill-opacity=".42"
+      d="M46 4 A32 32 0 1 0 46 68 A25 25 0 1 1 46 4 Z"/>
+  </svg>
+  <svg class="ly fiber" width="1920" height="1080" xmlns="http://www.w3.org/2000/svg">
+    <filter id="p01_fib" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.009 0.009" numOctaves="5" seed="7"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncR type="linear" slope="1.6" intercept="-0.3"/>
+        <feFuncG type="linear" slope="1.6" intercept="-0.3"/>
+        <feFuncB type="linear" slope="1.6" intercept="-0.3"/>
+      </feComponentTransfer>
+    </filter>
+    <rect width="1920" height="1080" filter="url(#p01_fib)"/>
+  </svg>
+  <svg class="ly grain" width="1920" height="1080" xmlns="http://www.w3.org/2000/svg">
+    <filter id="p01_grn" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.8 0.8" numOctaves="3" seed="3"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncR type="linear" slope="1.2" intercept="0.05"/>
+        <feFuncG type="linear" slope="1.2" intercept="0.05"/>
+        <feFuncB type="linear" slope="1.2" intercept="0.05"/>
+      </feComponentTransfer>
+    </filter>
+    <rect width="1920" height="1080" filter="url(#p01_grn)"/>
+  </svg>
+          </div>
+
+          <div class="slide-chrome-top" aria-hidden="true">
+            <span class="chrome-left">眠语 · 项目全生命周期展示</span>
+            <span class="chrome-right">01 / 04</span>
+          </div>
+<div class="p1-copy">
+            <p class="p1-eyebrow">项目全生命周期展示</p>
+            <h1 class="p1-title">眠语</h1>
+            <div class="p1-rule" aria-hidden="true"></div>
+            <p class="p1-tagline">让夜晚拥有自己的陪伴方式</p>
+            <p class="p1-year">华尔街巨饿小组</p>
+          </div>
+          <div class="p1-visual">
+            <img src="assets/img/ve-19-merch-lineup.jpg" alt="五个原创 IP 形象合集：霁霁、守绒、影盏、泊泊、阑岚" width="1280" height="720" />
+          </div>
+          <div class="p1-chrome-bot" aria-hidden="true"></div>
+        
+        </section>
+
+<section class="slide slide-origin" data-page="2" aria-label="从睡前空间，到「眠语」">
+          <div class="slide-bg" aria-hidden="true" style="--lamp:0.4;--lattice:0;--rail:1;--moon:0;--fiber:0.45;--grain:0.18">
+<div class="ly lamp"></div>
+  <div class="ly rail"></div>
+  <svg class="ly lattice" width="1920" height="1080" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <filter id="p02_softL" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="6"/></filter>
+      <linearGradient id="p02_fall" x1="1" y1="0" x2="0.25" y2="1">
+        <stop offset="0" stop-color="#fff" stop-opacity="1"/>
+        <stop offset="0.45" stop-color="#fff" stop-opacity=".55"/>
+        <stop offset="0.9" stop-color="#fff" stop-opacity="0"/>
+      </linearGradient>
+      <mask id="p02_fadeM"><rect width="1920" height="1080" fill="url(#p02_fall)"/></mask>
+    </defs>
+    <g mask="url(#p02_fadeM)">
+      <g transform="translate(1290 -120) skewX(-8)" filter="url(#p02_softL)" fill="#FFF3DC">
+        <!-- 一扇 3 列 × 2 行的几何窗棂：透光窗格；格与格之间露出的底色就是棂条（负形） -->
+        <rect x="0"   y="0"   width="210" height="330" fill-opacity=".78"/>
+        <rect x="246" y="0"   width="210" height="330" fill-opacity=".78"/>
+        <rect x="492" y="0"   width="210" height="330" fill-opacity=".78"/>
+        <rect x="0"   y="366" width="210" height="330" fill-opacity=".78"/>
+        <rect x="246" y="366" width="210" height="330" fill-opacity=".78"/>
+        <rect x="492" y="366" width="210" height="330" fill-opacity=".78"/>
+      </g>
+    </g>
+  </svg>
+  <svg class="ly moon" width="1920" height="1080" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <defs><filter id="p02_mb"><feGaussianBlur stdDeviation="1.4"/></filter></defs>
+    <path filter="url(#p02_mb)" transform="translate(150 120)" fill="#C89D60" fill-opacity=".42"
+      d="M46 4 A32 32 0 1 0 46 68 A25 25 0 1 1 46 4 Z"/>
+  </svg>
+  <svg class="ly fiber" width="1920" height="1080" xmlns="http://www.w3.org/2000/svg">
+    <filter id="p02_fib" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.009 0.009" numOctaves="5" seed="7"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncR type="linear" slope="1.6" intercept="-0.3"/>
+        <feFuncG type="linear" slope="1.6" intercept="-0.3"/>
+        <feFuncB type="linear" slope="1.6" intercept="-0.3"/>
+      </feComponentTransfer>
+    </filter>
+    <rect width="1920" height="1080" filter="url(#p02_fib)"/>
+  </svg>
+  <svg class="ly grain" width="1920" height="1080" xmlns="http://www.w3.org/2000/svg">
+    <filter id="p02_grn" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.8 0.8" numOctaves="3" seed="3"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncR type="linear" slope="1.2" intercept="0.05"/>
+        <feFuncG type="linear" slope="1.2" intercept="0.05"/>
+        <feFuncB type="linear" slope="1.2" intercept="0.05"/>
+      </feComponentTransfer>
+    </filter>
+    <rect width="1920" height="1080" filter="url(#p02_grn)"/>
+  </svg>
+          </div>
+
+          <div class="slide-chrome-top" aria-hidden="true">
+            <span class="chrome-left">眠语 · 项目全生命周期展示</span>
+            <span class="chrome-right">02 / 04</span>
+          </div>
+          <header class="p2-head">
+            <div class="p2-title-wrap">
+              <h2 class="p2-title">从睡前空间，到「眠语」</h2>
+              <div class="p2-title-rule" aria-hidden="true"></div>
+            </div>
+            <p class="p2-sub">一次从初始构想到品牌定位的探索</p>
+          </header>
+          <div class="p2-stages" aria-label="三个探索阶段">
+            <article class="p2-stage p2-s1">
+              <div class="p2-stage-head"><span class="p2-num">01</span><h3>选题萌芽</h3></div>
+              <p class="p2-copy">睡前空间成为项目最初的探索入口。</p>
+              <figure class="p2-fig"><img src="assets/img/ve-02-选题简报.png" alt="选题简报" /></figure>
+              <p class="p2-cap">选题简报</p>
+            </article>
+            <article class="p2-stage p2-s2">
+              <div class="p2-stage-head"><span class="p2-num">02</span><h3>方向探索</h3></div>
+              <p class="p2-copy">团队提出自创 IP 路线，探索内容与角色结合的可能性。</p>
+              <figure class="p2-fig"><img src="assets/img/ve-03-创新想法_crop2.png" alt="创新想法" /></figure>
+              <p class="p2-cap">创新想法</p>
+            </article>
+            <article class="p2-stage p2-s3">
+              <div class="p2-stage-head"><span class="p2-num">03</span><h3>定位收敛</h3></div>
+              <p class="p2-copy">从早期夜间陪伴构想，逐步发展为以 IP 与文化为核心的多场景夜间内容品牌。</p>
+              <figure class="p2-fig"><img src="assets/img/bp-定位页-正文p1.png" alt="最新 BP 定位页" /></figure>
+              <p class="p2-cap">最新 BP</p>
+            </article>
+          </div>
+          <svg class="p2-flows" viewBox="0 0 1920 1080" aria-hidden="true" focusable="false">
+            <defs>
+              <marker id="p2-arrowhead" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+                <path d="M1.5,1.5 L10.5,6 L1.5,10.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+              </marker>
+            </defs>
+            <path class="p2-flow" d="M340,802 C340,880 560,846 752,914" marker-end="url(#p2-arrowhead)" />
+            <path class="p2-flow" d="M960,812 C960,856 960,876 960,914" marker-end="url(#p2-arrowhead)" />
+            <path class="p2-flow" d="M1580,822 C1580,890 1360,858 1168,914" marker-end="url(#p2-arrowhead)" />
+          </svg>
+          <div class="p2-conclusion" aria-label="定位结论">
+            <div class="p2-concl-end">
+              <span class="p2-concl-label">早期探索</span>
+              <strong>低唤醒夜间陪伴搭子</strong>
+            </div>
+            <span class="p2-concl-arrow" aria-hidden="true">→</span>
+            <div class="p2-concl-end">
+              <span class="p2-concl-label">最新 BP</span>
+              <strong>多场景夜间内容品牌</strong>
+            </div>
+          </div>
+          <p class="p2-compliance">不作医疗、治疗或助眠疗效宣称；不以儿童哄睡为定位。</p>
+        
+        </section>
+
+<section class="slide slide-dev slide-process" data-page="3" aria-label="从构想到可运行 Demo">
+          <div class="slide-bg" aria-hidden="true" style="--lamp:0.4;--lattice:0;--rail:1;--moon:0;--fiber:0.45;--grain:0.18">
+<div class="ly lamp"></div>
+  <div class="ly rail"></div>
+  <svg class="ly lattice" width="1920" height="1080" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <filter id="p03_softL" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="6"/></filter>
+      <linearGradient id="p03_fall" x1="1" y1="0" x2="0.25" y2="1">
+        <stop offset="0" stop-color="#fff" stop-opacity="1"/>
+        <stop offset="0.45" stop-color="#fff" stop-opacity=".55"/>
+        <stop offset="0.9" stop-color="#fff" stop-opacity="0"/>
+      </linearGradient>
+      <mask id="p03_fadeM"><rect width="1920" height="1080" fill="url(#p03_fall)"/></mask>
+    </defs>
+    <g mask="url(#p03_fadeM)">
+      <g transform="translate(1290 -120) skewX(-8)" filter="url(#p03_softL)" fill="#FFF3DC">
+        <!-- 一扇 3 列 × 2 行的几何窗棂：透光窗格；格与格之间露出的底色就是棂条（负形） -->
+        <rect x="0"   y="0"   width="210" height="330" fill-opacity=".78"/>
+        <rect x="246" y="0"   width="210" height="330" fill-opacity=".78"/>
+        <rect x="492" y="0"   width="210" height="330" fill-opacity=".78"/>
+        <rect x="0"   y="366" width="210" height="330" fill-opacity=".78"/>
+        <rect x="246" y="366" width="210" height="330" fill-opacity=".78"/>
+        <rect x="492" y="366" width="210" height="330" fill-opacity=".78"/>
+      </g>
+    </g>
+  </svg>
+  <svg class="ly moon" width="1920" height="1080" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <defs><filter id="p03_mb"><feGaussianBlur stdDeviation="1.4"/></filter></defs>
+    <path filter="url(#p03_mb)" transform="translate(150 120)" fill="#C89D60" fill-opacity=".42"
+      d="M46 4 A32 32 0 1 0 46 68 A25 25 0 1 1 46 4 Z"/>
+  </svg>
+  <svg class="ly fiber" width="1920" height="1080" xmlns="http://www.w3.org/2000/svg">
+    <filter id="p03_fib" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.009 0.009" numOctaves="5" seed="7"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncR type="linear" slope="1.6" intercept="-0.3"/>
+        <feFuncG type="linear" slope="1.6" intercept="-0.3"/>
+        <feFuncB type="linear" slope="1.6" intercept="-0.3"/>
+      </feComponentTransfer>
+    </filter>
+    <rect width="1920" height="1080" filter="url(#p03_fib)"/>
+  </svg>
+  <svg class="ly grain" width="1920" height="1080" xmlns="http://www.w3.org/2000/svg">
+    <filter id="p03_grn" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.8 0.8" numOctaves="3" seed="3"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncR type="linear" slope="1.2" intercept="0.05"/>
+        <feFuncG type="linear" slope="1.2" intercept="0.05"/>
+        <feFuncB type="linear" slope="1.2" intercept="0.05"/>
+      </feComponentTransfer>
+    </filter>
+    <rect width="1920" height="1080" filter="url(#p03_grn)"/>
+  </svg>
+          </div>
+
+          <div class="slide-chrome-top" aria-hidden="true">
+            <span class="chrome-left">眠语 · 项目全生命周期展示</span>
+            <span class="chrome-right">03 / 05</span>
+          </div>
+<header class="p3-head">
+            <p class="p3-eyebrow">眠语项目的关键发展节点</p>
+            <h2 class="p3-title">从构想到可运行 Demo</h2>
+            <div class="p3-title-rule" aria-hidden="true"></div>
+          </header>
+
+          <div class="p3-stages" aria-label="前三阶段">
+            <article class="p3-stage p3-s1" aria-label="01 创意形成">
+              <span class="p3-stage-mark" aria-hidden="true"></span>
+              <div class="p3-stage-top">
+                <span class="p3-num">01</span>
+                <h3>创意形成</h3>
+              </div>
+              <time datetime="2026-10-21">2026.10.21—10.31</time>
+              <p class="p3-outcome">选题与命名 · 自创 IP 探索</p>
+              <div class="p3-fig">
+                <img src="assets/img/ve-03-创新想法_cropped.png" alt="创新想法汇总" />
+              </div>
+              <p class="p3-cap">创新想法</p>
+            </article>
+            <article class="p3-stage p3-s2" aria-label="02 市场调研">
+              <span class="p3-stage-mark" aria-hidden="true"></span>
+              <div class="p3-stage-top">
+                <span class="p3-num">02</span>
+                <h3>市场调研</h3>
+              </div>
+              <time datetime="2026-11-02">2026.11.02</time>
+              <p class="p3-outcome">市场调研报告完成 · 25 页已核验</p>
+              <div class="p3-fig">
+                <img src="assets/img/ve-08-research-cover.png" alt="市场调研报告封面" />
+              </div>
+              <p class="p3-cap">市场调研报告</p>
+            </article>
+            <article class="p3-stage p3-s3" aria-label="03 原型调整">
+              <span class="p3-stage-mark" aria-hidden="true"></span>
+              <div class="p3-stage-top">
+                <span class="p3-num">03</span>
+                <h3>原型调整</h3>
+              </div>
+              <time datetime="2026-11-07">2026.11.07—11.20</time>
+              <p class="p3-outcome">五个 IP 确认 · 影盏转向泊泊 · HTML 屏内演示</p>
+              <div class="p3-fig">
+                <img src="assets/img/ve-52-ying-home.png" alt="影盏早期 Demo 界面" />
+              </div>
+              <p class="p3-cap">影盏早期 Demo</p>
+            </article>
+          </div>
+        
+        </section>
+
+<section class="slide slide-demo" data-page="4" aria-label="现行 Demo">
+          <div class="slide-bg" aria-hidden="true" style="--lamp:0.4;--lattice:0;--rail:1;--moon:0;--fiber:0.45;--grain:0.18">
+<div class="ly lamp"></div>
+  <div class="ly rail"></div>
+  <svg class="ly lattice" width="1920" height="1080" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <filter id="p04_softL" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="6"/></filter>
+      <linearGradient id="p04_fall" x1="1" y1="0" x2="0.25" y2="1">
+        <stop offset="0" stop-color="#fff" stop-opacity="1"/>
+        <stop offset="0.45" stop-color="#fff" stop-opacity=".55"/>
+        <stop offset="0.9" stop-color="#fff" stop-opacity="0"/>
+      </linearGradient>
+      <mask id="p04_fadeM"><rect width="1920" height="1080" fill="url(#p04_fall)"/></mask>
+    </defs>
+    <g mask="url(#p04_fadeM)">
+      <g transform="translate(1290 -120) skewX(-8)" filter="url(#p04_softL)" fill="#FFF3DC">
+        <!-- 一扇 3 列 × 2 行的几何窗棂：透光窗格；格与格之间露出的底色就是棂条（负形） -->
+        <rect x="0"   y="0"   width="210" height="330" fill-opacity=".78"/>
+        <rect x="246" y="0"   width="210" height="330" fill-opacity=".78"/>
+        <rect x="492" y="0"   width="210" height="330" fill-opacity=".78"/>
+        <rect x="0"   y="366" width="210" height="330" fill-opacity=".78"/>
+        <rect x="246" y="366" width="210" height="330" fill-opacity=".78"/>
+        <rect x="492" y="366" width="210" height="330" fill-opacity=".78"/>
+      </g>
+    </g>
+  </svg>
+  <svg class="ly moon" width="1920" height="1080" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <defs><filter id="p04_mb"><feGaussianBlur stdDeviation="1.4"/></filter></defs>
+    <path filter="url(#p04_mb)" transform="translate(150 120)" fill="#C89D60" fill-opacity=".42"
+      d="M46 4 A32 32 0 1 0 46 68 A25 25 0 1 1 46 4 Z"/>
+  </svg>
+  <svg class="ly fiber" width="1920" height="1080" xmlns="http://www.w3.org/2000/svg">
+    <filter id="p04_fib" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.009 0.009" numOctaves="5" seed="7"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncR type="linear" slope="1.6" intercept="-0.3"/>
+        <feFuncG type="linear" slope="1.6" intercept="-0.3"/>
+        <feFuncB type="linear" slope="1.6" intercept="-0.3"/>
+      </feComponentTransfer>
+    </filter>
+    <rect width="1920" height="1080" filter="url(#p04_fib)"/>
+  </svg>
+  <svg class="ly grain" width="1920" height="1080" xmlns="http://www.w3.org/2000/svg">
+    <filter id="p04_grn" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.8 0.8" numOctaves="3" seed="3"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncR type="linear" slope="1.2" intercept="0.05"/>
+        <feFuncG type="linear" slope="1.2" intercept="0.05"/>
+        <feFuncB type="linear" slope="1.2" intercept="0.05"/>
+      </feComponentTransfer>
+    </filter>
+    <rect width="1920" height="1080" filter="url(#p04_grn)"/>
+  </svg>
+          </div>
+
+          <div class="slide-chrome-top" aria-hidden="true">
+            <span class="chrome-left">眠语 · 项目全生命周期展示</span>
+            <span class="chrome-right">04 / 05</span>
+          </div>
+<header class="p4d-head">
+            <p class="p4d-eyebrow">眠语项目的关键发展节点 · 04</p>
+            <h2 class="p4d-title">现行 Demo</h2>
+            <div class="p4d-title-rule" aria-hidden="true"></div>
+            <div class="p4d-meta-row">
+              <time datetime="2026-11-22">2026.11.22—12.08</time>
+              <p class="p4d-outcome">泊泊成为首发展示角色 · 全面检修版本已可运行</p>
+            </div>
+          </header>
+
+          <div class="p4d-pair" aria-label="现行 Demo 主视觉">
+            <figure class="p4d-main">
+              <img src="assets/img/ve-51-demo-room_slide_v02.png" alt="Demo 房间界面" width="860" height="895" />
+              <figcaption>Demo 房间</figcaption>
+            </figure>
+            <figure class="p4d-side">
+              <img src="assets/img/ve-55-bobo-seated_slide_v02.png" alt="泊泊" width="700" height="1130" />
+              <figcaption>泊泊（辅助）</figcaption>
+            </figure>
+          </div>
+        
+        </section>
+
+<section class="slide slide-ip" data-page="5" aria-label="五个原创 IP">
+          <div class="slide-bg" aria-hidden="true" style="--lamp:0.4;--lattice:0;--rail:1;--moon:0;--fiber:0.45;--grain:0.18">
+<div class="ly lamp"></div>
+  <div class="ly rail"></div>
+  <svg class="ly lattice" width="1920" height="1080" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <filter id="p05_softL" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="6"/></filter>
+      <linearGradient id="p05_fall" x1="1" y1="0" x2="0.25" y2="1">
+        <stop offset="0" stop-color="#fff" stop-opacity="1"/>
+        <stop offset="0.45" stop-color="#fff" stop-opacity=".55"/>
+        <stop offset="0.9" stop-color="#fff" stop-opacity="0"/>
+      </linearGradient>
+      <mask id="p05_fadeM"><rect width="1920" height="1080" fill="url(#p05_fall)"/></mask>
+    </defs>
+    <g mask="url(#p05_fadeM)">
+      <g transform="translate(1290 -120) skewX(-8)" filter="url(#p05_softL)" fill="#FFF3DC">
+        <!-- 一扇 3 列 × 2 行的几何窗棂：透光窗格；格与格之间露出的底色就是棂条（负形） -->
+        <rect x="0"   y="0"   width="210" height="330" fill-opacity=".78"/>
+        <rect x="246" y="0"   width="210" height="330" fill-opacity=".78"/>
+        <rect x="492" y="0"   width="210" height="330" fill-opacity=".78"/>
+        <rect x="0"   y="366" width="210" height="330" fill-opacity=".78"/>
+        <rect x="246" y="366" width="210" height="330" fill-opacity=".78"/>
+        <rect x="492" y="366" width="210" height="330" fill-opacity=".78"/>
+      </g>
+    </g>
+  </svg>
+  <svg class="ly moon" width="1920" height="1080" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <defs><filter id="p05_mb"><feGaussianBlur stdDeviation="1.4"/></filter></defs>
+    <path filter="url(#p05_mb)" transform="translate(150 120)" fill="#C89D60" fill-opacity=".42"
+      d="M46 4 A32 32 0 1 0 46 68 A25 25 0 1 1 46 4 Z"/>
+  </svg>
+  <svg class="ly fiber" width="1920" height="1080" xmlns="http://www.w3.org/2000/svg">
+    <filter id="p05_fib" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.009 0.009" numOctaves="5" seed="7"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncR type="linear" slope="1.6" intercept="-0.3"/>
+        <feFuncG type="linear" slope="1.6" intercept="-0.3"/>
+        <feFuncB type="linear" slope="1.6" intercept="-0.3"/>
+      </feComponentTransfer>
+    </filter>
+    <rect width="1920" height="1080" filter="url(#p05_fib)"/>
+  </svg>
+  <svg class="ly grain" width="1920" height="1080" xmlns="http://www.w3.org/2000/svg">
+    <filter id="p05_grn" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.8 0.8" numOctaves="3" seed="3"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncR type="linear" slope="1.2" intercept="0.05"/>
+        <feFuncG type="linear" slope="1.2" intercept="0.05"/>
+        <feFuncB type="linear" slope="1.2" intercept="0.05"/>
+      </feComponentTransfer>
+    </filter>
+    <rect width="1920" height="1080" filter="url(#p05_grn)"/>
+  </svg>
+          </div>
+
+          <div class="slide-chrome-top" aria-hidden="true">
+            <span class="chrome-left">眠语 · 项目全生命周期展示</span>
+            <span class="chrome-right">04 / 04</span>
+          </div>
+          <header class="p4-head">
+            <p class="p4-eyebrow">角色矩阵 · 形象展示</p>
+            <h2 class="p4-title">五个原创 IP，构成眠语的角色矩阵</h2>
+            <div class="p4-title-rule" aria-hidden="true"></div>
+            <p class="p4-sub">从角色形象设计，到产品展示方案的逐步迭代</p>
+            <p class="p4-ai-note">AI 辅助生成形象 · 版本不可混淆</p>
+          </header>
+          <div class="p4-stage" aria-label="五个原创 IP">
+            <figure class="p4-hero p4-h-jiji">
+              <div class="p4-body">
+                <div class="p4-pad" aria-hidden="true"></div>
+                <div class="p4-img"><img src="assets/img/ve-14-jiji-hero_cut.png" alt="霁霁，原创 IP，AI 辅助生成形象" /></div>
+              </div>
+              <figcaption><strong>霁霁</strong><span>原创 IP</span></figcaption>
+            </figure>
+            <figure class="p4-hero p4-h-shou">
+              <div class="p4-body">
+                <div class="p4-pad" aria-hidden="true"></div>
+                <div class="p4-img"><img src="assets/img/ve-15-shou-hero_cut.png" alt="守绒，重点迭代角色，AI 辅助生成形象" /></div>
+              </div>
+              <figcaption><strong>守绒</strong><span>重点迭代角色</span></figcaption>
+            </figure>
+            <figure class="p4-hero p4-h-ying">
+              <div class="p4-body">
+                <div class="p4-pad" aria-hidden="true"></div>
+                <div class="p4-img"><img src="assets/img/ve-16-ying-hero_alpha_p04e.png" alt="影盏，早期 Demo 主角，AI 辅助生成形象" /></div>
+              </div>
+              <figcaption><strong>影盏</strong><span>早期 Demo 主角</span></figcaption>
+            </figure>
+            <figure class="p4-hero p4-h-bobo">
+              <div class="p4-body">
+                <div class="p4-pad" aria-hidden="true"></div>
+                <div class="p4-img"><img src="assets/img/ve-17-bobo-hero_cut.png" alt="泊泊，现行首发角色，AI 辅助生成形象" /></div>
+              </div>
+              <figcaption><strong>泊泊</strong><span>现行首发角色</span></figcaption>
+            </figure>
+            <figure class="p4-hero p4-h-lan">
+              <div class="p4-body">
+                <div class="p4-pad" aria-hidden="true"></div>
+                <div class="p4-img"><img src="assets/img/ve-18-lanlan-hero_cut.png" alt="阑岚，原创 IP，AI 辅助生成形象" /></div>
+              </div>
+              <figcaption><strong>阑岚</strong><span>原创 IP</span></figcaption>
+            </figure>
+          </div>
+        
+        </section>
+
+
+<section class="slide slide-shou" data-page="6" aria-label="IP设计-守绒迭代">
+          <div class="slide-bg" aria-hidden="true" style="--lamp:0.4;--lattice:0;--rail:1;--moon:0;--fiber:0.45;--grain:0.18">
+<div class="ly lamp"></div>
+  <div class="ly rail"></div>
+  <svg class="ly lattice" width="1920" height="1080" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <filter id="p06_softL" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="6"/></filter>
+      <linearGradient id="p06_fall" x1="1" y1="0" x2="0.25" y2="1">
+        <stop offset="0" stop-color="#fff" stop-opacity="1"/>
+        <stop offset="0.45" stop-color="#fff" stop-opacity=".55"/>
+        <stop offset="0.9" stop-color="#fff" stop-opacity="0"/>
+      </linearGradient>
+      <mask id="p06_fadeM"><rect width="1920" height="1080" fill="url(#p06_fall)"/></mask>
+    </defs>
+    <g mask="url(#p06_fadeM)">
+      <g transform="translate(1290 -120) skewX(-8)" filter="url(#p06_softL)" fill="#FFF3DC">
+        <rect x="0"   y="0"   width="210" height="330" fill-opacity=".78"/>
+        <rect x="246" y="0"   width="210" height="330" fill-opacity=".78"/>
+        <rect x="492" y="0"   width="210" height="330" fill-opacity=".78"/>
+        <rect x="0"   y="366" width="210" height="330" fill-opacity=".78"/>
+        <rect x="246" y="366" width="210" height="330" fill-opacity=".78"/>
+        <rect x="492" y="366" width="210" height="330" fill-opacity=".78"/>
+      </g>
+    </g>
+  </svg>
+  <svg class="ly moon" width="1920" height="1080" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <defs><filter id="p06_mb"><feGaussianBlur stdDeviation="1.4"/></filter></defs>
+    <path filter="url(#p06_mb)" transform="translate(150 120)" fill="#C89D60" fill-opacity=".42"
+      d="M46 4 A32 32 0 1 0 46 68 A25 25 0 1 1 46 4 Z"/>
+  </svg>
+  <svg class="ly fiber" width="1920" height="1080" xmlns="http://www.w3.org/2000/svg">
+    <filter id="p06_fib" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.009 0.009" numOctaves="5" seed="7"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncR type="linear" slope="1.6" intercept="-0.3"/>
+        <feFuncG type="linear" slope="1.6" intercept="-0.3"/>
+        <feFuncB type="linear" slope="1.6" intercept="-0.3"/>
+      </feComponentTransfer>
+    </filter>
+    <rect width="1920" height="1080" filter="url(#p06_fib)"/>
+  </svg>
+  <svg class="ly grain" width="1920" height="1080" xmlns="http://www.w3.org/2000/svg">
+    <filter id="p06_grn" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.8 0.8" numOctaves="3" seed="3"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncR type="linear" slope="1.2" intercept="0.05"/>
+        <feFuncG type="linear" slope="1.2" intercept="0.05"/>
+        <feFuncB type="linear" slope="1.2" intercept="0.05"/>
+      </feComponentTransfer>
+    </filter>
+    <rect width="1920" height="1080" filter="url(#p06_grn)"/>
+  </svg>
+          </div>
+
+          <div class="slide-chrome-top" aria-hidden="true">
+            <span class="chrome-left">眠语 · 项目全生命周期展示</span>
+            <span class="chrome-right">06</span>
+          </div>
+
+          <header class="p6-head">
+            <p class="p6-eyebrow">角色迭代 · 形象对照</p>
+            <h2 class="p6-title">IP设计-守绒迭代</h2>
+            <div class="p6-title-rule" aria-hidden="true"></div>
+            <p class="p6-ai-note">AI 辅助生成形象 · 版本不可混淆</p>
+          </header>
+
+          <div class="p6-compare" aria-label="守绒 V3 到 V4 对照">
+            <figure class="p6-ver p6-v3">
+              <div class="p6-frame">
+                <img src="assets/img/ve-33-shou-v3-front-crop-noguide.png" alt="守绒 V3，AI 辅助生成形象" width="447" height="342" />
+              </div>
+              <figcaption>V3<span>守绒</span><span class="p6-ver-note">额饰守结</span></figcaption>
+            </figure>
+            <div class="p6-arrow" aria-hidden="true">→</div>
+            <figure class="p6-ver p6-v4">
+              <div class="p6-frame">
+                <img src="assets/img/ve-33-shou-v4-front-crop-noguide.png" alt="守绒 V4，AI 辅助生成形象" width="448" height="342" />
+              </div>
+              <figcaption>V4<span>守绒</span><span class="p6-ver-note">命名盘长结为夜弦</span></figcaption>
+            </figure>
+          </div>
+
+
+        </section>
+
+<section class="slide slide-route7" data-page="7" aria-label="从玩法收敛到产品形态">
+          <div class="slide-bg" aria-hidden="true" style="--lamp:0.4;--lattice:0;--rail:1;--moon:0;--fiber:0.45;--grain:0.18">
+<div class="ly lamp"></div>
+  <div class="ly rail"></div>
+  <svg class="ly lattice" width="1920" height="1080" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <filter id="p07_softL" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="6"/></filter>
+      <linearGradient id="p07_fall" x1="1" y1="0" x2="0.25" y2="1">
+        <stop offset="0" stop-color="#fff" stop-opacity="1"/>
+        <stop offset="0.45" stop-color="#fff" stop-opacity=".55"/>
+        <stop offset="0.9" stop-color="#fff" stop-opacity="0"/>
+      </linearGradient>
+      <mask id="p07_fadeM"><rect width="1920" height="1080" fill="url(#p07_fall)"/></mask>
+    </defs>
+    <g mask="url(#p07_fadeM)">
+      <g transform="translate(1290 -120) skewX(-8)" filter="url(#p07_softL)" fill="#FFF3DC">
+        <rect x="0"   y="0"   width="210" height="330" fill-opacity=".78"/>
+        <rect x="246" y="0"   width="210" height="330" fill-opacity=".78"/>
+        <rect x="492" y="0"   width="210" height="330" fill-opacity=".78"/>
+        <rect x="0"   y="366" width="210" height="330" fill-opacity=".78"/>
+        <rect x="246" y="366" width="210" height="330" fill-opacity=".78"/>
+        <rect x="492" y="366" width="210" height="330" fill-opacity=".78"/>
+      </g>
+    </g>
+  </svg>
+  <svg class="ly moon" width="1920" height="1080" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <defs><filter id="p07_mb"><feGaussianBlur stdDeviation="1.4"/></filter></defs>
+    <path filter="url(#p07_mb)" transform="translate(150 120)" fill="#C89D60" fill-opacity=".42"
+      d="M46 4 A32 32 0 1 0 46 68 A25 25 0 1 1 46 4 Z"/>
+  </svg>
+  <svg class="ly fiber" width="1920" height="1080" xmlns="http://www.w3.org/2000/svg">
+    <filter id="p07_fib" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.009 0.009" numOctaves="5" seed="7"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncR type="linear" slope="1.6" intercept="-0.3"/>
+        <feFuncG type="linear" slope="1.6" intercept="-0.3"/>
+        <feFuncB type="linear" slope="1.6" intercept="-0.3"/>
+      </feComponentTransfer>
+    </filter>
+    <rect width="1920" height="1080" filter="url(#p07_fib)"/>
+  </svg>
+  <svg class="ly grain" width="1920" height="1080" xmlns="http://www.w3.org/2000/svg">
+    <filter id="p07_grn" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.8 0.8" numOctaves="3" seed="3"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncR type="linear" slope="1.2" intercept="0.05"/>
+        <feFuncG type="linear" slope="1.2" intercept="0.05"/>
+        <feFuncB type="linear" slope="1.2" intercept="0.05"/>
+      </feComponentTransfer>
+    </filter>
+    <rect width="1920" height="1080" filter="url(#p07_grn)"/>
+  </svg>
+          </div>
+
+          <div class="slide-chrome-top" aria-hidden="true">
+            <span class="chrome-left">眠语 · 项目全生命周期展示</span>
+            <span class="chrome-right">07</span>
+          </div>
+
+          <header class="p7-head">
+            <h2 class="p7-title">从玩法收敛到产品形态</h2>
+            <div class="p7-title-rule" aria-hidden="true"></div>
+            <p class="p7-sub">产品路线的前两步：明确体验，再确定承载形态</p>
+          </header>
+
+          <div class="p7-body">
+            <section class="p7-panel" aria-label="01 玩法收敛">
+              <h3 class="p7-panel-h"><span class="num">01</span>玩法收敛</h3>
+              <p class="p7-lead">从早期互动设想逐步明确首版体验主路径</p>
+              <div class="p7-path">
+                <div class="p7-path-row" aria-label="落位 → 躲猫猫 → 找到 → 静默沟通">
+                  <div class="p7-node"><span>落位</span></div>
+                  <span class="p7-path-arrow" aria-hidden="true">→</span>
+                  <div class="p7-node"><span>躲猫猫</span></div>
+                  <span class="p7-path-arrow" aria-hidden="true">→</span>
+                  <div class="p7-node"><span>找到</span></div>
+                  <span class="p7-path-arrow" aria-hidden="true">→</span>
+                  <div class="p7-node"><span>静默沟通</span></div>
+                </div>
+                <ul class="p7-path-notes">
+                  <li>轻量寻找与回位</li>
+                  <li>低唤醒、短互动</li>
+                  <li>角色始终不出声，用户可以跳过互动</li>
+                </ul>
+              </div>
+            </section>
+
+            <section class="p7-panel" aria-label="02 形态调整">
+              <h3 class="p7-panel-h"><span class="num">02</span>形态调整</h3>
+              <p class="p7-lead">从早期方向探索，转向当前可运行形态</p>
+              <div class="p7-morph">
+                <div class="p7-compare">
+                  <figure class="p7-shot">
+                    <div class="p7-shot-frame">
+                      <img src="assets/img/ve-52-ying-home.png" alt="影盏早期 Demo" width="980" height="1100" />
+                    </div>
+                    <figcaption>早期探索<span class="tag">影盏早期 Demo</span></figcaption>
+                  </figure>
+                  <div class="p7-morph-arrow" aria-hidden="true">→</div>
+                  <figure class="p7-shot">
+                    <div class="p7-shot-frame">
+                      <img src="assets/img/ve-51-demo-room_slide_v02.png" alt="当前 Demo 房间界面" width="860" height="895" />
+                    </div>
+                    <figcaption>当前形态<span class="tag">当前 Demo</span></figcaption>
+                  </figure>
+                </div>
+                <div class="p7-morph-notes">
+                  <p><strong>早期探索方向：</strong>「微信小程序 + AR」——早期产品设想，正式工程及真机 AR 尚未启动。</p>
+                  <p><strong>当前实际形态：</strong>「C 端数字内容 + HTML 屏内互动体验」——已经形成可运行的互动 Demo。</p>
+                  <p class="caveat">不代表已完成小程序迁移或真机 AR</p>
+                </div>
+              </div>
+            </section>
+          </div>
+        </section>
+
+<section class="slide slide-launch" data-page="8" aria-label="首发展示与后续规划">
+          <div class="slide-bg" aria-hidden="true" style="--lamp:0.4;--lattice:0;--rail:1;--moon:0;--fiber:0.45;--grain:0.18">
+<div class="ly lamp"></div>
+  <div class="ly rail"></div>
+  <svg class="ly lattice" width="1920" height="1080" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <filter id="p08_softL" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="6"/></filter>
+      <linearGradient id="p08_fall" x1="1" y1="0" x2="0.25" y2="1">
+        <stop offset="0" stop-color="#fff" stop-opacity="1"/>
+        <stop offset="0.45" stop-color="#fff" stop-opacity=".55"/>
+        <stop offset="0.9" stop-color="#fff" stop-opacity="0"/>
+      </linearGradient>
+      <mask id="p08_fadeM"><rect width="1920" height="1080" fill="url(#p08_fall)"/></mask>
+    </defs>
+    <g mask="url(#p08_fadeM)">
+      <g transform="translate(1290 -120) skewX(-8)" filter="url(#p08_softL)" fill="#FFF3DC">
+        <rect x="0"   y="0"   width="210" height="330" fill-opacity=".78"/>
+        <rect x="246" y="0"   width="210" height="330" fill-opacity=".78"/>
+        <rect x="492" y="0"   width="210" height="330" fill-opacity=".78"/>
+        <rect x="0"   y="366" width="210" height="330" fill-opacity=".78"/>
+        <rect x="246" y="366" width="210" height="330" fill-opacity=".78"/>
+        <rect x="492" y="366" width="210" height="330" fill-opacity=".78"/>
+      </g>
+    </g>
+  </svg>
+  <svg class="ly moon" width="1920" height="1080" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <defs><filter id="p08_mb"><feGaussianBlur stdDeviation="1.4"/></filter></defs>
+    <path filter="url(#p08_mb)" transform="translate(150 120)" fill="#C89D60" fill-opacity=".42"
+      d="M46 4 A32 32 0 1 0 46 68 A25 25 0 1 1 46 4 Z"/>
+  </svg>
+  <svg class="ly fiber" width="1920" height="1080" xmlns="http://www.w3.org/2000/svg">
+    <filter id="p08_fib" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.009 0.009" numOctaves="5" seed="7"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncR type="linear" slope="1.6" intercept="-0.3"/>
+        <feFuncG type="linear" slope="1.6" intercept="-0.3"/>
+        <feFuncB type="linear" slope="1.6" intercept="-0.3"/>
+      </feComponentTransfer>
+    </filter>
+    <rect width="1920" height="1080" filter="url(#p08_fib)"/>
+  </svg>
+  <svg class="ly grain" width="1920" height="1080" xmlns="http://www.w3.org/2000/svg">
+    <filter id="p08_grn" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.8 0.8" numOctaves="3" seed="3"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncR type="linear" slope="1.2" intercept="0.05"/>
+        <feFuncG type="linear" slope="1.2" intercept="0.05"/>
+        <feFuncB type="linear" slope="1.2" intercept="0.05"/>
+      </feComponentTransfer>
+    </filter>
+    <rect width="1920" height="1080" filter="url(#p08_grn)"/>
+  </svg>
+          </div>
+
+          <div class="slide-chrome-top" aria-hidden="true">
+            <span class="chrome-left">眠语 · 项目全生命周期展示</span>
+            <span class="chrome-right">08</span>
+          </div>
+
+          <header class="p8-head">
+            <h2 class="p8-title">首发展示与后续规划</h2>
+            <div class="p8-title-rule" aria-hidden="true"></div>
+            <p class="p8-sub">以当前可运行 Demo 呈现阶段成果，并明确区分未来规划</p>
+          </header>
+
+          <div class="p8-body">
+            <section class="p8-main" aria-label="03 首发展示">
+              <h3 class="p8-h"><span class="num">03</span>首发展示</h3>
+              <div class="p8-demo-frame">
+                <img src="assets/img/ve-51-demo-room_slide_v02.png" alt="泊泊 Demo 房间界面" width="860" height="895" />
+              </div>
+              <div class="p8-facts">
+                <p class="primary">泊泊为当前首发角色 · 2026.11.20 Demo 通过终验</p>
+                <p class="secondary">影盏早期 Demo 仍予保留；两套展示并存</p>
+              </div>
+            </section>
+
+            <div class="p8-side">
+              <section class="p8-role" aria-label="角色辅助展示">
+                <h3 class="p8-role-h">角色辅助展示</h3>
+                <div class="p8-role-body">
+                  <div class="p8-role-frame">
+                    <img src="assets/img/ve-55-bobo-seated_slide_v02.png" alt="泊泊角色形象" width="700" height="1130" />
+                  </div>
+                  <div class="p8-role-meta">
+                    <p class="name">泊泊角色形象</p>
+                    <p class="note">作为主图的视觉补充</p>
+                  </div>
+                </div>
+              </section>
+
+              <section class="p8-next" aria-label="04 后续待实现">
+                <h3 class="p8-next-h"><span class="num">04</span>后续待实现</h3>
+                <p class="p8-badge">后续规划 · 尚未实现</p>
+                <ul class="p8-next-list">
+                  <li>真机 AR</li>
+                  <li>真实语音</li>
+                  <li>五角色同屏解锁</li>
+                  <li>付费闭环</li>
+                </ul>
+              </section>
+            </div>
+          </div>
+        </section>
+
+
+<section class="slide slide-mentor9m is-active" data-page="9" aria-label="导师指导与项目迭代">
+          <div class="slide-bg" aria-hidden="true" style="--lamp:0.4;--lattice:0;--rail:1;--moon:0;--fiber:0.45;--grain:0.18">
+<div class="ly lamp"></div>
+  <div class="ly rail"></div>
+  <svg class="ly lattice" width="1920" height="1080" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <filter id="p09_softL" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="6"/></filter>
+      <linearGradient id="p09_fall" x1="1" y1="0" x2="0.25" y2="1">
+        <stop offset="0" stop-color="#fff" stop-opacity="1"/>
+        <stop offset="0.45" stop-color="#fff" stop-opacity=".55"/>
+        <stop offset="0.9" stop-color="#fff" stop-opacity="0"/>
+      </linearGradient>
+      <mask id="p09_fadeM"><rect width="1920" height="1080" fill="url(#p09_fall)"/></mask>
+    </defs>
+    <g mask="url(#p09_fadeM)">
+      <g transform="translate(1290 -120) skewX(-8)" filter="url(#p09_softL)" fill="#FFF3DC">
+        <rect x="0"   y="0"   width="210" height="330" fill-opacity=".78"/>
+        <rect x="246" y="0"   width="210" height="330" fill-opacity=".78"/>
+        <rect x="492" y="0"   width="210" height="330" fill-opacity=".78"/>
+        <rect x="0"   y="366" width="210" height="330" fill-opacity=".78"/>
+        <rect x="246" y="366" width="210" height="330" fill-opacity=".78"/>
+        <rect x="492" y="366" width="210" height="330" fill-opacity=".78"/>
+      </g>
+    </g>
+  </svg>
+  <svg class="ly moon" width="1920" height="1080" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <defs><filter id="p09_mb"><feGaussianBlur stdDeviation="1.4"/></filter></defs>
+    <path filter="url(#p09_mb)" transform="translate(150 120)" fill="#C89D60" fill-opacity=".42"
+      d="M46 4 A32 32 0 1 0 46 68 A25 25 0 1 1 46 4 Z"/>
+  </svg>
+  <svg class="ly fiber" width="1920" height="1080" xmlns="http://www.w3.org/2000/svg">
+    <filter id="p09_fib" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.009 0.009" numOctaves="5" seed="7"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncR type="linear" slope="1.6" intercept="-0.3"/>
+        <feFuncG type="linear" slope="1.6" intercept="-0.3"/>
+        <feFuncB type="linear" slope="1.6" intercept="-0.3"/>
+      </feComponentTransfer>
+    </filter>
+    <rect width="1920" height="1080" filter="url(#p09_fib)"/>
+  </svg>
+  <svg class="ly grain" width="1920" height="1080" xmlns="http://www.w3.org/2000/svg">
+    <filter id="p09_grn" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.8 0.8" numOctaves="3" seed="3"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncR type="linear" slope="1.2" intercept="0.05"/>
+        <feFuncG type="linear" slope="1.2" intercept="0.05"/>
+        <feFuncB type="linear" slope="1.2" intercept="0.05"/>
+      </feComponentTransfer>
+    </filter>
+    <rect width="1920" height="1080" filter="url(#p09_grn)"/>
+  </svg>
+          </div>
+
+          <div class="slide-chrome-top" aria-hidden="true">
+            <span class="chrome-left">眠语 · 项目全生命周期展示</span>
+            <span class="chrome-right"><!-- 页号待定：插入后原第 9 页及之后顺延，用户确认后再定 --></span>
+          </div>
+
+          <header class="pm-head">
+            <h2 class="pm-title">导师指导与项目迭代</h2>
+            <div class="pm-title-rule" aria-hidden="true"></div>
+            <p class="pm-sub">在指导中迭代，在探索中成长</p>
+          </header>
+
+          <div class="pm-body">
+            <div class="pm-col pm-left" aria-label="腾讯会议文字记录（竖版会议纪要页）">
+              <figure class="pm-doc" data-slot="meeting-transcript">
+                <div class="pm-doc-head">
+                  <span class="pm-doc-kicker">腾讯会议纪要</span>
+                </div>
+                <div class="pm-transcript">
+                  <p class="pm-tr-line pm-tr-spk">陈鋆哲(00:00:14):</p>
+                  <p class="pm-tr-line">能听到吗。</p>
+                  <div class="pm-tr-gap" aria-hidden="true"></div>
+                  <p class="pm-tr-line pm-tr-spk">谭卓儿(00:00:17):</p>
+                  <p class="pm-tr-line">可以的。</p>
+                  <div class="pm-tr-gap" aria-hidden="true"></div>
+                  <p class="pm-tr-line pm-tr-spk">lx77(00:00:17):</p>
+                  <p class="pm-tr-line">没听到。</p>
+                  <div class="pm-tr-gap" aria-hidden="true"></div>
+                  <p class="pm-tr-line pm-tr-spk">蔡铭淇(00:00:18):</p>
+                  <p class="pm-tr-line">可以听到吗？我怎么 Ok. Ok. </p>
+                  <div class="pm-tr-gap" aria-hidden="true"></div>
+                  <p class="pm-tr-line pm-tr-spk">谭卓儿(00:00:22):</p>
+                  <p class="pm-tr-line">可以听到都可以听。</p>
+                  <div class="pm-tr-gap" aria-hidden="true"></div>
+                  <p class="pm-tr-line pm-tr-spk">lx77(00:00:22):</p>
+                  <p class="pm-tr-line">听得懂吗。</p>
+                  <div class="pm-tr-gap" aria-hidden="true"></div>
+                  <p class="pm-tr-line pm-tr-spk">陈鋆哲(00:00:26):</p>
+                  <p class="pm-tr-line">需要等领航员一起的吗？还是不需要？</p>
+                  <div class="pm-tr-gap" aria-hidden="true"></div>
+                  <p class="pm-tr-line pm-tr-spk">lx77(00:00:31):</p>
+                  <p class="pm-tr-line">不需要吧？</p>
+                  <div class="pm-tr-gap" aria-hidden="true"></div>
+                  <p class="pm-tr-line pm-tr-spk">陈鋆哲(00:00:33):</p>
+                  <p class="pm-tr-line">不需要这些拜拜，您这边三位的资料讨论稿我都看了，包括我也有时候有看过，我觉得挺好的，这个方向就至少有一个结果，但是我其实想给几个建议，就大家一起参考，因为这一个项目是咱学院这边发起的，然后大家这边也需要有一个成果文件，如果从商业角度来说，从咱们一个项目就无论是咱学习市场营销，或者说从一个商业项目开始，或者说公司的实际运营开始，咱这个项目最好我们可以补一些资料。</p>
+                  <div class="pm-tr-gap" aria-hidden="true"></div>
+                  <p class="pm-tr-line pm-tr-spk">陈鋆哲(00:01:16):</p>
+                  <p class="pm-tr-line">例如补什么，就例如我们现在定的是叫睡眠经济好，那咱们睡眠经济。其实您可以去理解整个睡眠经济里面。我们首先是要了解睡眠经济的定义就是睡眠经济的范围有哪一些什么东西，它包含是睡眠经济，这是第一个。第二个睡眠经济的一个经济规模，市场前景如何，值不值得去做，这是第二件事。第三件事。例如您提到这5个点，我都看了这5个点，那您也可以去做一些叫 marketing research。例如我举个例子！就这5个点说，我可能举个例子是，例如我们去做这个市场时候，我们会去做一些，例如抖音直播关于睡眠这一块，我们会去。我让一个包去帮我去找这个直播间，然后去帮我去做录屏去看这截图这一块的人数的变化，以及大家的喜好来去做一个市场材料，那这些其实就是作为一个比较，就我们当一个正规项目而言的话，我建议是大家在。</p>
+                  <div class="pm-tr-gap" aria-hidden="true"></div>
+                  <p class="pm-tr-line pm-tr-spk">陈鋆哲(00:02:27):</p>
+                  <p class="pm-tr-line">做这件项目之前去补一补，这方面让帮帮您去补一补这方面材料来让整个项目更完整性更强，这是第一件事，第二件事就是就您这5个方向而言，就是包有列到一些。对标的东西，但是我看的材料它可能会更偏一个比较简要的概括，那我更希望大家就这5个方向能再做更详细的一些。就好像刚刚说的一个 marketing research 或前期的一个背调，那来去充实你这5个方向的一个论证，为什么会这么说，这5个方向您说，我真的说去说哪个方向更好，其实没有的，因为我们就是做任何一个项目，没有人可以告诉您100%这个一定能成功，就是所有的项目，它就是您看到的100%或90%成功的，有可能最后走着走着就走不下去了，或者有很多竞品，或者是说市场不可行，买家不买单都有可能，我没办法说给各位一个。decision 但我能做到是可以分享一些经验或者分享我一些看法补充，让大家在这个项目的完整度上完成度上可以更好，就是更贴近一个商业要做的一个事情，所以一方面我是建议大家接下来。</p>
+                  <div class="pm-tr-gap" aria-hidden="true"></div>
+                  <p class="pm-tr-line pm-tr-spk">陈鋆哲(00:03:56):</p>
+                  <p class="pm-tr-line">我们分一个时间，因为我给各位一个包，大概还有两周应该要到期了，所以我希望我们学院给的时间也差不多这个时间，所以我希望我们在这两周一个方面，大家可以去补一补前期的一些背景这些材料。让整个项目更丰满，就是维度更层次更丰富。第二件事就是补一补，大家这5个方向的一个背调和，就是这一方面的一个资料，第三件事，就建议大家5个方向，你们任选，每人任选一个。让 bot 来帮你去做，因为我看有一些是直接是，例如是那种叫梦想空间，就是制作自己的一个梦想的，让用户制作自己一个。Dream house 来去入眠，我觉得都 ok 然后还有就是各样各种各样，其实您可以发现这些东西我们都可以通过包来去将它去做实现，所以我是建议说。接下来这两个星期辛苦大家一方面每人选一个课题，大家或者说大家自己做分工，就一个是做好前期的一个材料补充，第二个尽调补充，第三个就是根据大家选的这三个方向。克制让包做这三个方向的一个产品 demo 出来，基本就这两个星期我们争取完成就无论您说虚拟教练，或者说。</p>
+                  <div class="pm-tr-gap" aria-hidden="true"></div>
+                  <p class="pm-tr-line pm-tr-spk">陈鋆哲(00:05:29):</p>
+                  <p class="pm-tr-line">Anyway 梦境引导这些其实我们都可以做成一个 app 也好，做成一个 html 也好，包是现在，因为我们自己就是我们公司去做日常的时候，我们有时候也会用 bot 来做 demo 的，所以这一块是能支撑到大家去做好的。基本上是这样，差不多就是给大家三个点的建议。然后看看大家有没有什么 Q a。</p>
+                  <div class="pm-tr-gap" aria-hidden="true"></div>
+                  <p class="pm-tr-line pm-tr-spk">蔡铭淇(00:05:58):</p>
+                  <p class="pm-tr-line">喂听得到吗？导师我想问一下，就是因为我前面做那些信息搜集的时候，我其实也有让我的 bot 去帮我去像抖音，或者说是去那些小红书上那里去搜资料，但是他一直反馈给我的就是他被挡住了，是有什么反反爬虫还是什么的，就是被挡住了，怎么绕都绕不过去，没有办法去这些平台上去搜一些资料，我想问一下您是有什么比较特别的 prompt 之类的，让他去做这件事情吗？</p>
+                  <div class="pm-tr-gap" aria-hidden="true"></div>
+                  <p class="pm-tr-line pm-tr-spk">陈鋆哲(00:06:02):</p>
+                  <p class="pm-tr-line">能听到。</p>
+                  <div class="pm-tr-gap" aria-hidden="true"></div>
+                  <p class="pm-tr-line pm-tr-spk">陈鋆哲(00:06:30):</p>
+                  <p class="pm-tr-line">抖音您让他登录您的账号就好了，然后让他对让他给你登录抖音网站，然后你扫个二维码给他就好了。</p>
+                  <div class="pm-tr-gap" aria-hidden="true"></div>
+                  <p class="pm-tr-line pm-tr-spk">蔡铭淇(00:06:35):</p>
+                  <p class="pm-tr-line">直接把账号给他。这个样子。Ok 我。</p>
+                  <div class="pm-tr-gap" aria-hidden="true"></div>
+                  <p class="pm-tr-line pm-tr-spk">陈鋆哲(00:06:43):</p>
+                  <p class="pm-tr-line">当然我们还有很多方法，因为现在其实您去 github，github 是一个我叫 coding 的一个平台，就是全球的开发者都会在他这个项目用 github 来去分享他们的一些 project，就是一些想法或一些一些代码，其中有一些是专门爬抖音的，有一些，甚至直接将自己的手机变成一个由 ai 去控制的手机，让 ai 来帮您去做一些这方面的。您说爬虫类，或者说去做。做 Q a 就做聊天都可以，就是您这些其实您可以直接让 bob 去在 github 上找对应的项目来去提高它，或者您就让他自己去搜些 agent 或者搜些 skill 来去武装都可以。</p>
+                  <div class="pm-tr-gap" aria-hidden="true"></div>
+                  <p class="pm-tr-line pm-tr-spk">蔡铭淇(00:07:43):</p>
+                  <p class="pm-tr-line">没有 ok ok ok 我让他去试一下，因为我之前一直想让他去搞这个，但是他老是被挡回来，我回头再试一下这个方法。</p>
+                  <div class="pm-tr-gap" aria-hidden="true"></div>
+                  <p class="pm-tr-line pm-tr-spk">陈鋆哲(00:07:51):</p>
+                  <p class="pm-tr-line">Ok 还有没有？</p>
+                  <div class="pm-tr-gap" aria-hidden="true"></div>
+                  <p class="pm-tr-line pm-tr-spk">蔡铭淇(00:07:56):</p>
+                  <p class="pm-tr-line">我老师您现在的建议是让我们三个人各选一个方向去做？</p>
+                  <div class="pm-tr-gap" aria-hidden="true"></div>
+                  <p class="pm-tr-line pm-tr-spk">陈鋆哲(00:08:01):</p>
+                  <p class="pm-tr-line">是或者您想三个人选一个方向都可以随便我不知道这三这5个方向是怎么出来的嘛，如果您说你们三个人想只选一个方向也 ok 都没所谓。</p>
+                  <div class="pm-tr-gap" aria-hidden="true"></div>
+                  <p class="pm-tr-line pm-tr-spk">蔡铭淇(00:08:14):</p>
+                  <p class="pm-tr-line">ok 然后我看我们好像两个星期后还在我们学院的进度是不是还在那个中期报告那里没有？</p>
+                  <div class="pm-tr-gap" aria-hidden="true"></div>
+                  <p class="pm-tr-line pm-tr-spk">陈鋆哲(00:08:25):</p>
+                  <p class="pm-tr-line">是我想早点提前，因为您用包，我说实话，刚好大家都期末考完就稍微有一点喘息期，其实你用包的话，一个星期就可以将东西做好了。</p>
+                  <div class="pm-tr-gap" aria-hidden="true"></div>
+                  <p class="pm-tr-line pm-tr-spk">蔡铭淇(00:08:40):</p>
+                  <p class="pm-tr-line">ok ok。</p>
+                  <div class="pm-tr-gap" aria-hidden="true"></div>
+                  <p class="pm-tr-line pm-tr-spk">陈鋆哲(00:08:44):</p>
+                  <p class="pm-tr-line">对提前做，因为我打我的计划是您先提前做好，这样我们先定一个节点，因为节点我们可以用来交付学院的工作，就学院这边的一个项目成果就是这个节点我们是已经可以完成了，那你大家想再往前推，那我们还有时间可以继续往前推，那大家说，我还有其他事要处理，那我们就可以提前，因为我们毕竟我们现在有包去做辅助的话，很多事情主要您还是只以下达指令为主。</p>
+                  <div class="pm-tr-gap" aria-hidden="true"></div>
+                  <p class="pm-tr-line pm-tr-spk">蔡铭淇(00:09:18):</p>
+                  <p class="pm-tr-line">Ok 那我再跟您确认一下，就是您现在最终的一个产出就是一个方向，然后出一个 demo 是这个意思吗？</p>
+                  <div class="pm-tr-gap" aria-hidden="true"></div>
+                  <p class="pm-tr-line pm-tr-spk">陈鋆哲(00:09:26):</p>
+                  <p class="pm-tr-line">最终的产出是一个完整的商业生命周期的 research，再加实际落地的 demo 作为一个成品，目前的初步的。</p>
+                  <div class="pm-tr-gap" aria-hidden="true"></div>
+                  <p class="pm-tr-line pm-tr-spk">蔡铭淇(00:09:36):</p>
+                  <p class="pm-tr-line">Ok 就是一份一份一份 bp 的报告跟一份 demo。</p>
+                  <div class="pm-tr-gap" aria-hidden="true"></div>
+                  <p class="pm-tr-line pm-tr-spk">陈鋆哲(00:09:42):</p>
+                  <p class="pm-tr-line">您可以理解就是一个 ppt 报告，一个 demo 和这对您可以这么理解，甚至 bp 在前面的一个这个 marketing 的这一块的一个就您可以理解，就一个商业报告了这个行业的一个睡眠经济，关于睡眠经济的一个产业报告嘛，那这样其实您会整一个高度就高，就更拔高了，就是如果您去在学院去交差的时候，这东西就退可攻进可守，您可以将整份东西作为一个论文。那您就有一个制高点了，然后在这个论文下，在这个行业的一个场场景下，怎么去做产品细化怎么去分析用户痛点，怎么去判断这个市场经济的走向。甚至都可以写成经济 model 了，都可以，我希望您可以往更高的角度去高屋建瓴去做这个事情，就不是仅仅一个 demo 的一个事情。</p>
+                  <div class="pm-tr-gap" aria-hidden="true"></div>
+                  <p class="pm-tr-line pm-tr-spk">蔡铭淇(00:10:37):</p>
+                  <p class="pm-tr-line">Ok ok 那我这边没什么问题了。</p>
+                  <div class="pm-tr-gap" aria-hidden="true"></div>
+                  <p class="pm-tr-line pm-tr-spk">陈鋆哲(00:10:43):</p>
+                  <p class="pm-tr-line">还有没有？</p>
+                  <div class="pm-tr-gap" aria-hidden="true"></div>
+                  <p class="pm-tr-line pm-tr-spk">谭卓儿(00:10:48):</p>
+                  <p class="pm-tr-line">我这边也没有刚刚也都问完。</p>
+                  <div class="pm-tr-gap" aria-hidden="true"></div>
+                  <p class="pm-tr-line pm-tr-spk">陈鋆哲(00:10:51):</p>
+                  <p class="pm-tr-line">好那是不是还有？</p>
+                  <div class="pm-tr-gap" aria-hidden="true"></div>
+                  <p class="pm-tr-line pm-tr-spk">lx77(00:10:55):</p>
+                  <p class="pm-tr-line">没有了很清楚了。</p>
+                  <div class="pm-tr-gap" aria-hidden="true"></div>
+                  <p class="pm-tr-line pm-tr-spk">陈鋆哲(00:10:58):</p>
+                  <p class="pm-tr-line">Ok 那我这边腾讯会议我也做了录音，我等下将那一个有需要的话您就找我去将那个录音 share 出来，然后您就将录音直接扔给包就好了。</p>
+                  <div class="pm-tr-gap" aria-hidden="true"></div>
+                  <p class="pm-tr-line pm-tr-spk">lx77(00:11:08):</p>
+                  <p class="pm-tr-line">好。</p>
+                  <div class="pm-tr-gap" aria-hidden="true"></div>
+                  <p class="pm-tr-line pm-tr-spk">蔡铭淇(00:11:11):</p>
+                  <p class="pm-tr-line">Ok. Ok. </p>
+                  <div class="pm-tr-gap" aria-hidden="true"></div>
+                  <p class="pm-tr-line pm-tr-spk">陈鋆哲(00:11:11):</p>
+                  <p class="pm-tr-line">就尽量多多用些包了，我看大家好像额度都没怎么用完。它每7天更新一次额度的。</p>
+                  <div class="pm-tr-gap" aria-hidden="true"></div>
+                  <p class="pm-tr-line pm-tr-spk">蔡铭淇(00:11:21):</p>
+                  <p class="pm-tr-line">Ok. Ok. </p>
+                  <div class="pm-tr-gap" aria-hidden="true"></div>
+                  <p class="pm-tr-line pm-tr-spk">陈鋆哲(00:11:25):</p>
+                  <p class="pm-tr-line">那接下来可能要辛苦一下，组长是你晴是麻烦您就是大家合作定一个时间表吧，时间我们就定这两周吧。就这两周，因为我担心那个包，因为包到期之后就会回收，或者您这边有没有谁有 google drive？</p>
+                  <div class="pm-tr-gap" aria-hidden="true"></div>
+                  <p class="pm-tr-line pm-tr-spk">陈鋆哲(00:11:48):</p>
+                  <p class="pm-tr-line">Google driver. Driver. 谷歌的云盘？</p>
+                  <div class="pm-tr-gap" aria-hidden="true"></div>
+                  <p class="pm-tr-line pm-tr-spk">lx77(00:11:53):</p>
+                  <p class="pm-tr-line">我没有。</p>
+                  <div class="pm-tr-gap" aria-hidden="true"></div>
+                  <p class="pm-tr-line pm-tr-spk">谭卓儿(00:11:55):</p>
+                  <p class="pm-tr-line">没有。</p>
+                  <div class="pm-tr-gap" aria-hidden="true"></div>
+                  <p class="pm-tr-line pm-tr-spk">蔡铭淇(00:11:57):</p>
+                  <p class="pm-tr-line">我好像也没有东西。</p>
+                  <div class="pm-tr-gap" aria-hidden="true"></div>
+                  <p class="pm-tr-line pm-tr-spk">陈鋆哲(00:11:59):</p>
+                  <p class="pm-tr-line">您大家试一下去，您这边都有学院的邮箱吗？</p>
+                  <div class="pm-tr-gap" aria-hidden="true"></div>
+                  <p class="pm-tr-line pm-tr-spk">蔡铭淇(00:12:06):</p>
+                  <p class="pm-tr-line">有的。</p>
+                  <div class="pm-tr-gap" aria-hidden="true"></div>
+                  <p class="pm-tr-line pm-tr-spk">谭卓儿(00:12:07):</p>
+                  <p class="pm-tr-line">有的。</p>
+                  <div class="pm-tr-gap" aria-hidden="true"></div>
+                  <p class="pm-tr-line pm-tr-spk">陈鋆哲(00:12:09):</p>
+                  <p class="pm-tr-line">行有学院邮箱，您找豆包问一下谷歌那边他有一个学生计划好像有用学生的方式，可以免费拿一年的 google pro ai 的一个账号。它里面有个5TB 的 google drive，那有什么作用，就是您这一边如果到期了之后，它的资料会全清零的就是这个项目您可以拿到这个 google drive 就是谷歌账号，您用学院的邮箱注册了之后，将所有的资料可以上传到 google drive 去同步，这样未来万一可能想这个项目继续。继续推进，我可以帮你再切一个新的 bot 的账号，然后再去读 driver 的东西就可以继续去用了。</p>
+                  <div class="pm-tr-gap" aria-hidden="true"></div>
+                  <p class="pm-tr-line pm-tr-spk">陈鋆哲(00:12:58):</p>
+                  <p class="pm-tr-line">那新疆雨晴这边再将未来这两周我们列一个时间节点，就刚提的这三个点，然后看什么时候有一个初步成果。然后对我这边我没有什么很硬性的标准，我更多的说。这个支持大家去看能不能说这个课题，或者这个方向能往前走多远就 ok 的了，所以我这边没说特别硬性的东西没有，但我希望大家能够有一个 deadline，还有个 target。来去将它一起先提前完成掉，然后这一个看大家能不能周一给我一下。</p>
+                  <div class="pm-tr-gap" aria-hidden="true"></div>
+                  <p class="pm-tr-line pm-tr-spk">谭卓儿(00:13:43):</p>
+                  <p class="pm-tr-line">可以。</p>
+                  <div class="pm-tr-gap" aria-hidden="true"></div>
+                  <p class="pm-tr-line pm-tr-spk">陈鋆哲(00:13:47):</p>
+                  <p class="pm-tr-line">时间这个时间节点大概什么时候出来，然后我大概看看就好了，因为我说实话，我不太 care 你大家的过程我只说能给个时间点，这时间点你将能够给的东西给我看到。然后如果这个过程中您可能遇到了什么困难，例如您觉得 coding 那一块不太熟悉，究竟要怎么扣？您在群里去问我或者去查豆包或者问包 anyway 都可以的。Ok 那今天就差不多了，谢谢各位！</p>
+                  <div class="pm-tr-gap" aria-hidden="true"></div>
+                  <p class="pm-tr-line pm-tr-spk">蔡铭淇(00:14:23):</p>
+                  <p class="pm-tr-line">这些老师。</p>
+                  <div class="pm-tr-gap" aria-hidden="true"></div>
+                  <p class="pm-tr-line pm-tr-spk">lx77(00:14:24):</p>
+                  <p class="pm-tr-line">谢谢老师！</p>
+                </div>
+              </figure>
+            </div>
+            <div class="pm-col pm-right" aria-label="微信聊天记录占位">
+              <figure class="pm-ph pm-ph-wechat" data-slot="wechat">
+                <span class="pm-ph-icon" aria-hidden="true"></span>
+                <figcaption class="pm-ph-label">微信聊天记录</figcaption>
+                <span class="pm-ph-note">图片待提供</span>
+              </figure>
+            </div>
+          </div>
+
+          <div class="pm-close">
+            <span class="pm-close-rule" aria-hidden="true"></span>
+            <p class="pm-close-t">从方向把握到细节打磨，导师的持续指导帮助团队不断校准思路、完善方案，也推动项目从初步构想逐步走向实际成果。</p>
+          </div>
+        </section>
+
+      </div>
+
+      <div class="chrome-float" aria-label="放映控件">
+        <div class="float-pager"><span class="cur" id="pager-cur">01</span><span class="sep">/</span><span class="total" id="pager-total">04</span></div>
+        <div class="float-label" id="page-label">封面</div>
+        <div class="float-btns">
+          <button type="button" class="fbtn" id="btn-toc" aria-expanded="false" aria-controls="toc-overlay">目录</button>
+          <button type="button" class="fbtn" id="btn-prev" aria-label="上一页">‹</button>
+          <button type="button" class="fbtn" id="btn-next" aria-label="下一页">›</button>
+          <button type="button" class="fbtn" id="btn-fs" aria-label="全屏">全屏</button>
+        </div>
+      </div>
+      <div class="progress" aria-hidden="true"><i id="progress-bar" style="width:20%"></i></div>
+      <div class="toc-overlay" id="toc-overlay" role="dialog" aria-modal="true" aria-label="章节目录">
+        <div class="toc-panel">
+          <h2>目录</h2>
+          <ul class="toc-list">
+            <li><button type="button" data-toc-goto="1" aria-current="page"><span class="num">01</span><span>封面｜眠语</span></button></li>
+            <li><button type="button" data-toc-goto="2"><span class="num">02</span><span>从睡前空间，到「眠语」</span></button></li>
+            <li><button type="button" data-toc-goto="3"><span class="num">03</span><span>从构想到可运行 Demo</span></button></li>
+            <li><button type="button" data-toc-goto="4"><span class="num">04</span><span>现行 Demo</span></button></li>
+            <li><button type="button" data-toc-goto="5"><span class="num">05</span><span>五个原创 IP，构成眠语的角色矩阵</span></button></li>
+            <li><button type="button" data-toc-goto="6"><span class="num">06</span><span>IP设计-守绒迭代</span></button></li>
+            <li><button type="button" data-toc-goto="7"><span class="num">07</span><span>从玩法收敛到产品形态</span></button></li>
+            <li><button type="button" data-toc-goto="8"><span class="num">08</span><span>首发展示与后续规划</span></button></li>
+            <li><button type="button" data-toc-goto="9"><span class="num">—</span><span>导师指导与项目迭代（页号待定）</span></button></li>
+          </ul>
+          <p class="toc-hint">← → 空格翻页 · M 目录 · Esc 关闭 · F 全屏 · #1–#9</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="assets/js/deck.js"></script>
+</body>
+</html>

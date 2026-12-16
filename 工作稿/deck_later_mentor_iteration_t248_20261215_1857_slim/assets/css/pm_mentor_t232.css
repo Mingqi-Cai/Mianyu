@@ -1,0 +1,314 @@
+/* 新增页「导师指导与项目迭代」框架 t232：插在现有第 9 页「最终成果陈列」之前
+   独立样式，仅在本目录生效。标题区对齐冻结第 9 页去框后规格。占位框，不含任何虚构纪要或聊天内容。 */
+
+.slide-mentor9m {
+  background: #E8D9C4;
+  color: #2A2118;
+}
+
+.slide-mentor9m > .slide-bg {
+  background-image: url("../img/bg_p05_rail.png");
+}
+
+/* 标题区：对齐第 9 页 */
+.slide-mentor9m .pm-head {
+  position: absolute;
+  left: 72px;
+  right: 72px;
+  top: 78px;
+  z-index: 5;
+}
+.slide-mentor9m .pm-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 50px;
+  font-weight: 700;
+  color: #51443C;
+  line-height: 1.15;
+  letter-spacing: 0.02em;
+}
+.slide-mentor9m .pm-title-rule {
+  width: 96px;
+  height: 4px;
+  margin-top: 12px;
+  background: #D18B6B;
+  border-radius: 1px;
+}
+.slide-mentor9m .pm-sub {
+  margin: 14px 0 0;
+  padding: 0;
+  border: 0;
+  font-size: 22px;
+  font-weight: 500;
+  color: #51443C;
+  letter-spacing: 0.04em;
+  line-height: 1.35;
+}
+
+/* 主体：左右布局。左：两张竖屏会议纪要；右：一组微信聊天记录 */
+.slide-mentor9m .pm-body {
+  position: absolute;
+  left: 72px;
+  right: 72px;
+  top: 236px;
+  height: 624px;
+  z-index: 4;
+  display: grid;
+  grid-template-columns: 800px 1fr;
+  column-gap: 48px;
+}
+.slide-mentor9m .pm-left {
+  display: grid;
+  grid-template-columns: 351px 351px;
+  column-gap: 40px;
+  justify-content: center;
+  align-items: center;
+}
+.slide-mentor9m .pm-right {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* 占位框 */
+.slide-mentor9m .pm-ph {
+  position: relative;
+  margin: 0;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  background: rgba(252, 247, 238, 0.72);
+  border: 3px dashed rgba(160, 110, 78, 0.62);
+  border-radius: 22px;
+}
+.slide-mentor9m .pm-ph-portrait {
+  width: 351px;
+  height: 624px; /* 9:16 竖屏 */
+}
+.slide-mentor9m .pm-ph-wechat {
+  width: 100%;
+  height: 624px;
+  background: rgba(252, 247, 238, 0.72);
+}
+/* 右侧「一堆」暗示：框后两层错位空框，仅轮廓 */
+.slide-mentor9m .pm-ph-wechat::before,
+.slide-mentor9m .pm-ph-wechat::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 22px;
+  border: 2px solid rgba(160, 110, 78, 0.28);
+  background: rgba(252, 247, 238, 0.55);
+  z-index: -1;
+}
+.slide-mentor9m .pm-ph-wechat::before { transform: translate(14px, -12px) rotate(1.2deg); }
+.slide-mentor9m .pm-ph-wechat::after  { transform: translate(-12px, 10px) rotate(-1deg); }
+
+.slide-mentor9m .pm-ph-icon {
+  display: block;
+  width: 64px;
+  height: 52px;
+  border: 3px solid rgba(160, 110, 78, 0.55);
+  border-radius: 8px;
+  position: relative;
+}
+.slide-mentor9m .pm-ph-icon::after {
+  content: "";
+  position: absolute;
+  left: 10px;
+  bottom: 8px;
+  width: 0;
+  height: 0;
+  border-left: 16px solid transparent;
+  border-right: 16px solid transparent;
+  border-bottom: 18px solid rgba(160, 110, 78, 0.45);
+  transform: skewX(-18deg);
+}
+.slide-mentor9m .pm-ph-label {
+  font-family: var(--font-display);
+  font-size: 30px;
+  font-weight: 700;
+  color: #51443C;
+  letter-spacing: 0.06em;
+  line-height: 1.3;
+}
+.slide-mentor9m .pm-ph-note {
+  font-size: 20px;
+  font-weight: 500;
+  color: #8A7563;
+  letter-spacing: 0.06em;
+}
+
+/* 收束语：沿用第 14 页收束语样式（居中、上方渐隐短线） */
+.slide-mentor9m .pm-close {
+  position: absolute;
+  left: 72px;
+  right: 72px;
+  top: 884px;
+  z-index: 5;
+  text-align: center;
+}
+.slide-mentor9m .pm-close-rule {
+  display: block;
+  width: 120px;
+  height: 3px;
+  margin: 0 auto 14px;
+  background: linear-gradient(90deg, transparent, #D18B6B 15%, #C89D60 85%, transparent);
+  border-radius: 2px;
+}
+.slide-mentor9m .pm-close-t {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 30px;
+  font-weight: 600;
+  color: #51443C;
+  letter-spacing: 0.06em;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+
+/* ===== t233u：左边改为唯一一版腾讯会议文字记录，排成竖版会议纪要页（全文照录，小字全局视图） ===== */
+.slide-mentor9m .pm-left {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.slide-mentor9m .pm-doc {
+  position: relative;
+  margin: 0;
+  box-sizing: border-box;
+  width: 560px;
+  height: 624px; /* 竖版文档，宽:高 ≈ 1:1.25 */
+  background: #FFFFFF;
+  border-radius: 4px;
+  box-shadow: 10px 8px 22px rgba(70, 56, 44, 0.20), 2px 2px 6px rgba(70, 56, 44, 0.12), 0 0 0 1px rgba(81, 68, 60, 0.08);
+  padding: 16px 20px 14px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+.slide-mentor9m .pm-doc-head {
+  flex: none;
+  display: flex;
+  align-items: baseline;
+  padding-bottom: 5px;
+  margin-bottom: 6px;
+  border-bottom: 1.5px solid #D18B6B;
+}
+.slide-mentor9m .pm-doc-kicker {
+  font-family: var(--font-display);
+  font-size: 15px;
+  font-weight: 700;
+  color: #51443C;
+  letter-spacing: 0.08em;
+}
+.slide-mentor9m .pm-transcript {
+  flex: 1 1 auto;
+  min-height: 0;
+  column-count: 4;
+  column-gap: 12px;
+  column-rule: 1px solid rgba(81, 68, 60, 0.12);
+  font-family: var(--font-body);
+  font-size: 5.6px;
+  line-height: 1.3;
+  color: #2A2118;
+  text-align: left;
+}
+.slide-mentor9m .pm-tr-line {
+  margin: 0;
+  break-inside: avoid;
+  overflow-wrap: anywhere;
+}
+.slide-mentor9m .pm-tr-spk {
+  font-weight: 700;
+  color: #8A5A3C;
+  margin-top: 1px;
+}
+.slide-mentor9m .pm-tr-gap {
+  height: 3px;
+}
+
+/* ===== t248u：右边微信区域放入聊天记录原图（第 2 张），突出风景头像（第 6 张）一侧的发言 ===== */
+.slide-mentor9m .pm-ph-wechat.pm-wx {
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 36px;
+  padding: 14px 28px;
+  border-style: solid;
+  border-width: 2px;
+  border-color: rgba(160, 110, 78, 0.38);
+  background: #EDEDED;
+}
+.slide-mentor9m .pm-wx-shot {
+  position: relative;
+  flex: none;
+  height: 592px;
+  width: 470px; /* 143:180 */
+  border-radius: 6px;
+  overflow: visible;
+  box-shadow: 0 2px 10px rgba(70, 56, 44, 0.16);
+}
+.slide-mentor9m .pm-wx-shot > img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 6px;
+}
+.slide-mentor9m .pm-wx-hl {
+  position: absolute;
+  box-sizing: border-box;
+  border: 3px solid #D18B6B;
+  border-radius: 8px;
+  box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.75), 0 0 12px rgba(209, 139, 107, 0.45);
+  pointer-events: none;
+}
+.slide-mentor9m .pm-wx-side {
+  flex: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+}
+.slide-mentor9m .pm-wx-avatar {
+  width: 168px;
+  height: 168px;
+  border-radius: 22px;
+  overflow: hidden;
+  border: 4px solid #D18B6B;
+  box-shadow: 0 4px 14px rgba(70, 56, 44, 0.22);
+  background: #fff;
+}
+.slide-mentor9m .pm-wx-avatar img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.slide-mentor9m .pm-wx-arrow {
+  display: block;
+  width: 64px;
+  height: 4px;
+  background: #D18B6B;
+  border-radius: 2px;
+  position: relative;
+}
+.slide-mentor9m .pm-wx-arrow::before {
+  content: "";
+  position: absolute;
+  left: -2px;
+  top: -6px;
+  border-top: 8px solid transparent;
+  border-bottom: 8px solid transparent;
+  border-right: 12px solid #D18B6B;
+}
+.slide-mentor9m .pm-wx-side-label {
+  font-family: var(--font-display);
+  font-size: 26px;
+  font-weight: 700;
+  color: #51443C;
+  letter-spacing: 0.06em;
+}
