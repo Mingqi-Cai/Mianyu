@@ -48,3 +48,4 @@
 - 第 15 页致谢页 t230：[工作稿/](工作稿/) 下的 `deck_later_p15_thanks_t230_20261215_1703_slim.tar.gz`、解压目录 `deck_later_p15_thanks_t230_20261215_1703_slim/`。未冻结。
 - 新增页「导师指导与项目迭代」t232 框架：[工作稿/](工作稿/) 下的 `deck_later_mentor_iteration_t232_20261215_1703_slim_complete.tar.gz`、解压目录 `deck_later_mentor_iteration_t232_20261215_1703_slim/`。未冻结。
 - 新增页「导师指导与项目迭代」t233 会议记录版：[工作稿/](工作稿/) 下的 `deck_later_mentor_iteration_t233_20261215_1707_slim_complete.tar.gz`、解压目录 `deck_later_mentor_iteration_t233_20261215_1707_slim/`。未冻结。
+- 全部 16 页合成稿 deck_all_integrated_t234：[工作稿/](工作稿/) 下的 `眠语_全部16页合成_t234_20261215.zip`、解压目录 `眠语_全部16页合成_t234_20261215/`。未冻结。
