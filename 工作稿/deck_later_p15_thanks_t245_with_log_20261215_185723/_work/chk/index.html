@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>谢谢</title>
+<style>
+  /* 内嵌字体：Ma Shan Zheng（SIL Open Font License 1.1）仅子集「谢谢」二字，无外部 CDN */
+  @font-face {
+    font-family: "MYBrush";
+    src: url(data:font/ttf;base64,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) format("truetype");
+    font-display: block;
+  }
+  :root {
+    --night-top: #172a5c;
+    --night-mid: #1f3773;
+    --night-low: #2a4686;
+    --moon: #f4f1e6;
+    --soft-blue: #a9c6f2;
+    --gold: #e9cf96;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 100%; height: 100%; overflow: hidden; background: var(--night-top); }
+  body { position: relative; }
+
+  /* ===== 唯一的全屏视觉区 ===== */
+  .scene { position: fixed; inset: 0; overflow: hidden; isolation: isolate; }
+
+  /* 夜空底色：深蓝，不是纯黑；下方向柔光蓝过渡 */
+  .sky {
+    position: absolute; inset: 0;
+    background:
+      radial-gradient(120% 80% at 50% 110%, rgba(96, 140, 214, .38) 0%, rgba(96, 140, 214, 0) 60%),
+      radial-gradient(70% 55% at 78% 18%, rgba(120, 160, 225, .22) 0%, rgba(120, 160, 225, 0) 70%),
+      linear-gradient(180deg, var(--night-top) 0%, var(--night-mid) 48%, var(--night-low) 100%);
+  }
+  .sky-canvas, .fx-canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+  .sky-canvas { z-index: 1; }
+  .fx-canvas { z-index: 6; pointer-events: none; mix-blend-mode: screen; }
+
+  /* 月亮与柔和光晕 */
+  .moon-halo {
+    position: absolute; z-index: 1;
+    left: 81%; top: 15%; width: 46vmin; height: 46vmin;
+    transform: translate(-50%, -50%);
+    background: radial-gradient(circle, rgba(236, 240, 255, .30) 0%, rgba(180, 205, 250, .14) 32%, rgba(150, 180, 240, .05) 55%, rgba(150, 180, 240, 0) 72%);
+    animation: breathe 9s ease-in-out infinite;
+  }
+  .moon {
+    position: absolute; z-index: 2;
+    left: 81%; top: 15%; width: 13vmin; height: 13vmin;
+    transform: translate(-50%, -50%);
+  }
+  .moon svg { width: 100%; height: 100%; display: block; overflow: visible; }
+
+  /* 云层 */
+  .cloud { position: absolute; z-index: 2; pointer-events: none; }
+  .cloud svg { width: 100%; height: auto; display: block; }
+  .cloud-a { left: -10%; bottom: -8%; width: 62%; opacity: .95; filter: blur(2px); }
+  .cloud-b { right: -12%; bottom: -8%; width: 62%; opacity: .9; filter: blur(2px); }
+  .cloud-c { left: 30%; bottom: 22%; width: 40%; opacity: .32; filter: blur(2px); }
+  .cloud-d { left: -6%; top: 30%; width: 30%; opacity: .22; filter: blur(3px); }
+
+  /* ===== 五个 IP ===== */
+  .ip {
+    position: absolute; z-index: 3;
+    left: var(--x); top: var(--y); width: var(--w);
+    transform: translate(-50%, -50%);
+    animation: drift var(--dur, 8s) ease-in-out infinite;
+    animation-delay: var(--delay, 0s);
+  }
+  .ip .bob { position: relative; animation: bob var(--dur2, 6.5s) ease-in-out infinite; animation-delay: var(--delay, 0s); }
+  /* 角色身后的柔光，让角色融进夜空 */
+  .ip .bob::before {
+    content: ""; position: absolute; inset: -22% -18%;
+    background: radial-gradient(closest-side, rgba(170, 200, 250, .26), rgba(170, 200, 250, .08) 55%, rgba(170, 200, 250, 0) 100%);
+    border-radius: 50%;
+    animation: breathe 7.5s ease-in-out infinite; animation-delay: var(--delay, 0s);
+    z-index: -1;
+  }
+  .ip img { display: block; width: 100%; height: auto; position: relative;
+    filter: drop-shadow(0 0 1.2vmin rgba(190, 214, 255, .28)) drop-shadow(0 1.2vmin 2.4vmin rgba(8, 16, 44, .35)); }
+  .ip .ph { display: none; width: 100%; height: auto; }
+  .ip.missing img { display: none; }
+  .ip.missing .ph { display: block; }
+  /* 脚下薄雾 */
+  .ip .mist {
+    position: absolute; left: 50%; bottom: -7%; width: 120%; height: 26%;
+    transform: translateX(-50%);
+    background: radial-gradient(closest-side, rgba(196, 214, 248, .30), rgba(196, 214, 248, .10) 55%, rgba(196, 214, 248, 0) 100%);
+    filter: blur(4px); z-index: -1;
+  }
+
+  /* 桌面（横屏）布局：1920×1080 基准 */
+  .ip-shou   { --x: 14%;  --y: 60%; --w: 15.5%; --dur: 9s;   --dur2: 7s;   --delay: 0s; }
+  .ip-jiji   { --x: 31%;  --y: 79%; --w: 13.5%; --dur: 8s;   --dur2: 6s;   --delay: -2s; }
+  .ip-bobo   { --x: 52%;  --y: 80%; --w: 17.5%; --dur: 10s;  --dur2: 7.5s; --delay: -4s; }
+  .ip-lanlan { --x: 72.5%;--y: 75%; --w: 15%;   --dur: 8.5s; --dur2: 6.8s; --delay: -1s; }
+  .ip-ying   { --x: 87.5%;--y: 52%; --w: 9.2%;  --dur: 9.5s; --dur2: 7.2s; --delay: -3s; }
+
+  /* ===== 艺术字「谢谢」 ===== */
+  .thanks {
+    position: absolute; z-index: 4;
+    left: 50%; top: 34%;
+    transform: translate(-50%, -50%);
+    width: 62vmin; height: 36vmin;
+    pointer-events: none;
+  }
+  .thanks svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+  .thanks text {
+    font-family: "MYBrush", "Ma Shan Zheng", "AR PL KaitiM GB", "Kaiti SC", serif;
+    font-size: 250px;
+    letter-spacing: 14px;
+  }
+  /* 背后柔光 */
+  .thanks .glow { mix-blend-mode: screen; opacity: .9; animation: breathe 8s ease-in-out infinite; }
+  /* 主体：渐变填充 + 细描边，screen 让星光透过笔画 */
+  .thanks .main { mix-blend-mode: screen; }
+  /* 前景：星点与细线穿过笔画，渐变遮罩让下缘淡入夜空 */
+  .thanks .front {
+    -webkit-mask-image: linear-gradient(180deg, #000 0%, #000 62%, rgba(0,0,0,.55) 88%, rgba(0,0,0,.25) 100%);
+            mask-image: linear-gradient(180deg, #000 0%, #000 62%, rgba(0,0,0,.55) 88%, rgba(0,0,0,.25) 100%);
+  }
+  .thanks .orbit { mix-blend-mode: screen; opacity: .8; }
+  /* 字后的星座光晕（玻璃光晕） */
+  .thanks-halo {
+    position: absolute; z-index: 3;
+    left: 50%; top: 34%; width: 90vmin; height: 60vmin;
+    transform: translate(-50%, -50%);
+    background: radial-gradient(closest-side, rgba(150, 186, 245, .20), rgba(150, 186, 245, .07) 55%, rgba(150, 186, 245, 0) 100%);
+    animation: breathe 10s ease-in-out infinite;
+  }
+
+  @keyframes bob {
+    0%, 100% { transform: translateY(0) rotate(0deg); }
+    50% { transform: translateY(-1.4vmin) rotate(.6deg); }
+  }
+  @keyframes drift {
+    0%, 100% { translate: 0 0; }
+    50% { translate: .5vmin -.4vmin; }
+  }
+  @keyframes breathe {
+    0%, 100% { opacity: .72; transform: translate(-50%, -50%) scale(1); }
+    50% { opacity: 1; transform: translate(-50%, -50%) scale(1.05); }
+  }
+  .ip .bob::before { animation-name: breathe2; }
+  @keyframes breathe2 {
+    0%, 100% { opacity: .7; transform: scale(1); }
+    50% { opacity: 1; transform: scale(1.06); }
+  }
+  .thanks .glow { animation-name: breathe3; }
+  @keyframes breathe3 {
+    0%, 100% { opacity: .65; }
+    50% { opacity: 1; }
+  }
+
+  /* ===== 手机（竖屏）布局 ===== */
+  @media (max-aspect-ratio: 1/1) {
+    .moon { left: 80%; top: 8%; width: 17vmin; height: 17vmin; }
+    .moon-halo { left: 80%; top: 8%; width: 60vmin; height: 60vmin; }
+    .thanks { top: 27%; width: 84vmin; height: 48vmin; }
+    .thanks-halo { top: 27%; width: 110vmin; height: 70vmin; }
+    .ip-shou   { --x: 25%; --y: 52%; --w: 38%; }
+    .ip-ying   { --x: 77%; --y: 50%; --w: 21%; }
+    .ip-jiji   { --x: 21%; --y: 85%; --w: 34%; }
+    .ip-bobo   { --x: 52%; --y: 69%; --w: 38%; }
+    .ip-lanlan { --x: 79%; --y: 87%; --w: 34%; }
+    .cloud-a { width: 110%; left: -30%; bottom: -4%; }
+    .cloud-b { width: 110%; right: -35%; bottom: -4%; }
+    .cloud-c { width: 80%; left: 10%; bottom: 30%; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+  }
+</style>
+</head>
+<body>
+  <!-- 页面只包含一个全屏视觉区：深蓝夜空 + 五个睡眠 IP + 艺术字「谢谢」 -->
+  <main class="scene" aria-label="谢谢">
+    <div class="sky" aria-hidden="true"></div>
+    <!-- 星空、星座连线、HUD 细线（canvas 绘制） -->
+    <canvas class="sky-canvas" id="sky" aria-hidden="true"></canvas>
+
+    <div class="moon-halo" aria-hidden="true"></div>
+    <div class="moon" aria-hidden="true">
+      <svg viewBox="0 0 100 100">
+        <defs>
+          <radialGradient id="moonG" cx="40%" cy="35%" r="70%">
+            <stop offset="0" stop-color="#fbf8ee"/>
+            <stop offset=".7" stop-color="#ece6d2"/>
+            <stop offset="1" stop-color="#cfd6ea"/>
+          </radialGradient>
+          <mask id="moonM">
+            <rect width="100" height="100" fill="#fff"/>
+            <circle cx="66" cy="36" r="40" fill="#000"/>
+          </mask>
+        </defs>
+        <circle cx="50" cy="50" r="42" fill="url(#moonG)" mask="url(#moonM)" opacity=".95"/>
+      </svg>
+    </div>
+
+    <!-- 云层 -->
+    <div class="cloud cloud-d" aria-hidden="true"><svg viewBox="0 0 600 160"><defs><linearGradient id="cg0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b9cdf2" stop-opacity=".55"/><stop offset="1" stop-color="#8aa6dc" stop-opacity="0"/></linearGradient></defs><path d="M0 120 C60 70 120 60 170 90 C200 40 280 30 320 80 C370 50 440 60 470 100 C520 80 570 100 600 120 L600 160 L0 160Z" fill="url(#cg0)"/></svg></div>
+    <div class="cloud cloud-c" aria-hidden="true"><svg viewBox="0 0 800 180"><defs><linearGradient id="cg1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c6d6f6" stop-opacity=".6"/><stop offset="1" stop-color="#8aa6dc" stop-opacity="0"/></linearGradient></defs><path d="M0 140 C80 90 150 80 210 110 C250 50 350 40 400 100 C450 60 540 70 580 120 C650 90 740 110 800 140 L800 180 L0 180Z" fill="url(#cg1)"/></svg></div>
+    <div class="cloud cloud-a" aria-hidden="true"><svg viewBox="0 0 900 300"><defs><radialGradient id="cg2" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#c3d4f7" stop-opacity=".62"/><stop offset=".55" stop-color="#9db6e6" stop-opacity=".36"/><stop offset="1" stop-color="#6f8ccb" stop-opacity="0"/></radialGradient></defs><ellipse cx="120" cy="230" rx="260" ry="90" fill="url(#cg2)"/><ellipse cx="380" cy="260" rx="300" ry="80" fill="url(#cg2)"/><ellipse cx="640" cy="225" rx="240" ry="85" fill="url(#cg2)"/><ellipse cx="860" cy="270" rx="220" ry="70" fill="url(#cg2)"/></svg></div>
+    <div class="cloud cloud-b" aria-hidden="true"><svg viewBox="0 0 900 300"><defs><radialGradient id="cg3" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#c8d8f8" stop-opacity=".60"/><stop offset=".55" stop-color="#9db6e6" stop-opacity=".34"/><stop offset="1" stop-color="#6f8ccb" stop-opacity="0"/></radialGradient></defs><ellipse cx="80" cy="250" rx="240" ry="80" fill="url(#cg3)"/><ellipse cx="330" cy="220" rx="270" ry="90" fill="url(#cg3)"/><ellipse cx="600" cy="255" rx="280" ry="80" fill="url(#cg3)"/><ellipse cx="850" cy="225" rx="230" ry="85" fill="url(#cg3)"/></svg></div>
+
+    <!-- 「谢谢」背后的玻璃光晕 -->
+    <div class="thanks-halo" aria-hidden="true"></div>
+
+    <!--
+      ===== 五个 IP 替换位置 =====
+      ip1.png = 守绒：戴睡帽，抱小枕头
+      ip2.png = 霁霁：戴眼罩，蜷缩漂浮
+      ip3.png = 泊泊：盖小被子，旁边有月亮抱枕
+      ip4.png = 阑岚：戴睡帽，坐在云朵上打哈欠
+      ip5.png = 影盏：抱星星，闭眼微笑
+      当前 assets/ip1.png ~ ip5.png 为参照正式形象（VE-14～18 抠图）生成的睡眠姿态图，已去底为透明 PNG。
+      如需替换为其他正式素材：直接覆盖同名文件，保持透明背景、不要带矩形底。
+      若图片加载失败，自动显示同位置的 SVG 统一风格占位插画（.ph）。
+    -->
+    <figure class="ip ip-shou" data-ip="守绒">
+      <div class="bob">
+        <span class="mist" aria-hidden="true"></span>
+        <!-- 替换位置 ip1：守绒 -->
+        <img src="assets/ip1.png" alt="" aria-label="守绒：戴睡帽，抱小枕头" />
+        <svg class="ph" viewBox="0 0 200 220" role="img" aria-label="守绒占位：戴睡帽，抱小枕头">
+          <circle cx="100" cy="112" r="78" fill="#e8c9a4"/>
+          <g fill="#d9a875"><circle cx="52" cy="70" r="26"/><circle cx="100" cy="44" r="28"/><circle cx="148" cy="70" r="26"/><circle cx="36" cy="118" r="26"/><circle cx="164" cy="118" r="26"/><circle cx="56" cy="166" r="26"/><circle cx="144" cy="166" r="26"/></g>
+          <circle cx="100" cy="118" r="58" fill="#f1dcc0"/>
+          <ellipse cx="100" cy="136" rx="24" ry="17" fill="#f8ecda"/>
+          <ellipse cx="100" cy="128" rx="7" ry="5" fill="#8a5a44"/>
+          <path d="M84 112 q8 6 16 0 M100 112 q8 6 16 0" stroke="#6b4a38" stroke-width="3" fill="none" stroke-linecap="round"/>
+          <path d="M58 62 Q80 18 132 30 L150 44 Q110 36 70 72Z" fill="#a9c3ea"/>
+          <circle cx="150" cy="46" r="9" fill="#eef2fb"/>
+          <rect x="62" y="150" width="76" height="44" rx="16" fill="#f6efe2" stroke="#d8cbb6" stroke-width="2"/>
+        </svg>
+      </div>
+    </figure>
+
+    <figure class="ip ip-jiji" data-ip="霁霁">
+      <div class="bob">
+        <span class="mist" aria-hidden="true"></span>
+        <!-- 替换位置 ip2：霁霁 -->
+        <img src="assets/ip2.png" alt="" aria-label="霁霁：戴眼罩，蜷缩漂浮" />
+        <svg class="ph" viewBox="0 0 220 200" role="img" aria-label="霁霁占位：戴眼罩，蜷缩漂浮">
+          <path d="M40 120 C30 60 90 30 140 44 C196 60 206 130 170 164 C130 198 60 184 40 120Z" fill="#8fb9ae"/>
+          <path d="M70 60 l-6 -26 18 16 M120 46 l6 -26 10 22" fill="#e6cf94"/>
+          <path d="M150 70 q30 -10 40 16 q-20 -4 -36 6" fill="#a9ccc2"/>
+          <ellipse cx="104" cy="112" rx="52" ry="40" fill="#9cc4b8"/>
+          <rect x="62" y="92" width="86" height="30" rx="15" fill="#8d86b8"/>
+          <path d="M60 108 L40 100 M148 108 L170 100" stroke="#8d86b8" stroke-width="6" stroke-linecap="round"/>
+          <path d="M60 160 C90 176 140 172 168 150" stroke="#cfe1d8" stroke-width="10" fill="none" stroke-linecap="round" opacity=".7"/>
+        </svg>
+      </div>
+    </figure>
+
+    <figure class="ip ip-bobo" data-ip="泊泊">
+      <div class="bob">
+        <span class="mist" aria-hidden="true"></span>
+        <!-- 替换位置 ip3：泊泊 -->
+        <img src="assets/ip3.png" alt="" aria-label="泊泊：盖小被子，旁边有月亮抱枕" />
+        <svg class="ph" viewBox="0 0 240 200" role="img" aria-label="泊泊占位：盖小被子，旁边有月亮抱枕">
+          <ellipse cx="104" cy="100" rx="70" ry="76" fill="#7f9fc4"/>
+          <path d="M150 40 q30 -10 30 30 q0 30 -26 34" fill="#e9dcc2" stroke="#c9b896" stroke-width="2"/>
+          <path d="M80 92 q8 6 16 0 M112 92 q8 6 16 0" stroke="#33445e" stroke-width="3" fill="none" stroke-linecap="round"/>
+          <circle cx="104" cy="122" r="9" fill="#e8d3ad"/>
+          <path d="M36 126 Q104 104 172 126 L178 176 Q104 192 30 176Z" fill="#dfe8f6"/>
+          <path d="M40 140 Q104 122 170 140" stroke="#b9cbe8" stroke-width="3" fill="none"/>
+          <path d="M212 112 a34 34 0 1 0 0 60 a26 26 0 1 1 0 -60Z" fill="#ecd9a8"/>
+        </svg>
+      </div>
+    </figure>
+
+    <figure class="ip ip-lanlan" data-ip="阑岚">
+      <div class="bob">
+        <span class="mist" aria-hidden="true"></span>
+        <!-- 替换位置 ip4：阑岚 -->
+        <img src="assets/ip4.png" alt="" aria-label="阑岚：戴睡帽，坐在云朵上打哈欠" />
+        <svg class="ph" viewBox="0 0 220 230" role="img" aria-label="阑岚占位：戴睡帽，坐在云朵上打哈欠">
+          <path d="M56 80 Q40 40 80 36 Q96 10 126 30 Q166 24 164 62 Q196 76 176 110 L60 112 Q30 104 56 80Z" fill="#6f6a8e"/>
+          <path d="M70 60 Q100 10 150 34 L160 50 Q112 36 80 74Z" fill="#b9c8ec"/>
+          <circle cx="160" cy="50" r="8" fill="#eef2fb"/>
+          <path d="M84 104 q8 5 16 0 M122 104 q8 5 16 0" stroke="#2f2c44" stroke-width="3" fill="none" stroke-linecap="round"/>
+          <ellipse cx="112" cy="124" rx="8" ry="10" fill="#3a3550"/>
+          <path d="M120 118 q16 -6 20 8" stroke="#6f6a8e" stroke-width="10" fill="none" stroke-linecap="round"/>
+          <g stroke="#e8e4f4" stroke-width="1.5" opacity=".7"><path d="M96 146 h32 M96 158 h32 M104 140 v26 M120 140 v26"/></g>
+          <path d="M30 176 Q40 150 70 156 Q84 134 112 148 Q140 132 156 156 Q190 150 194 178 Q200 200 170 202 L54 202 Q20 200 30 176Z" fill="#dfe6f6" opacity=".92"/>
+        </svg>
+      </div>
+    </figure>
+
+    <figure class="ip ip-ying" data-ip="影盏">
+      <div class="bob">
+        <span class="mist" aria-hidden="true"></span>
+        <!-- 替换位置 ip5：影盏 -->
+        <img src="assets/ip5.png" alt="" aria-label="影盏：抱星星，闭眼微笑" />
+        <svg class="ph" viewBox="0 0 160 240" role="img" aria-label="影盏占位：抱星星，闭眼微笑">
+          <path d="M40 80 Q40 20 80 18 Q120 20 120 80 Q124 92 116 96 L44 96 Q36 92 40 80Z" fill="#f3e6c8"/>
+          <path d="M52 100 Q40 180 30 226 Q80 240 130 226 Q120 180 108 100Z" fill="#efe0c0"/>
+          <path d="M62 76 q6 5 12 0 M88 76 q6 5 12 0" stroke="#7a6646" stroke-width="3" fill="none" stroke-linecap="round"/>
+          <path d="M74 86 q6 5 12 0" stroke="#7a6646" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+          <path d="M80 128 l9 18 20 3 -14 14 3 20 -18 -9 -18 9 3 -20 -14 -14 20 -3Z" fill="#f2d58a"/>
+        </svg>
+      </div>
+    </figure>
+
+    <!-- 艺术字「谢谢」：渐变填充、细描边、柔光、screen 混合、前景星点与遮罩，使其融进星空 -->
+    <div class="thanks" role="img" aria-label="谢谢">
+      <svg class="orbit" viewBox="0 0 800 460" aria-hidden="true">
+        <defs>
+          <linearGradient id="orbG" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0" stop-color="#a9c6f2" stop-opacity="0"/>
+            <stop offset=".5" stop-color="#d6e4fb" stop-opacity=".55"/>
+            <stop offset="1" stop-color="#e9cf96" stop-opacity="0"/>
+          </linearGradient>
+        </defs>
+        <ellipse cx="400" cy="236" rx="370" ry="150" fill="none" stroke="url(#orbG)" stroke-width="1.2" transform="rotate(-8 400 236)"/>
+        <ellipse cx="400" cy="236" rx="300" ry="196" fill="none" stroke="#bcd2f6" stroke-opacity=".16" stroke-width="1" stroke-dasharray="2 9" transform="rotate(12 400 236)"/>
+        <g stroke="#d6e4fb" stroke-opacity=".45" stroke-width="1">
+          <path d="M40 236 h14 M746 236 h14 M400 30 v14 M400 420 v14"/>
+        </g>
+        <circle cx="86" cy="186" r="3" fill="#e9cf96" fill-opacity=".8"/>
+        <circle cx="716" cy="290" r="2.5" fill="#e6eefc" fill-opacity=".8"/>
+      </svg>
+
+      <svg class="glow" viewBox="0 0 800 460" aria-hidden="true">
+        <defs>
+          <filter id="blurBig" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="26"/></filter>
+          <filter id="blurMid" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="9"/></filter>
+          <linearGradient id="glowG" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#dfeaff"/>
+            <stop offset="1" stop-color="#9fbef0"/>
+          </linearGradient>
+        </defs>
+        <text x="404" y="318" text-anchor="middle" fill="url(#glowG)" opacity=".55" filter="url(#blurBig)">谢谢</text>
+        <text x="404" y="318" text-anchor="middle" fill="#eaf1ff" opacity=".45" filter="url(#blurMid)">谢谢</text>
+      </svg>
+
+      <svg class="main" viewBox="0 0 800 460" aria-hidden="true">
+        <defs>
+          <linearGradient id="fillG" x1="0" y1="0" x2=".15" y2="1">
+            <stop offset="0" stop-color="#ffffff"/>
+            <stop offset=".45" stop-color="#e3edff"/>
+            <stop offset=".8" stop-color="#b9d0f6"/>
+            <stop offset="1" stop-color="#efe0b8"/>
+          </linearGradient>
+          <linearGradient id="strokeG" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#f6e7bf"/>
+            <stop offset=".5" stop-color="#ffffff"/>
+            <stop offset="1" stop-color="#a9c6f2"/>
+          </linearGradient>
+          <linearGradient id="fadeG" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#fff" stop-opacity=".96"/>
+            <stop offset=".7" stop-color="#fff" stop-opacity=".88"/>
+            <stop offset="1" stop-color="#fff" stop-opacity=".70"/>
+          </linearGradient>
+          <mask id="fadeM"><rect width="800" height="460" fill="url(#fadeG)"/></mask>
+        </defs>
+        <g mask="url(#fadeM)">
+          <text x="404" y="318" text-anchor="middle" fill="none" stroke="url(#strokeG)" stroke-width="2.2" stroke-opacity=".85" paint-order="stroke">谢谢</text>
+          <text x="404" y="318" text-anchor="middle" fill="url(#fillG)" fill-opacity=".80">谢谢</text>
+        </g>
+      </svg>
+
+      <!-- 前景层：星点落在笔画上，让字与星空互相穿插 -->
+      <svg class="front" viewBox="0 0 800 460" aria-hidden="true">
+        <defs>
+          <clipPath id="textClip"><text x="404" y="318" text-anchor="middle">谢谢</text></clipPath>
+          <radialGradient id="spG"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+        </defs>
+        <g clip-path="url(#textClip)" opacity=".85">
+          <g fill="#ffffff">
+            <circle cx="250" cy="190" r="2.2"/><circle cx="318" cy="262" r="1.6"/><circle cx="286" cy="330" r="2"/>
+            <circle cx="360" cy="214" r="1.4"/><circle cx="470" cy="180" r="2"/><circle cx="520" cy="250" r="1.6"/>
+            <circle cx="556" cy="318" r="2.2"/><circle cx="446" cy="300" r="1.5"/><circle cx="600" cy="222" r="1.5"/>
+            <circle cx="226" cy="280" r="1.4"/><circle cx="392" cy="350" r="1.6"/><circle cx="500" cy="356" r="1.3"/>
+          </g>
+          <g fill="url(#spG)">
+            <circle cx="300" cy="170" r="9"/><circle cx="540" cy="200" r="8"/><circle cx="412" cy="280" r="7"/>
+          </g>
+          <path d="M214 236 L318 206 L372 262 M430 190 L520 232 L604 196" stroke="#ffffff" stroke-opacity=".28" stroke-width="1" fill="none"/>
+        </g>
+        <!-- 笔画外的小星，衔接字与星空 -->
+        <g fill="#f4f1e6">
+          <path d="M196 150 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3Z" opacity=".85"/>
+          <path d="M612 352 l2.5 6.5 6.5 2.5 -6.5 2.5 -2.5 6.5 -2.5 -6.5 -6.5 -2.5 6.5 -2.5Z" opacity=".7"/>
+        </g>
+      </svg>
+    </div>
+
+    <!-- 前景粒子与流星 -->
+    <canvas class="fx-canvas" id="fx" aria-hidden="true"></canvas>
+  </main>
+
+<script>
+(function () {
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // 图片加载失败时显示 SVG 占位插画
+  document.querySelectorAll('.ip img').forEach(function (img) {
+    function miss() { img.parentNode.parentNode.classList.add('missing'); }
+    img.addEventListener('error', miss);
+    if (img.complete && img.naturalWidth === 0) miss();
+  });
+
+  // 可复现的伪随机
+  var seed = 20261215;
+  function rnd() { seed = (seed * 1664525 + 1013904223) >>> 0; return seed / 4294967296; }
+
+  var sky = document.getElementById('sky'), sctx = sky.getContext('2d');
+  var fx = document.getElementById('fx'), fctx = fx.getContext('2d');
+  var W = 0, H = 0, DPR = 1, stars = [], parts = [], portrait = false;
+
+  function resize() {
+    DPR = Math.min(window.devicePixelRatio || 1, 2);
+    W = window.innerWidth; H = window.innerHeight;
+    portrait = H > W;
+    [sky, fx].forEach(function (c) { c.width = Math.round(W * DPR); c.height = Math.round(H * DPR); });
+    sctx.setTransform(DPR, 0, 0, DPR, 0, 0); fctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+    seed = 20261215;
+    stars = [];
+    var n = Math.round(W * H / 5200);
+    for (var i = 0; i < n; i++) {
+      stars.push({ x: rnd() * W, y: rnd() * H, r: 0.4 + rnd() * 1.3, a: 0.25 + rnd() * 0.6,
+        tw: 0.4 + rnd() * 1.2, ph: rnd() * Math.PI * 2, gold: rnd() < 0.12 });
+    }
+    parts = [];
+    for (var j = 0; j < Math.round(n / 6); j++) {
+      parts.push({ x: rnd() * W, y: rnd() * H, r: 0.8 + rnd() * 1.6, vy: -(0.04 + rnd() * 0.08),
+        vx: (rnd() - .5) * 0.05, a: 0.15 + rnd() * 0.35, ph: rnd() * 6.28 });
+    }
+    drawStatic(0);
+  }
+
+  // 星座节点（相对坐标），避开「谢谢」与角色面部
+  var consA = [[.05,.12],[.11,.20],[.09,.31],[.16,.27],[.20,.15]];
+  var consB = [[.62,.07],[.68,.12],[.66,.21],[.73,.17]];
+  var consC = [[.36,.06],[.42,.11],[.48,.07],[.54,.13]];
+  var consP = [[.06,.08],[.16,.12],[.12,.18]];
+  function drawConstellation(pts, alpha) {
+    sctx.save();
+    sctx.strokeStyle = 'rgba(196,216,250,' + alpha + ')';
+    sctx.lineWidth = 1;
+    sctx.beginPath();
+    pts.forEach(function (p, i) { var x = p[0] * W, y = p[1] * H; if (i) sctx.lineTo(x, y); else sctx.moveTo(x, y); });
+    sctx.stroke();
+    pts.forEach(function (p) {
+      var x = p[0] * W, y = p[1] * H;
+      sctx.fillStyle = 'rgba(236,242,255,.9)';
+      sctx.beginPath(); sctx.arc(x, y, 1.8, 0, 6.2832); sctx.fill();
+      sctx.strokeStyle = 'rgba(196,216,250,.35)';
+      sctx.beginPath(); sctx.arc(x, y, 5, 0, 6.2832); sctx.stroke();
+    });
+    sctx.restore();
+  }
+
+  // HUD 细线：角落的细弧、刻度与十字
+  function drawHUD() {
+    sctx.save();
+    sctx.strokeStyle = 'rgba(190,212,248,.22)';
+    sctx.lineWidth = 1;
+    var m = Math.min(W, H);
+    // 左下角弧
+    sctx.beginPath(); sctx.arc(-m * .05, H + m * .05, m * .42, -Math.PI * .5, -Math.PI * .08); sctx.stroke();
+    sctx.beginPath(); sctx.arc(-m * .05, H + m * .05, m * .47, -Math.PI * .46, -Math.PI * .2); sctx.stroke();
+    for (var i = 0; i < 9; i++) {
+      var ang = -Math.PI * .48 + i * Math.PI * .045;
+      var r1 = m * .42, r2 = m * .42 + (i % 3 === 0 ? 9 : 5);
+      var cx = -m * .05, cy = H + m * .05;
+      sctx.beginPath(); sctx.moveTo(cx + Math.cos(ang) * r1, cy + Math.sin(ang) * r1);
+      sctx.lineTo(cx + Math.cos(ang) * r2, cy + Math.sin(ang) * r2); sctx.stroke();
+    }
+    // 右上角（月亮旁）细环
+    var mx = (portrait ? .80 : .81) * W, my = (portrait ? .08 : .15) * H;
+    sctx.beginPath(); sctx.arc(mx, my, m * .11, 0, 6.2832); sctx.stroke();
+    sctx.setLineDash([2, 7]);
+    sctx.beginPath(); sctx.arc(mx, my, m * .135, 0, 6.2832); sctx.stroke();
+    sctx.setLineDash([]);
+    // 十字标记
+    [[.27,.40],[.70,.36],[.04,.62],[.95,.80]].forEach(function (p) {
+      var x = p[0] * W, y = p[1] * H, s = 5;
+      sctx.beginPath(); sctx.moveTo(x - s, y); sctx.lineTo(x + s, y); sctx.moveTo(x, y - s); sctx.lineTo(x, y + s); sctx.stroke();
+    });
+    sctx.restore();
+  }
+
+  function drawStars(t) {
+    for (var i = 0; i < stars.length; i++) {
+      var s = stars[i];
+      var a = s.a;
+      if (!reduce) a *= 0.7 + 0.3 * Math.sin(t * 0.001 * s.tw + s.ph);
+      sctx.fillStyle = s.gold ? 'rgba(238,216,164,' + a + ')' : 'rgba(232,240,255,' + a + ')';
+      sctx.beginPath(); sctx.arc(s.x, s.y, s.r, 0, 6.2832); sctx.fill();
+      if (s.r > 1.45) {
+        sctx.strokeStyle = 'rgba(232,240,255,' + a * .35 + ')';
+        sctx.beginPath(); sctx.moveTo(s.x - s.r * 3.2, s.y); sctx.lineTo(s.x + s.r * 3.2, s.y);
+        sctx.moveTo(s.x, s.y - s.r * 3.2); sctx.lineTo(s.x, s.y + s.r * 3.2); sctx.stroke();
+      }
+    }
+  }
+
+  function drawStatic(t) {
+    sctx.clearRect(0, 0, W, H);
+    drawStars(t);
+    if (portrait) { drawConstellation(consP, .35); drawConstellation(consB, .3); }
+    else { drawConstellation(consA, .38); drawConstellation(consB, .32); drawConstellation(consC, .3); }
+    drawHUD();
+  }
+
+  // 流星：克制，每隔一段时间一道
+  var meteor = null, nextMeteor = 3500;
+  function drawFx(t, dt) {
+    fctx.clearRect(0, 0, W, H);
+    for (var i = 0; i < parts.length; i++) {
+      var p = parts[i];
+      if (!reduce) { p.y += p.vy * dt * .06; p.x += p.vx * dt * .06; if (p.y < -4) { p.y = H + 4; p.x = Math.random() * W; } }
+      var a = p.a * (reduce ? 1 : 0.75 + 0.25 * Math.sin(t * .001 + p.ph));
+      fctx.fillStyle = 'rgba(214,228,255,' + a + ')';
+      fctx.beginPath(); fctx.arc(p.x, p.y, p.r, 0, 6.2832); fctx.fill();
+    }
+    if (reduce) return;
+    if (!meteor && t > nextMeteor) {
+      var sx = W * (0.25 + Math.random() * 0.5), sy = H * (0.04 + Math.random() * 0.12);
+      meteor = { x: sx, y: sy, vx: -W * 0.00032, vy: H * 0.00022, life: 0, max: 1100 };
+    }
+    if (meteor) {
+      meteor.life += dt;
+      meteor.x += meteor.vx * dt; meteor.y += meteor.vy * dt;
+      var k = meteor.life / meteor.max;
+      var al = Math.sin(Math.min(k, 1) * Math.PI) * .8;
+      var len = Math.min(W, H) * .16;
+      var g = fctx.createLinearGradient(meteor.x, meteor.y, meteor.x - meteor.vx / Math.abs(meteor.vx) * -len, meteor.y - len * .7);
+      g.addColorStop(0, 'rgba(255,255,255,' + al + ')');
+      g.addColorStop(1, 'rgba(200,220,255,0)');
+      fctx.strokeStyle = g; fctx.lineWidth = 1.6; fctx.lineCap = 'round';
+      fctx.beginPath(); fctx.moveTo(meteor.x, meteor.y);
+      fctx.lineTo(meteor.x + len, meteor.y - len * .7); fctx.stroke();
+      if (k >= 1) { meteor = null; nextMeteor = t + 7000 + Math.random() * 5000; }
+    }
+  }
+
+  var last = 0;
+  function loop(t) {
+    var dt = Math.min(64, t - last); last = t;
+    drawStatic(t);
+    drawFx(t, dt);
+    if (!reduce) requestAnimationFrame(loop);
+  }
+
+  window.addEventListener('resize', function () { resize(); if (reduce) { drawStatic(0); drawFx(0, 0); } });
+  function start() { resize(); if (reduce) { drawStatic(0); drawFx(0, 0); } else { requestAnimationFrame(loop); } }
+  if (document.fonts && document.fonts.ready) { document.fonts.ready.then(start); } else { start(); }
+})();
+</script>
+<script>
+window.addEventListener('load', function(){ setTimeout(function(){
+  var out={vw:innerWidth, vh:innerHeight, scrollW:document.documentElement.scrollWidth, scrollH:document.documentElement.scrollHeight, bodyScrollW:document.body.scrollWidth};
+  out.ips=[].map.call(document.querySelectorAll('.ip'), function(el){var r=el.getBoundingClientRect(); var img=el.querySelector('img'); return {ip:el.dataset.ip, l:Math.round(r.left), t:Math.round(r.top), r:Math.round(r.right), b:Math.round(r.bottom), loaded: img.complete && img.naturalWidth>0, missing: el.classList.contains('missing')};});
+  var th=document.querySelector('.thanks').getBoundingClientRect(); out.thanks={l:Math.round(th.left),t:Math.round(th.top),r:Math.round(th.right),b:Math.round(th.bottom)};
+  out.reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  out.anims=document.getAnimations().length;
+  out.fontLoaded=document.fonts.check('40px MYBrush');
+  document.title='CHECK'+JSON.stringify(out);
+}, 1500);});
+</script></body>
+</html>
