@@ -46,3 +46,4 @@
 - 第 14 页「未来展望」t227：[工作稿/](工作稿/) 下的 `deck_later_p14_outlook_t227_from_t222_20261215_160720_slim_complete.tar.gz`、解压目录 `deck_later_p14_outlook_t227_from_t222_20261215_160720_slim/`。未冻结。
 - final-06 可运行包（第13页冻结 t205）：[工作稿/](工作稿/) 下的 `final-06_runnable_20261214.zip`、解压目录 `final-06/`。未冻结。
 - 第 15 页致谢页 t230：[工作稿/](工作稿/) 下的 `deck_later_p15_thanks_t230_20261215_1703_slim.tar.gz`、解压目录 `deck_later_p15_thanks_t230_20261215_1703_slim/`。未冻结。
+- 新增页「导师指导与项目迭代」t232 框架：[工作稿/](工作稿/) 下的 `deck_later_mentor_iteration_t232_20261215_1703_slim_complete.tar.gz`、解压目录 `deck_later_mentor_iteration_t232_20261215_1703_slim/`。未冻结。
