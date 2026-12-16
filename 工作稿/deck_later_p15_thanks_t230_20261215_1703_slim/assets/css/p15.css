@@ -1,0 +1,49 @@
+/* 第 15 页「致谢」t230：独立样式。只新增本页，不改共享 css / 不改第 1–14 页 */
+
+.slide-thanks15 {
+  background: #E8D9C4;
+  color: #2A2118;
+}
+
+.slide-thanks15 > .slide-bg {
+  background-image: url("../img/bg_p05_rail.png");
+}
+
+/* 大插图：1728×960，占 1920×1080 页面的 80% */
+.slide-thanks15 .p15-illu {
+  position: absolute;
+  left: 96px;
+  top: 60px;
+  width: 1728px;
+  height: 960px;
+  margin: 0;
+  z-index: 4;
+  overflow: hidden;
+}
+
+.slide-thanks15 .p15-illu img {
+  width: 1728px;
+  height: 960px;
+  object-fit: cover;
+  display: block;
+}
+
+/* 「谢谢」落在插图左侧留白墙面上 */
+.slide-thanks15 .p15-thanks {
+  position: absolute;
+  left: 250px;
+  top: 390px;
+  margin: 0;
+  z-index: 6;
+  font-family: var(--font-display);
+  font-size: 128px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 0.18em;
+  color: #2A2118;
+}
+
+#slide-canvas:has(.slide-thanks15.is-active) .float-pager .sep,
+#slide-canvas:has(.slide-thanks15.is-active) .float-pager .total {
+  display: none;
+}
